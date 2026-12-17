@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:31:06+01:00",
+    "updated":  "2026-12-17T15:31:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:31:06+01:00"
+                             "updated":  "2026-12-17T15:31:44+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:27:01Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:24:44+01:00"
                     },
                     {
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:00:21+01:00"
+                        "state":  "working",
+                        "task":  "objective marker sprite in the HUD",
+                        "since":  "2026-12-17T15:31:40+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -423,6 +423,24 @@
                                      "owner":  "Mason (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: heavy hit breaks the piece at the contact (0.4 %), punches unchanged (a9accd2"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S2",
+                                     "task":  "E3.S2.T5",
+                                     "what":  "HUD sprites via the Claude API: objective marker (done), then power meter, reputation, agenda, money, key prompt (owner\u0027s go 2026-12-17)",
+                                     "owner":  "Foreman (API)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S2",
+                                     "task":  "E3.S2.T6",
+                                     "what":  "Import the API sprites as textures and draw them in the HUD (objective marker first)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
