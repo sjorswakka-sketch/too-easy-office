@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:20:39+01:00",
+    "updated":  "2026-12-17T17:21:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:20:39+01:00"
+                             "updated":  "2026-12-17T17:21:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "save-safety fix and combined check",
-                        "since":  "2026-12-17T17:12:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T17:21:20+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -911,6 +911,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T17:21:21+01:00",
+                                "who":  "Scout",
+                                "text":  "save-safety fix and combined check"
+                            },
                             {
                                 "t":  "2026-12-17T17:11:48+01:00",
                                 "who":  "Porter 1",
