@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T13:07:35+01:00",
+    "updated":  "2026-12-17T13:09:08+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:07:35+01:00"
+                             "updated":  "2026-12-17T13:09:08+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T12:07:09Z"
+                               "updated":  "2026-12-17T12:08:06Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T13:06:36+01:00"
+                        "state":  "waiting",
+                        "task":  "4 crew member(s) to finish",
+                        "since":  "2026-12-17T13:08:20+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -104,9 +104,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T12:06:51Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T12:07:55Z"
                     },
                     {
                         "id":  "Danny",
@@ -122,9 +122,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T67",
-                        "since":  "2026-12-17T12:06:40Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 35, 36, 37",
+                        "since":  "2026-12-17T12:07:43Z"
                     },
                     {
                         "id":  "Jens",
@@ -346,7 +346,7 @@
                                      "what":  "Clock and day survive a restart",
                                      "owner":  "Danny",
                                      "status":  "in progress",
-                                     "note":  ""
+                                     "note":  "pull request #37, Porter testing with #35, #36"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
