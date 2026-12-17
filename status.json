@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:48:56+01:00",
+    "updated":  "2026-12-17T21:49:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:48:56+01:00"
+                             "updated":  "2026-12-17T21:49:36+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:48:34Z"
+                               "updated":  "2026-12-17T20:49:26Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:46:03+01:00"
+                        "since":  "2026-12-17T21:49:27+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T20:48:19Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T20:49:10Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T20:48:12Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 46, 51",
+                        "since":  "2026-12-17T20:49:03Z"
                     },
                     {
                         "id":  "Jens",
