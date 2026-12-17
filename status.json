@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:38:10+01:00",
+    "updated":  "2026-12-17T17:38:47+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:38:10+01:00"
+                             "updated":  "2026-12-17T17:38:47+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:38:06Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:36:41+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating 1 crew",
+                        "since":  "2026-12-17T17:38:15+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:35:32+01:00"
+                        "state":  "working",
+                        "task":  "sticky Foreman waiting note",
+                        "since":  "2026-12-17T17:38:32+01:00"
                     },
                     {
                         "id":  "Tinus",
