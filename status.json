@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:22:10+01:00",
+    "updated":  "2026-12-17T18:22:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:22:10+01:00"
+                             "updated":  "2026-12-17T18:22:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:21:23Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:20:53+01:00"
+                        "since":  "2026-12-17T18:22:46+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -1706,33 +1706,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:22:01+01:00",
-                "callsToday":  115,
-                "tokensToday":  2397532,
-                "costToday":  3.1971,
+                "lastCall":  "2026-12-17T18:22:43+01:00",
+                "callsToday":  121,
+                "tokensToday":  2821655,
+                "costToday":  3.3143,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T18:22:01+01:00",
+                                   "t":  "2026-12-17T18:22:43+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:21:53+01:00",
+                                   "t":  "2026-12-17T18:22:39+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:21:50+01:00",
+                                   "t":  "2026-12-17T18:22:34+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:21:47+01:00",
+                                   "t":  "2026-12-17T18:22:29+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:21:42+01:00",
+                                   "t":  "2026-12-17T18:22:27+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                }
@@ -1746,6 +1746,11 @@
                                {
                                    "role":  "Scout",
                                    "task":  "Scout: FD-20, hidden runs must not depend on leftover saves",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scribe",
+                                   "task":  "Scribe: bring Docs/HARDCODED_TEXT.md up to date with today\u0027s merges",
                                    "since":  null
                                },
                                {
