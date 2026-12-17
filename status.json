@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:45:12+01:00",
+    "updated":  "2026-12-17T15:45:50+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:45:12+01:00"
+                             "updated":  "2026-12-17T15:45:50+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:37:07Z"
@@ -24,8 +24,8 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T15:24:44+01:00"
+                        "task":  "Overname: ronde en sprint 1 bewaken",
+                        "since":  "2026-12-17T15:45:48+01:00"
                     },
                     {
                         "id":  "Porter1",
