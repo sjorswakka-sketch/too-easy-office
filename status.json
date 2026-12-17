@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:51:45+01:00",
+    "updated":  "2026-12-17T13:52:50+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:51:45+01:00"
+                             "updated":  "2026-12-17T13:52:50+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:48:29Z"
@@ -23,8 +23,8 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "2 crew member(s) to finish",
+                        "state":  "working",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T13:50:30+01:00"
                     },
                     {
