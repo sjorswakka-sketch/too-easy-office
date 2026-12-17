@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T11:23:31+01:00",
+    "updated":  "2026-12-17T11:26:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:23:31+01:00"
+                             "updated":  "2026-12-17T11:26:42+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T10:16:20Z"
+                               "updated":  "2026-12-17T10:26:25Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T11:23:20+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:26:18+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -169,8 +169,8 @@
                                      "task":  "E1.S2.T1",
                                      "what":  "Rebuttal and Vorrak no longer walk through facades",
                                      "owner":  "Scribe",
-                                     "status":  "in progress",
-                                     "note":  "with E1.S2.T3: same file, `TEMissionThreat.cpp`"
+                                     "status":  "todo",
+                                     "note":  "review done, merge in today\u0027s combined round: they slide along facades (`M07Strikes`, `M02Walk`)"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -196,8 +196,17 @@
                                      "task":  "E1.S2.T3",
                                      "what":  "Implement that choice: Rebuttal strikes a standing hero less often (about every 8 s instead of 3 s)",
                                      "owner":  "Scribe",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "todo",
+                                     "note":  "review done, merge in today\u0027s combined round: 8 s standing, 3 s fighting"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T6",
+                                     "what":  "A grown Rebuttal (each absorbed punch makes him bigger) still overlaps facades by up to about 8 m: scale the clearance with his size, or squeeze him",
+                                     "owner":  "Scribe",
+                                     "status":  "todo",
+                                     "note":  "found 2026-12-17"
                                  },
                                  {
                                      "section":  "Head office (crew)",
