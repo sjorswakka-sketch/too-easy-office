@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:55:40+01:00",
+    "updated":  "2026-12-17T17:56:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:55:40+01:00"
+                             "updated":  "2026-12-17T17:56:21+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:55:40Z"
+                               "updated":  "2026-12-17T16:56:14Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:55:33+01:00"
+                        "since":  "2026-12-17T17:55:50+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-17T16:55:35Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T16:56:14Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T40",
-                        "since":  "2026-12-17T16:55:29Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:56:14Z"
                     },
                     {
                         "id":  "Perry",
@@ -596,8 +596,8 @@
                                      "task":  "T40",
                                      "what":  "M06 starts on its second step",
                                      "owner":  "Danny (Backend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "in progress",
+                                     "note":  "2026-12-17 evening"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -1315,6 +1315,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:56:26+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T40"
+                              },
                               {
                                   "t":  "2026-12-17T17:55:44+01:00",
                                   "who":  "Danny",
