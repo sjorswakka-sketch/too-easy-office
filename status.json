@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:11:30+01:00",
+    "updated":  "2026-12-17T21:12:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:11:30+01:00"
+                             "updated":  "2026-12-17T21:12:15+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:06:50Z"
@@ -651,7 +651,7 @@
                                      "what":  "Live Blender showroom: every asset side by side, well spaced, updated automatically while the crew works; Unreal stays the game and the push line (owner 2026-12-17)",
                                      "owner":  "Smith (Tools en build)",
                                      "status":  "done",
-                                     "note":  "2026-12-17: `Tools/Art/Showroom/`, 36 assets, watcher every 10 s, Blender open; Unreal export runs when a slot is free (1c276d5"
+                                     "note":  "2026-12-17, then dropped by the owner the same evening (screenshots instead); scripts kept in `Tools/Art/Showroom/`"
                                  },
                                  {
                                      "section":  "Head office (crew)",
