@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T12:10:38+01:00",
+    "updated":  "2026-12-17T12:11:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:10:38+01:00"
+                             "updated":  "2026-12-17T12:11:21+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T11:06:44Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T12:03:32+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T12:10:51+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T12:03:29+01:00"
+                        "state":  "working",
+                        "task":  "building that collapses by itself (test runs)",
+                        "since":  "2026-12-17T12:11:12+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -96,8 +96,8 @@
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "office live correctness fixes",
-                        "since":  "2026-12-17T11:59:14+01:00"
+                        "task":  "",
+                        "since":  "2026-12-17T12:11:17+01:00"
                     },
                     {
                         "id":  "Tinus",
