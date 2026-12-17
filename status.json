@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:32:25+01:00",
+    "updated":  "2026-12-17T18:33:08+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:32:25+01:00"
+                             "updated":  "2026-12-17T18:33:08+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:32:25+01:00"
+                        "since":  "2026-12-17T18:33:08+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "hint queue after the T53 tip",
-                        "since":  "2026-12-17T18:20:45+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T18:32:35+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "rename in tools and office",
-                        "since":  "2026-12-17T18:30:47+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T18:33:07+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -1142,6 +1142,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T18:33:07+01:00",
+                                "who":  "Smith",
+                                "text":  "rename in tools and office"
+                            },
+                            {
                                 "t":  "2026-12-17T18:31:43+01:00",
                                 "who":  "Scribe",
                                 "text":  "Scribe: rename the game in the documents people read (API)"
@@ -1735,35 +1740,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:31:57+01:00",
-                "callsToday":  134,
-                "tokensToday":  3019195,
-                "costToday":  3.5786,
+                "lastCall":  "2026-12-17T18:33:01+01:00",
+                "callsToday":  144,
+                "tokensToday":  3188221,
+                "costToday":  3.6923,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T18:31:57+01:00",
+                                   "t":  "2026-12-17T18:33:01+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-2 (loop)"
+                                   "label":  "agent Scribe-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:31:51+01:00",
+                                   "t":  "2026-12-17T18:32:59+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-2 (loop)"
+                                   "label":  "agent Scribe-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:31:49+01:00",
+                                   "t":  "2026-12-17T18:32:54+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-2 (loop)"
+                                   "label":  "agent Scribe-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:31:43+01:00",
+                                   "t":  "2026-12-17T18:32:52+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-2 (loop)"
+                                   "label":  "agent Scribe-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T18:31:41+01:00",
+                                   "t":  "2026-12-17T18:32:50+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-2 (loop)"
+                                   "label":  "agent Scribe-3 (loop)"
                                }
                            ],
                 "agents":  [
