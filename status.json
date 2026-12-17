@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:45:18+01:00",
+    "updated":  "2026-12-17T17:45:55+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:45:18+01:00"
+                             "updated":  "2026-12-17T17:45:55+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:41:51Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:42:12+01:00"
+                        "since":  "2026-12-17T17:45:54+01:00"
                     },
                     {
                         "id":  "Porter1",
