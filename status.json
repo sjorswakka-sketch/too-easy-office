@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:07:44+01:00",
+    "updated":  "2026-12-17T19:08:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:07:44+01:00"
+                             "updated":  "2026-12-17T19:08:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -1889,11 +1889,6 @@
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: rename the game in the documents people read",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Smith",
-                                   "task":  "Smith: one price table and the failure path of the API loop",
                                    "since":  null
                                },
                                {
