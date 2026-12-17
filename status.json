@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:46:35+01:00",
+    "updated":  "2026-12-17T17:47:13+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:46:35+01:00"
+                             "updated":  "2026-12-17T17:47:13+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:46:20Z"
@@ -164,7 +164,11 @@
                     }
                 ],
     "pullRequests":  [
-
+                         {
+                             "number":  38,
+                             "title":  "T53: Tip at the shockwave line: cue at the line, sentence after release, retire on behaviour",
+                             "state":  "open"
+                         }
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
