@@ -557,11 +557,21 @@ header .grow{flex:1}
     if(old&&old.parentNode)old.parentNode.removeChild(old); s.id="statusScript"; failed=false; example=isExample; render();
   }
   var DATA_URL="https://raw.githubusercontent.com/sjorswakka-sketch/too-easy-office/data/status.json";
+  /* raw.githubusercontent caches 5 min and ignores the query string; the contents API caches 60 s and
+     answers a conditional request (ETag, sent by cache:"no-cache") with a free 304. Raw stays the fallback
+     (for example when the API's 60 requests per hour for one address run out). */
+  var API_URL="https://api.github.com/repos/sjorswakka-sketch/too-easy-office/contents/status.json?ref=data";
+  function useData(d){
+    if(!d||!d.members)throw 0;
+    window.OFFICE_STATUS=d; failed=false; example=false; render();
+  }
   function reloadOnline(){
-    fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
-      if(!d||!d.members)throw 0;
-      window.OFFICE_STATUS=d; failed=false; example=false; render();
-    }).catch(function(){failed=true;renderUpdated();});
+    fetch(API_URL,{cache:"no-cache",headers:{"Accept":"application/vnd.github.raw+json"}})
+      .then(function(r){if(!r.ok)throw 0;return r.json();}).then(useData)
+      .catch(function(){
+        fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(useData)
+          .catch(function(){failed=true;renderUpdated();});
+      });
   }
   function reload(){
     if(ONLINE){reloadOnline();return;}
