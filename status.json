@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:09:26+01:00",
+    "updated":  "2026-12-17T21:10:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:09:26+01:00"
+                             "updated":  "2026-12-17T21:10:06+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:06:50Z"
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "2: realistic pedestrians and cars",
-                        "since":  "2026-12-17T20:09:27+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T21:09:33+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -1269,6 +1269,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T21:09:33+01:00",
+                                "who":  "Mason",
+                                "text":  "2: realistic pedestrians and cars"
+                            },
                             {
                                 "t":  "2026-12-17T21:07:27+01:00",
                                 "who":  "Mason",
