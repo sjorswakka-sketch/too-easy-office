@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:19:32+01:00",
+    "updated":  "2026-12-17T11:21:25+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:19:32+01:00"
+                             "updated":  "2026-12-17T11:21:25+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:16:20Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-17T11:19:26+01:00"
+                        "since":  "2026-12-17T11:21:16+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -77,9 +77,9 @@
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "sound design page",
-                        "since":  "2026-12-17T11:18:31+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:20:02+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -223,8 +223,8 @@
                                      "task":  "E3.S1.T1",
                                      "what":  "Sound design on one page: events, placeholders, audio API",
                                      "owner":  "Tuner",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `Docs/SOUND_DESIGN.md` (MetaSounds, 26 events"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -232,8 +232,8 @@
                                      "task":  "E3.S1.T2",
                                      "what":  "`TEAudio` layer with one master volume and placeholder cues",
                                      "owner":  "Tuner",
-                                     "status":  "blocked",
-                                     "note":  "on E3.S1.T1"
+                                     "status":  "todo",
+                                     "note":  "starts when an Unreal slot is free: at most three at once"
                                  },
                                  {
                                      "section":  "Head office (crew)",
