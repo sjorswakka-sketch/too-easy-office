@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:48:17+01:00",
+    "updated":  "2026-12-17T21:48:56+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:48:17+01:00"
+                             "updated":  "2026-12-17T21:48:56+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:48:12Z"
+                               "updated":  "2026-12-17T20:48:34Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T20:48:12Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T20:48:19Z"
                     },
                     {
                         "id":  "Danny",
