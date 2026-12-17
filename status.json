@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:06:27+01:00",
+    "updated":  "2026-12-17T16:07:07+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:06:27+01:00"
+                             "updated":  "2026-12-17T16:07:07+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 4 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -903,14 +903,14 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T16:07:10+01:00",
+                                "who":  "Smith",
+                                "text":  "Smith: one price table and the failure path of the API loop (API)"
+                            },
+                            {
                                 "t":  "2026-12-17T16:05:57+01:00",
                                 "who":  "Smith",
                                 "text":  "own API agent loop"
-                            },
-                            {
-                                "t":  "2026-12-17T16:05:09+01:00",
-                                "who":  "Scout",
-                                "text":  "You are Scout. Read PROJECT_STATE.md and write Docs/AI_LOOP_TEST.md with three f (API)"
                             },
                             {
                                 "t":  "2026-12-17T16:00:25+01:00",
@@ -1361,11 +1361,26 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:05:21+01:00",
-                "callsToday":  20,
-                "tokensToday":  78302,
-                "costToday":  0.5234,
+                "lastCall":  "2026-12-17T16:07:10+01:00",
+                "callsToday":  23,
+                "tokensToday":  118733,
+                "costToday":  0.6152,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T16:07:10+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-17T16:06:57+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-17T16:06:54+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-4 (loop)"
+                               },
                                {
                                    "t":  "2026-12-17T16:05:21+01:00",
                                    "model":  "claude-haiku-5-5",
@@ -1375,21 +1390,6 @@
                                    "t":  "2026-12-17T16:05:19+01:00",
                                    "model":  "claude-haiku-5-5",
                                    "label":  "agent Scout-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:05:18+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "agent Scout-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:05:15+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "agent Scout-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T15:58:41+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "fd19"
                                }
                            ],
                 "agents":  [
