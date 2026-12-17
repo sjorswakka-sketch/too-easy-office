@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:32:59+01:00",
+    "updated":  "2026-12-17T17:33:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:32:59+01:00"
+                             "updated":  "2026-12-17T17:33:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:28:01Z"
@@ -23,36 +23,36 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:30:12+01:00"
+                        "state":  "waiting",
+                        "task":  "Team wacht op Jens\u0027 kant, Naceur en playtesters; houdt alles draaiend",
+                        "since":  "2026-12-17T17:33:18+01:00"
                     },
                     {
                         "id":  "Porter1",
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:11:48+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:17+01:00"
                     },
                     {
                         "id":  "Porter2",
                         "name":  "Porter 2",
                         "role":  "Controle en PR\u0027s · Felix en Perry",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:47:56+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:17+01:00"
                     },
                     {
                         "id":  "Porter3",
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:34:49+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:17+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -68,54 +68,54 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:22:03+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:14+01:00"
                     },
                     {
                         "id":  "Mason",
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:59:36+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:15+01:00"
                     },
                     {
                         "id":  "Scribe",
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:19:50+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:15+01:00"
                     },
                     {
                         "id":  "Tuner",
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:44:32+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:15+01:00"
                     },
                     {
                         "id":  "Scout",
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:26:24+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:16+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:19:06+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters",
+                        "since":  "2026-12-17T17:33:16+01:00"
                     },
                     {
                         "id":  "Tinus",
