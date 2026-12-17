@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:16:08+01:00",
+    "updated":  "2026-12-17T20:16:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:16:08+01:00"
+                             "updated":  "2026-12-17T20:16:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -1914,11 +1914,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T19:34:22+01:00",
-                "callsToday":  149,
-                "tokensToday":  3241637,
-                "costToday":  3.8076,
+                "lastCall":  "2026-12-17T20:16:26+01:00",
+                "callsToday":  150,
+                "tokensToday":  3251263,
+                "costToday":  3.8749,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T20:16:26+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Tailor: monster references"
+                               },
                                {
                                    "t":  "2026-12-17T19:34:22+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1938,11 +1943,6 @@
                                    "t":  "2026-12-17T18:56:18+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Porter 1: PR 49 report"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:33:06+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-3 (loop)"
                                }
                            ],
                 "agents":  [
