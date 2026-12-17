@@ -1,0 +1,402 @@
+{
+    "updated":  "2026-12-17T11:07:37+01:00",
+    "sides":  {
+                  "hq":  {
+                             "updated":  "2026-12-17T11:07:37+01:00"
+                         },
+                  "jens":  {
+                               "updated":  "2026-12-17T10:06:15Z"
+                           }
+              },
+    "members":  [
+                    {
+                        "id":  "Sjors",
+                        "name":  "Sjors",
+                        "role":  "Founder",
+                        "group":  "founder",
+                        "state":  "working",
+                        "task":  "Directing",
+                        "since":  "2026-12-16T20:12:31+01:00"
+                    },
+                    {
+                        "id":  "Foreman",
+                        "name":  "Foreman",
+                        "role":  "Coördinator",
+                        "group":  "hq",
+                        "state":  "waiting",
+                        "task":  "2 crew member(s) to finish",
+                        "since":  "2026-12-17T11:06:20+01:00"
+                    },
+                    {
+                        "id":  "Porter",
+                        "name":  "Porter",
+                        "role":  "Test en merget",
+                        "group":  "hq",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T10:36:16+01:00"
+                    },
+                    {
+                        "id":  "Naceur",
+                        "name":  "Naceur",
+                        "role":  "Meedenker",
+                        "group":  "solo",
+                        "state":  "away",
+                        "task":  "uitgenodigd, nog niet geaccepteerd",
+                        "since":  "2026-12-17T10:55:32+01:00"
+                    },
+                    {
+                        "id":  "Tailor",
+                        "name":  "Tailor",
+                        "role":  "Personage en animatie",
+                        "group":  "workshop",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T08:52:33+01:00"
+                    },
+                    {
+                        "id":  "Mason",
+                        "name":  "Mason",
+                        "role":  "Wereld en sloop",
+                        "group":  "workshop",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T10:02:37+01:00"
+                    },
+                    {
+                        "id":  "Scribe",
+                        "name":  "Scribe",
+                        "role":  "Missies en verhaal",
+                        "group":  "workshop",
+                        "state":  "working",
+                        "task":  "Rebuttal hits and facades",
+                        "since":  "2026-12-17T11:01:17+01:00"
+                    },
+                    {
+                        "id":  "Tuner",
+                        "name":  "Tuner",
+                        "role":  "Spelgevoel en interface",
+                        "group":  "workshop",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T08:00:25+01:00"
+                    },
+                    {
+                        "id":  "Scout",
+                        "name":  "Scout",
+                        "role":  "Speltest en QA",
+                        "group":  "workshop",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T10:50:09+01:00"
+                    },
+                    {
+                        "id":  "Smith",
+                        "name":  "Smith",
+                        "role":  "Gereedschap en build",
+                        "group":  "workshop",
+                        "state":  "working",
+                        "task":  "2x: first packaged Windows build; office live on GitHub Pages",
+                        "since":  "2026-12-17T11:01:27+01:00"
+                    },
+                    {
+                        "id":  "Tinus",
+                        "name":  "Tinus",
+                        "role":  "Teamleider",
+                        "group":  "branch",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T09:23:26Z"
+                    },
+                    {
+                        "id":  "Danny",
+                        "name":  "Danny",
+                        "role":  "Backend",
+                        "group":  "branch",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T09:19:21Z"
+                    },
+                    {
+                        "id":  "Perry",
+                        "name":  "Perry",
+                        "role":  "Controle en PR\u0027s",
+                        "group":  "branch",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T09:36:03Z"
+                    },
+                    {
+                        "id":  "Jens",
+                        "name":  "Jens",
+                        "role":  "Op afstand",
+                        "group":  "branch",
+                        "state":  "away",
+                        "task":  "",
+                        "since":  "2026-12-16T17:41:41Z"
+                    },
+                    {
+                        "id":  "Felix",
+                        "name":  "Felix",
+                        "role":  "Frontend en visuals",
+                        "group":  "branch",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T08:58:22Z"
+                    }
+                ],
+    "pullRequests":  [
+
+                     ],
+    "sprint":  {
+                   "name":  "Sprint 1",
+                   "dates":  "Thursday 2026-12-17 to Tuesday 2026-12-22 18:00",
+                   "goal":  "no known bugs in the missions and the world, and the first steps of the missing basics (a packaged build and the sound plumbing), so that Sjors\u0027 first real play session is about feel, not bugs.",
+                   "end":  "2026-12-22T18:00:00+01:00",
+                   "tasks":  [
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S1",
+                                     "task":  "E1.S1.T1",
+                                     "what":  "Merge and test Jens\u0027 pull requests for E1.S1 and E1.S3 as they arrive",
+                                     "owner":  "Porter",
+                                     "status":  "todo",
+                                     "note":  "per pull request"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T1",
+                                     "what":  "Rebuttal and Vorrak no longer walk through facades",
+                                     "owner":  "Scribe",
+                                     "status":  "in progress",
+                                     "note":  "with E1.S2.T3: same file, `TEMissionThreat.cpp`"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T4",
+                                     "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
+                                     "owner":  "Mason",
+                                     "status":  "todo",
+                                     "note":  "starts when Scribe or Porter is done: at most two Unreal jobs at once"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T2",
+                                     "what":  "Decision: how Rebuttal treats a standing hero",
+                                     "owner":  "Sjors",
+                                     "status":  "done",
+                                     "note":  "2026-12-17: slower hits"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T3",
+                                     "what":  "Implement that choice: Rebuttal strikes a standing hero less often (about every 8 s instead of 3 s)",
+                                     "owner":  "Scribe",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S4",
+                                     "task":  "E3.S4.T1",
+                                     "what":  "First packaged Windows build (Development)",
+                                     "owner":  "Smith",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S4",
+                                     "task":  "E3.S4.T2",
+                                     "what":  "Play M01 from the package and quit; size and start time noted",
+                                     "owner":  "Scout",
+                                     "status":  "blocked",
+                                     "note":  "on E3.S4.T1"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S1",
+                                     "task":  "E3.S1.T1",
+                                     "what":  "Sound design on one page: events, placeholders, audio API",
+                                     "owner":  "Tuner",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S1",
+                                     "task":  "E3.S1.T2",
+                                     "what":  "`TEAudio` layer with one master volume and placeholder cues",
+                                     "owner":  "Tuner",
+                                     "status":  "blocked",
+                                     "note":  "on E3.S1.T1"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S1",
+                                     "task":  "E2.S1.T1",
+                                     "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
+                                     "owner":  "Sjors",
+                                     "status":  "todo",
+                                     "note":  "when he has time"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S1",
+                                     "task":  "E2.S1.T2",
+                                     "what":  "Turn Sjors\u0027 notes into stories",
+                                     "owner":  "Scout",
+                                     "status":  "blocked",
+                                     "note":  "on E2.S1.T1"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E8.S1",
+                                     "task":  "E8.S1.T1",
+                                     "what":  "Paste Naceur\u0027s answers into part 1 and group them",
+                                     "owner":  "Scout",
+                                     "status":  "blocked",
+                                     "note":  "on N01 to N03"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T71",
+                                     "what":  "M04 arena stands count as protected",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T70",
+                                     "what":  "M01 counts damage until its result shows",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T67",
+                                     "what":  "Clock and day survive a restart",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T68",
+                                     "what":  "Deadline lines name the real time",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  "after T65"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T40",
+                                     "what":  "M06 starts on its second step",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  "after T65"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T39",
+                                     "what":  "World event grading tolerance and resolved objective",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  "if room"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S1",
+                                     "task":  "T38",
+                                     "what":  "News blames the hero only for his own damage",
+                                     "owner":  "Danny",
+                                     "status":  "todo",
+                                     "note":  "if room"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S3",
+                                     "task":  "T65",
+                                     "what":  "Apply the seven approved proofread suggestions",
+                                     "owner":  "Perry",
+                                     "status":  "todo",
+                                     "note":  "first: it unblocks T68, T40"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E1.S3",
+                                     "task":  "T63",
+                                     "what":  "Spelling and wording rule for the data validator",
+                                     "owner":  "Perry",
+                                     "status":  "todo",
+                                     "note":  "after T65"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S2",
+                                     "task":  "T66 step 1",
+                                     "what":  "Ulmgrath: three silhouettes for Sjors to pick",
+                                     "owner":  "Felix",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E3.S2",
+                                     "task":  "T69",
+                                     "what":  "Menus, settings and accessibility: design and wireframes",
+                                     "owner":  "Felix",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E6.S1",
+                                     "task":  "T05",
+                                     "what":  "Name check against games, films and brands",
+                                     "owner":  "Tinus",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Others",
+                                     "story":  "E8.S1",
+                                     "task":  "N01 to N03",
+                                     "what":  "Hello and setup, player guide notes, wish list",
+                                     "owner":  "Naceur",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Others",
+                                     "story":  "E5.S2",
+                                     "task":  "E5.S2.T1",
+                                     "what":  "Pick one Ulmgrath silhouette",
+                                     "owner":  "Sjors",
+                                     "status":  "blocked",
+                                     "note":  "on T66 step 1"
+                                 },
+                                 {
+                                     "section":  "Others",
+                                     "story":  "E3.S2",
+                                     "task":  "E3.S2.T1",
+                                     "what":  "Pick the accessibility items from T69",
+                                     "owner":  "Sjors",
+                                     "status":  "blocked",
+                                     "note":  "on T69"
+                                 }
+                             ]
+               }
+}
