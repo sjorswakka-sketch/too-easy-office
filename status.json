@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T13:02:20+01:00",
+    "updated":  "2026-12-17T13:03:34+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:02:20+01:00"
+                             "updated":  "2026-12-17T13:03:34+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T12:02:10Z"
+                               "updated":  "2026-12-17T12:03:25Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "4 crew member(s) to finish",
-                        "since":  "2026-12-17T13:02:20+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T13:03:26+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -68,9 +68,9 @@
                         "name":  "Scribe",
                         "role":  "Missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "new title shortlist",
-                        "since":  "2026-12-17T13:02:05+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:03:28+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -104,9 +104,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T12:02:10Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T12:02:21Z"
                     },
                     {
                         "id":  "Danny",
@@ -122,9 +122,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 33",
-                        "since":  "2026-12-17T11:58:01Z"
+                        "state":  "working",
+                        "task":  "T71",
+                        "since":  "2026-12-17T12:02:21Z"
                     },
                     {
                         "id":  "Jens",
@@ -146,6 +146,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  35,
+                             "title":  "T70: M01 counts damage during its ending lines",
+                             "state":  "open"
+                         },
                          {
                              "number":  33,
                              "title":  "T65: Apply the seven proofread suggestions",
