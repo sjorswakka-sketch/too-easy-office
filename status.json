@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T15:06:12+01:00",
+    "updated":  "2026-12-17T15:06:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:06:12+01:00"
+                             "updated":  "2026-12-17T15:06:52+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T13:56:43Z"
+                               "updated":  "2026-12-17T14:06:48Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-17T14:33:37+01:00"
+                        "since":  "2026-12-17T15:06:44+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "findings board and backlog order",
-                        "since":  "2026-12-17T15:03:30+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:06:26+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -358,8 +358,8 @@
                                      "task":  "E1.S2.T8",
                                      "what":  "Traffic keeps out of a defeated threat\u0027s rubble (pulled in 2026-12-17)",
                                      "owner":  "Mason",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 9 pieces blocked, 0 cars through"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -367,8 +367,8 @@
                                      "task":  "E1.S2.T9",
                                      "what":  "Prove collision damage still works on a punched building (pulled in 2026-12-17)",
                                      "owner":  "Mason",
-                                     "status":  "todo",
-                                     "note":  "after E1.S2.T8, same agent"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: it works (`SqueezePunched`); finding: a heavy hit fells the whole punched building"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -625,18 +625,9 @@
                                  {
                                      "section":  "Bugs at the top (open findings)",
                                      "story":  "2",
-                                     "task":  "FD-5",
-                                     "what":  "E1.S2.T8",
-                                     "owner":  "Traffic keeps out of a defeated threat\u0027s rubble (carried over only if not done in sprint 1)",
-                                     "status":  "todo",
-                                     "note":  "Mason"
-                                 },
-                                 {
-                                     "section":  "Bugs at the top (open findings)",
-                                     "story":  "3",
-                                     "task":  "FD-6",
-                                     "what":  "E1.S2.T9",
-                                     "owner":  "Prove collision damage on a punched building (carried over only if not done in sprint 1)",
+                                     "task":  "FD-16",
+                                     "what":  "E1.S2.T10",
+                                     "owner":  "A heavy hit on a punched building breaks the pieces near the contact, not the whole building (`SqueezePunched`: not 100 %)",
                                      "status":  "todo",
                                      "note":  "Mason"
                                  }
@@ -829,6 +820,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:06:26+01:00",
+                                "who":  "Scout",
+                                "text":  "findings board and backlog order"
+                            },
                             {
                                 "t":  "2026-12-17T15:06:00+01:00",
                                 "who":  "Mason",
