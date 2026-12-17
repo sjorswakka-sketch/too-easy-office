@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:35:37+01:00",
+    "updated":  "2026-12-17T14:36:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:35:37+01:00"
+                             "updated":  "2026-12-17T14:36:18+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:26:28Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -385,8 +385,8 @@
                                      "task":  "E6.S1.T2",
                                      "what":  "`Docs/THIRD_PARTY.md`: every third-party asset with its licence (pulled in 2026-12-17)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 12 items, no blocker for a packaged game; repo must stay private (Fab-derived assets in git"
                                  },
                                  {
                                      "section":  "Head office (crew)",
