@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:31:13+01:00",
+    "updated":  "2026-12-17T14:31:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:31:13+01:00"
+                             "updated":  "2026-12-17T14:31:52+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:26:28Z"
@@ -322,8 +322,8 @@
                                      "task":  "E7.S1.T12",
                                      "what":  "Fix the 7 bugs from Scout\u0027s office QA (`Docs/PLAYTEST_OFFICE_2026-12-17.md`)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: online data 23 to 63 s old, phone text 10 px or more (8b3c839"
                                  },
                                  {
                                      "section":  "Head office (crew)",
