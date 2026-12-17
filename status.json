@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:59:40+01:00",
+    "updated":  "2026-12-17T16:00:25+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:59:40+01:00"
+                             "updated":  "2026-12-17T16:00:25+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 3 crew",
+                        "task":  "Coordinating 4 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "repo size check and FD-19",
+                        "task":  "Reply OK (API)",
                         "since":  "2026-12-17T15:59:02+01:00"
                     },
                     {
@@ -483,6 +483,15 @@
                                      "story":  "E5.S3",
                                      "task":  "E5.S3.T7",
                                      "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS); with FD-19 (API agent launcher: office call and error line)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T17",
+                                     "what":  "Office: the done list as a styled column right of the studios (below on a phone), all items per studio, no test or failed runs counted as done (owner\u0027s request 2026-12-17)",
                                      "owner":  "Smith (Tools en build)",
                                      "status":  "in progress",
                                      "note":  ""
@@ -894,6 +903,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T16:00:25+01:00",
+                                "who":  "Smith",
+                                "text":  "done column beside studios"
+                            },
                             {
                                 "t":  "2026-12-17T15:58:10+01:00",
                                 "who":  "Smith",
