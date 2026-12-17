@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:42:10+01:00",
+    "updated":  "2026-12-17T14:43:02+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:42:10+01:00"
+                             "updated":  "2026-12-17T14:43:02+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:36:33Z"
@@ -607,6 +607,547 @@
                              ]
                },
     "done":  {
+                 "hq":  [
+                            {
+                                "t":  "2026-12-17T14:35:32+01:00",
+                                "who":  "Smith",
+                                "text":  "third-party assets and licences"
+                            },
+                            {
+                                "t":  "2026-12-17T14:31:04+01:00",
+                                "who":  "Scout",
+                                "text":  "M04Stands punches before the screenshot, M04Arena walk ends inside the radius"
+                            },
+                            {
+                                "t":  "2026-12-17T14:30:58+01:00",
+                                "who":  "Smith",
+                                "text":  "fixes from Scout\u0027s office QA pass"
+                            },
+                            {
+                                "t":  "2026-12-17T14:16:38+01:00",
+                                "who":  "Scout",
+                                "text":  "live office QA pass"
+                            },
+                            {
+                                "t":  "2026-12-17T14:00:04+01:00",
+                                "who":  "Smith",
+                                "text":  "office bug sweep (animation after clicks, multi-task desks, counts, phone, studio styles)"
+                            },
+                            {
+                                "t":  "2026-12-17T13:46:17+01:00",
+                                "who":  "Mason",
+                                "text":  "no self-collapse (collision damage off until the first damaging punch), [Collapse] cause lines, Squeeze scenario"
+                            },
+                            {
+                                "t":  "2026-12-17T13:44:04+01:00",
+                                "who":  "Mason",
+                                "text":  "the building that collapsed by itself"
+                            },
+                            {
+                                "t":  "2026-12-17T13:21:48+01:00",
+                                "who":  "Smith",
+                                "text":  "office back to the top-down style, richer detail, activity icons"
+                            },
+                            {
+                                "t":  "2026-12-17T13:20:01+01:00",
+                                "who":  "Scribe",
+                                "text":  "three T65 lines wired"
+                            },
+                            {
+                                "t":  "2026-12-17T13:03:11+01:00",
+                                "who":  "Scribe",
+                                "text":  "title shortlist"
+                            },
+                            {
+                                "t":  "2026-12-17T12:58:03+01:00",
+                                "who":  "Smith",
+                                "text":  "true isometric office, bigger characters"
+                            },
+                            {
+                                "t":  "2026-12-17T12:57:51+01:00",
+                                "who":  "Smith",
+                                "text":  "agents resumed by message show as working (transcript activity)"
+                            },
+                            {
+                                "t":  "2026-12-17T12:43:55+01:00",
+                                "who":  "Smith",
+                                "text":  "isometric pixel-art office with walking characters"
+                            },
+                            {
+                                "t":  "2026-12-17T12:15:00+01:00",
+                                "who":  "Scribe",
+                                "text":  "a grown Rebuttal squeezes through streets instead of overlapping facades"
+                            },
+                            {
+                                "t":  "2026-12-17T12:10:42+01:00",
+                                "who":  "Smith",
+                                "text":  "office agents clear on stop; online data fresh"
+                            },
+                            {
+                                "t":  "2026-12-17T11:31:08+01:00",
+                                "who":  "Smith",
+                                "text":  "playtest builds from GitHub"
+                            },
+                            {
+                                "t":  "2026-12-17T11:30:39+01:00",
+                                "who":  "Tuner",
+                                "text":  "TEAudio layer"
+                            },
+                            {
+                                "t":  "2026-12-17T11:26:06+01:00",
+                                "who":  "Scribe",
+                                "text":  "Rebuttal strikes a standing hero more slowly; threats walk around facades"
+                            },
+                            {
+                                "t":  "2026-12-17T11:22:27+01:00",
+                                "who":  "Scout",
+                                "text":  "package check in check.ps1"
+                            },
+                            {
+                                "t":  "2026-12-17T11:19:48+01:00",
+                                "who":  "Tuner",
+                                "text":  "sound design for sprint 1"
+                            },
+                            {
+                                "t":  "2026-12-17T11:17:33+01:00",
+                                "who":  "Scout",
+                                "text":  "M01 in the packaged build"
+                            },
+                            {
+                                "t":  "2026-12-17T11:14:49+01:00",
+                                "who":  "Smith",
+                                "text":  "first packaged Windows build"
+                            },
+                            {
+                                "t":  "2026-12-17T11:09:06+01:00",
+                                "who":  "Smith",
+                                "text":  "office live on GitHub Pages"
+                            },
+                            {
+                                "t":  "2026-12-17T10:55:18+01:00",
+                                "who":  "Smith",
+                                "text":  "sprint board in the office"
+                            },
+                            {
+                                "t":  "2026-12-17T10:50:01+01:00",
+                                "who":  "Scout",
+                                "text":  "product backlog (Scrum)"
+                            },
+                            {
+                                "t":  "2026-12-17T10:40:01+01:00",
+                                "who":  "Smith",
+                                "text":  "desk for Naceur"
+                            },
+                            {
+                                "t":  "2026-12-17T10:02:51+01:00",
+                                "who":  "Mason",
+                                "text":  "sky polish (exposure by time of day, stars, moon, twilight glow, clouds)"
+                            },
+                            {
+                                "t":  "2026-12-17T10:02:27+01:00",
+                                "who":  "Mason",
+                                "text":  "sky polish through the day cycle"
+                            },
+                            {
+                                "t":  "2026-12-17T09:32:55+01:00",
+                                "who":  "Mason",
+                                "text":  "the world around the district"
+                            },
+                            {
+                                "t":  "2026-12-17T09:20:35+01:00",
+                                "who":  "Mason",
+                                "text":  "night lights with MegaLights"
+                            },
+                            {
+                                "t":  "2026-12-17T09:00:09+01:00",
+                                "who":  "Mason",
+                                "text":  "post-process look, warmer sun, fog, TSR 75 %"
+                            },
+                            {
+                                "t":  "2026-12-17T08:59:45+01:00",
+                                "who":  "Mason",
+                                "text":  "global look, sun and fog, TSR"
+                            },
+                            {
+                                "t":  "2026-12-17T08:52:17+01:00",
+                                "who":  "Tailor",
+                                "text":  "hero face expressions"
+                            },
+                            {
+                                "t":  "2026-12-17T08:34:00+01:00",
+                                "who":  "Mason",
+                                "text":  "graphics inventory"
+                            },
+                            {
+                                "t":  "2026-12-17T08:27:15+01:00",
+                                "who":  "Tailor",
+                                "text":  "feet in the super sprint, turn on the spot, foot placement"
+                            },
+                            {
+                                "t":  "2026-12-17T07:53:49+01:00",
+                                "who":  "Tuner",
+                                "text":  "people back away from a charging hero, meter warns about people in range"
+                            },
+                            {
+                                "t":  "2026-12-17T07:51:39+01:00",
+                                "who":  "Scribe",
+                                "text":  "looser Rebuttal tiers, tough enemies"
+                            },
+                            {
+                                "t":  "2026-12-17T07:26:32+01:00",
+                                "who":  "Scribe",
+                                "text":  "M04 intro cut"
+                            },
+                            {
+                                "t":  "2026-12-17T07:02:23+01:00",
+                                "who":  "Scribe",
+                                "text":  "start view and M04 arena"
+                            },
+                            {
+                                "t":  "2026-12-17T06:54:57+01:00",
+                                "who":  "Tailor",
+                                "text":  "robe hangs in motion, creator camera kept clear, creator polish"
+                            },
+                            {
+                                "t":  "2026-12-17T06:44:03+01:00",
+                                "who":  "Tuner",
+                                "text":  "threat names, camera nudge, small obstacles"
+                            },
+                            {
+                                "t":  "2026-12-16T19:47:06+01:00",
+                                "who":  "Tailor",
+                                "text":  "garments no longer show through each other"
+                            },
+                            {
+                                "t":  "2026-12-16T19:36:34+01:00",
+                                "who":  "Scribe",
+                                "text":  "mission flow, plan steps 0.1 to 0.4"
+                            },
+                            {
+                                "t":  "2026-12-16T19:08:17+01:00",
+                                "who":  "Tuner",
+                                "text":  "HUD readable and free of overlaps"
+                            },
+                            {
+                                "t":  "2026-12-16T19:08:06+01:00",
+                                "who":  "Mason",
+                                "text":  "Facade follow-ups"
+                            },
+                            {
+                                "t":  "2026-12-16T19:03:12+01:00",
+                                "who":  "Porter",
+                                "text":  "Jens\u0027 pull requests 6 to 10"
+                            },
+                            {
+                                "t":  "2026-12-16T18:51:52+01:00",
+                                "who":  "Scout",
+                                "text":  "full playthrough and sorting of its findings"
+                            },
+                            {
+                                "t":  "2026-12-16T16:50:22+01:00",
+                                "who":  "Crew",
+                                "text":  "Building kit decoration (former Jens T04)"
+                            },
+                            {
+                                "t":  "2026-12-16T09:45:02+01:00",
+                                "who":  "MetaHuman integration agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T07:07:26+01:00",
+                                "who":  "Game feel agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T01:37:37+01:00",
+                                "who":  "Story agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-16T01:37:37+01:00",
+                                "who":  "Mission agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-16T01:37:37+01:00",
+                                "who":  "QA agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-16T00:28:58+01:00",
+                                "who":  "Integration agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-16T00:28:58+01:00",
+                                "who":  "Story agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T00:28:58+01:00",
+                                "who":  "Art agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T00:28:58+01:00",
+                                "who":  "Mission agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T00:28:58+01:00",
+                                "who":  "QA agent",
+                                "text":  "Phase 4: story"
+                            },
+                            {
+                                "t":  "2026-12-16T00:04:50+01:00",
+                                "who":  "MetaHuman agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-15T19:37:40+01:00",
+                                "who":  "Creator agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-15T19:37:40+01:00",
+                                "who":  "Systems agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-15T19:37:40+01:00",
+                                "who":  "World agent",
+                                "text":  "Phase 3: expansion"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "Architecture agent",
+                                "text":  "Phase 1: foundation"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "Player agent",
+                                "text":  "Phase 1: foundation"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "World agent",
+                                "text":  "Phase 1: foundation"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "QA agent",
+                                "text":  "Phase 1: foundation"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "Destruction agent",
+                                "text":  "Phase 2: vertical slice"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "Systems agent",
+                                "text":  "Phase 2: vertical slice"
+                            },
+                            {
+                                "t":  "2026-12-15T19:33:25+01:00",
+                                "who":  "QA agent",
+                                "text":  "Phase 2: vertical slice"
+                            },
+                            {
+                                "t":  "2026-12-15T19:19:23+01:00",
+                                "who":  "Story agent",
+                                "text":  "Phase 2: vertical slice"
+                            },
+                            {
+                                "t":  "2026-12-15T19:19:23+01:00",
+                                "who":  "Mission agent",
+                                "text":  "Phase 2: vertical slice"
+                            }
+                        ],
+                 "jens":  [
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #37",
+                                  "text":  "T67: Clock and day survive a restart (story save)"
+                              },
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #36",
+                                  "text":  "T71: M04 arena stands count as protected"
+                              },
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #35",
+                                  "text":  "T70: M01 counts damage during its ending lines"
+                              },
+                              {
+                                  "t":  "2026-12-17T13:06:53+01:00",
+                                  "who":  "PR #33",
+                                  "text":  "T65: Apply the seven proofread suggestions"
+                              },
+                              {
+                                  "t":  "2026-12-17T12:59:31+01:00",
+                                  "who":  "PR #34",
+                                  "text":  "T05: Name check, first screening"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:35:17+01:00",
+                                  "who":  "PR #32",
+                                  "text":  "T42: Remove the M07 result hook that T13 made redundant"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:35:17+01:00",
+                                  "who":  "PR #31",
+                                  "text":  "T54: Derived punch intent from the mission subsystem"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:22:01+01:00",
+                                  "who":  "PR #30",
+                                  "text":  "T56: Hero past the edge of the map falls for ever"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:21:31+01:00",
+                                  "who":  "PR #29",
+                                  "text":  "T58: Alt-Tab while charging throws the punch"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:15:29+01:00",
+                                  "who":  "PR #28",
+                                  "text":  "T55: punch next to a wall hits the wall, not the enemy"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:03:03+01:00",
+                                  "who":  "PR #27",
+                                  "text":  "T34: Text length check in validate_data"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:20:21+01:00",
+                                  "who":  "PR #21",
+                                  "text":  "T24: save games survive damaged or old files"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #20",
+                                  "text":  "T47: remains no longer take the punch from a live enemy within reach"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #19",
+                                  "text":  "T45: a stagger of 0 no longer locks movement, a weaker hit no longer shortens one"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #18",
+                                  "text":  "T46: a heavy hit cancels trigger and jump charges too"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #17",
+                                  "text":  "T43: punch held at the power cap carries on from the cap"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #16",
+                                  "text":  "T37: Result panel text matches the result, end card is clean"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #25",
+                                  "text":  "T10: Report of hard-coded player text"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #24",
+                                  "text":  "T14: Player guide"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #23",
+                                  "text":  "T31: Pull request and issue templates"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:53:32+01:00",
+                                  "who":  "PR #22",
+                                  "text":  "T15: Repository README"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #15",
+                                  "text":  "T20: Console command reference generator"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #14",
+                                  "text":  "T44: Hints not counted while hidden"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #13",
+                                  "text":  "T36: Subtitle centring and the detent tip"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #12",
+                                  "text":  "T41: M01 waits for late damage before it decides"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:40:22+01:00",
+                                  "who":  "PR #11",
+                                  "text":  "T35: looping threat lines stop repeating after two rounds"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:03:30+01:00",
+                                  "who":  "PR #10",
+                                  "text":  "T21: code review of the player code"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #9",
+                                  "text":  "T08: Data validator that runs without the engine"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #7",
+                                  "text":  "T12: abort world events when a mission starts"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #6",
+                                  "text":  "T13: scripted missions wait for the damage before they decide"
+                              },
+                              {
+                                  "t":  "2026-12-16T18:55:46+01:00",
+                                  "who":  "PR #8",
+                                  "text":  "T11: M06 bag spawn no longer clears the area"
+                              },
+                              {
+                                  "t":  "2026-12-16T18:17:39+01:00",
+                                  "who":  "PR #5",
+                                  "text":  "T06: proofread game text and docs"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:09:10+01:00",
+                                  "who":  "PR #3",
+                                  "text":  "T01: M06 carrier bag sits in the hero\u0027s hand"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:08:30+01:00",
+                                  "who":  "PR #2",
+                                  "text":  "T02: M07 Town result panel shows the full collateral"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:08:30+01:00",
+                                  "who":  "PR #1",
+                                  "text":  "T03: context hint counts persist between sessions"
+                              },
+                              {
+                                  "t":  "2026-12-16T16:50:29+01:00",
+                                  "who":  "PR #4",
+                                  "text":  "T07: read-only review of the mission and story code"
+                              }
+                          ],
+                 "solo:Naceur":  [
 
+                                 ]
              }
 }
