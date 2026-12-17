@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:36:29+01:00",
+    "updated":  "2026-12-17T18:37:09+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:36:29+01:00"
+                             "updated":  "2026-12-17T18:37:09+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:35:56+01:00"
+                        "since":  "2026-12-17T18:37:07+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -164,6 +164,21 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  50,
+                             "title":  "T39: World event grading tolerance and the resolved objective",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  49,
+                             "title":  "T73: News and the Late result use the moved deadline",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  48,
+                             "title":  "T72: Licence texts re-read; two gaps before release",
+                             "state":  "open"
+                         },
                          {
                              "number":  46,
                              "title":  "T51: Car reference sheets (part one)",
