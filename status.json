@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:13:42+01:00",
+    "updated":  "2026-12-17T11:15:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:13:42+01:00"
+                             "updated":  "2026-12-17T11:15:40+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:06:15Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T11:13:28+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:14:59+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -86,18 +86,18 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T10:50:09+01:00"
+                        "state":  "working",
+                        "task":  "play M01 in the package",
+                        "since":  "2026-12-17T11:15:23+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "first packaged Windows build",
-                        "since":  "2026-12-17T11:01:27+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:15:00+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -179,7 +179,7 @@
                                      "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
                                      "owner":  "Mason",
                                      "status":  "todo",
-                                     "note":  "starts when Scribe or Porter is done: at most two Unreal jobs at once"
+                                     "note":  "Friday 2026-12-18: 40 runs, on the next day\u0027s budget"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -205,8 +205,8 @@
                                      "task":  "E3.S4.T1",
                                      "what":  "First packaged Windows build (Development)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 1.7 GB, 6 min, starts and quits hidden"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -214,8 +214,8 @@
                                      "task":  "E3.S4.T2",
                                      "what":  "Play M01 from the package and quit; size and start time noted",
                                      "owner":  "Scout",
-                                     "status":  "blocked",
-                                     "note":  "on E3.S4.T1"
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
