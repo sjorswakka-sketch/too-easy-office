@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:17:24+01:00",
+    "updated":  "2026-12-17T21:18:04+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:17:24+01:00"
+                             "updated":  "2026-12-17T21:18:04+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:17:05Z"
+                               "updated":  "2026-12-17T20:17:27Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:16:40+01:00"
+                        "since":  "2026-12-17T21:17:55+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T20:17:05Z"
+                        "state":  "waiting",
+                        "task":  "Felix",
+                        "since":  "2026-12-17T20:17:12Z"
                     },
                     {
                         "id":  "Danny",
