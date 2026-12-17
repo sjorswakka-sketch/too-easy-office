@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:10:13+01:00",
+    "updated":  "2026-12-17T15:11:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:10:13+01:00"
+                             "updated":  "2026-12-17T15:11:15+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:06:48Z"
@@ -24,13 +24,13 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:06:44+01:00"
                     },
                     {
                         "id":  "Porter1",
                         "name":  "Porter 1",
-                        "role":  "Test en merget · code Danny",
+                        "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
@@ -39,7 +39,7 @@
                     {
                         "id":  "Porter2",
                         "name":  "Porter 2",
-                        "role":  "Test en merget · Felix en Perry",
+                        "role":  "Controle en PR\u0027s · Felix en Perry",
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
@@ -48,7 +48,7 @@
                     {
                         "id":  "Porter3",
                         "name":  "Porter 3",
-                        "role":  "Test en merget · tekst en Tinus, Naceur, Chiel",
+                        "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "office role labels by function",
-                        "since":  "2026-12-17T15:08:20+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:10:29+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -829,6 +829,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:10:29+01:00",
+                                "who":  "Smith",
+                                "text":  "office role labels by function"
+                            },
                             {
                                 "t":  "2026-12-17T15:09:11+01:00",
                                 "who":  "Scout",
