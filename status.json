@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:45:55+01:00",
+    "updated":  "2026-12-17T17:46:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:45:55+01:00"
+                             "updated":  "2026-12-17T17:46:35+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:41:51Z"
+                               "updated":  "2026-12-17T16:46:20Z"
                            }
               },
     "members":  [
@@ -123,8 +123,8 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Felix",
-                        "since":  "2026-12-17T16:41:34Z"
+                        "task":  "Perry",
+                        "since":  "2026-12-17T16:46:09Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:16:25Z"
+                        "state":  "working",
+                        "task":  "T53",
+                        "since":  "2026-12-17T16:46:04Z"
                     },
                     {
                         "id":  "Jens",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T53",
-                        "since":  "2026-12-17T16:41:25Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:45:57Z"
                     }
                 ],
     "pullRequests":  [
@@ -1306,6 +1306,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:46:39+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T53"
+                              },
                               {
                                   "t":  "2026-12-17T17:42:13+01:00",
                                   "who":  "Danny",
