@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:00:25+01:00",
+    "updated":  "2026-12-17T16:01:02+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:00:25+01:00"
+                             "updated":  "2026-12-17T16:01:02+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -114,8 +114,8 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "Reply OK (API)",
-                        "since":  "2026-12-17T15:59:02+01:00"
+                        "task":  "2 taken: repo size check and FD-19; done column beside studios",
+                        "since":  "2026-12-17T16:01:05+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -903,6 +903,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T16:00:41+01:00",
+                                "who":  "Smith",
+                                "text":  "FD-19 test task (API)"
+                            },
                             {
                                 "t":  "2026-12-17T16:00:25+01:00",
                                 "who":  "Smith",
