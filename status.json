@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:46:05+01:00",
+    "updated":  "2026-12-17T19:46:45+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:46:05+01:00"
+                             "updated":  "2026-12-17T19:46:45+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T19:45:55+01:00"
+                        "since":  "2026-12-17T19:46:45+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -115,7 +115,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T19:45:56+01:00"
+                        "since":  "2026-12-17T19:46:33+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -605,8 +605,8 @@
                                      "task":  "E6.S2.T8",
                                      "what":  "Second playtest release, as up to date as possible, under the new name (owner 2026-12-17 evening)",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `playtest-2026-12-17-2` (packaged from a clean worktree; M01 Clean A in the package; zip 1.1 GB with JustPoppingOut.exe and LICENCE.txt"
                                  },
                                  {
                                      "section":  "Head office (crew)",
