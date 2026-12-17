@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:17:40+01:00",
+    "updated":  "2026-12-17T11:19:32+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:17:40+01:00"
+                             "updated":  "2026-12-17T11:19:32+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:16:20Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-17T11:17:34+01:00"
+                        "since":  "2026-12-17T11:19:26+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T10:02:37+01:00"
+                        "state":  "working",
+                        "task":  "building that collapses by itself",
+                        "since":  "2026-12-17T11:18:23+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -77,18 +77,18 @@
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T08:00:25+01:00"
+                        "state":  "working",
+                        "task":  "sound design page",
+                        "since":  "2026-12-17T11:18:31+01:00"
                     },
                     {
                         "id":  "Scout",
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:17:38+01:00"
+                        "state":  "working",
+                        "task":  "package step in check.ps1",
+                        "since":  "2026-12-17T11:18:39+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -178,8 +178,8 @@
                                      "task":  "E1.S2.T4",
                                      "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
                                      "owner":  "Mason",
-                                     "status":  "todo",
-                                     "note":  "Friday 2026-12-18: 40 runs, on the next day\u0027s budget"
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -214,8 +214,8 @@
                                      "task":  "E3.S4.T2",
                                      "what":  "Play M01 from the package and quit; size and start time noted",
                                      "owner":  "Scout",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: M01 Clean A in the package, map in 3 s"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -223,7 +223,7 @@
                                      "task":  "E3.S1.T1",
                                      "what":  "Sound design on one page: events, placeholders, audio API",
                                      "owner":  "Tuner",
-                                     "status":  "todo",
+                                     "status":  "in progress",
                                      "note":  ""
                                  },
                                  {
@@ -234,6 +234,15 @@
                                      "owner":  "Tuner",
                                      "status":  "blocked",
                                      "note":  "on E3.S1.T1"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S4",
+                                     "task":  "E3.S4.T3",
+                                     "what":  "Package step in `check.ps1` (`-Packaged`, and part of `-Release`)",
+                                     "owner":  "Scout",
+                                     "status":  "in progress",
+                                     "note":  "added 2026-12-17: room in the sprint"
                                  },
                                  {
                                      "section":  "Head office (crew)",
