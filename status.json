@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:57:45+01:00",
+    "updated":  "2026-12-17T18:58:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:57:45+01:00"
+                             "updated":  "2026-12-17T18:58:31+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:57:23+01:00"
+                        "since":  "2026-12-17T18:58:05+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:35:29+01:00"
+                        "state":  "working",
+                        "task":  "FD-22 and FD-23 mission bugs",
+                        "since":  "2026-12-17T18:58:26+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -604,6 +604,15 @@
                                      "owner":  "Scribe, Smith, Foreman",
                                      "status":  "done",
                                      "note":  "2026-12-17: combined check green (window title, S03 goal \u0027The Parcel Hatch\u0027, M01Clean A"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S1",
+                                     "task":  "E1.S1.T5",
+                                     "what":  "FD-22: M03 Tolls outcome no longer turns the clock back; FD-23: E05 end text follows the outcome (owner\u0027s go 2026-12-17)",
+                                     "owner":  "Scribe (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
