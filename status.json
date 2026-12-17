@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:07:37+01:00",
+    "updated":  "2026-12-17T11:09:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:07:37+01:00"
+                             "updated":  "2026-12-17T11:09:18+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:06:15Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T11:06:20+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:09:12+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -96,7 +96,7 @@
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2x: first packaged Windows build; office live on GitHub Pages",
+                        "task":  "first packaged Windows build",
                         "since":  "2026-12-17T11:01:27+01:00"
                     },
                     {
