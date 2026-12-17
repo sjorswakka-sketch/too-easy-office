@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:00:04+01:00",
+    "updated":  "2026-12-17T15:00:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:00:04+01:00"
+                             "updated":  "2026-12-17T15:00:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:56:43Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Unreal Engine credit line",
-                        "since":  "2026-12-17T14:53:34+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:00:21+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -394,8 +394,8 @@
                                      "task":  "E6.S1.T6",
                                      "what":  "Unreal Engine credit line in the game and the release notes (Sjors\u0027 go 2026-12-17)",
                                      "owner":  "Tuner",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 2.5 s at boot, under the end panel, in the notes; wording to be confirmed in T72"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -793,6 +793,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:00:21+01:00",
+                                "who":  "Tuner",
+                                "text":  "Unreal Engine credit line"
+                            },
                             {
                                 "t":  "2026-12-17T14:52:44+01:00",
                                 "who":  "Tuner",
