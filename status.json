@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:33:44+01:00",
+    "updated":  "2026-12-17T19:34:26+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:33:44+01:00"
+                             "updated":  "2026-12-17T19:34:26+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "check FD-22/23 merge and S01",
-                        "since":  "2026-12-17T19:16:36+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T19:34:15+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -1211,6 +1211,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T19:34:15+01:00",
+                                "who":  "Porter 1",
+                                "text":  "check FD-22/23 merge and S01"
+                            },
+                            {
                                 "t":  "2026-12-17T19:15:06+01:00",
                                 "who":  "Scribe",
                                 "text":  "FD-22 and FD-23 mission bugs"
@@ -1849,11 +1854,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:59:43+01:00",
-                "callsToday":  148,
-                "tokensToday":  3221877,
-                "costToday":  3.7397,
+                "lastCall":  "2026-12-17T19:34:22+01:00",
+                "callsToday":  149,
+                "tokensToday":  3241637,
+                "costToday":  3.8076,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T19:34:22+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 46 re-review"
+                               },
                                {
                                    "t":  "2026-12-17T18:59:43+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1871,11 +1881,6 @@
                                },
                                {
                                    "t":  "2026-12-17T18:33:06+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:33:01+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-3 (loop)"
                                }
