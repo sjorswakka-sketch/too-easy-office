@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:14:48+01:00",
+    "updated":  "2026-12-17T18:15:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:14:48+01:00"
+                             "updated":  "2026-12-17T18:15:31+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:13:42Z"
+                               "updated":  "2026-12-17T17:15:22Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:14:48+01:00"
+                        "since":  "2026-12-17T18:15:11+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -41,9 +41,9 @@
                         "name":  "Porter 2",
                         "role":  "Controle en PR\u0027s · Felix en Perry",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:08:23+01:00"
+                        "state":  "working",
+                        "task":  "PR 45 (T69 menus design)",
+                        "since":  "2026-12-17T18:15:05+01:00"
                     },
                     {
                         "id":  "Porter3",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T17:13:26Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T17:14:54Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T69",
-                        "since":  "2026-12-17T17:13:26Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 41, 42, 45",
+                        "since":  "2026-12-17T17:14:54Z"
                     },
                     {
                         "id":  "Jens",
@@ -679,7 +679,7 @@
                                      "what":  "Menus, settings and accessibility: design and wireframes",
                                      "owner":  "Felix (Frontend en visuals)",
                                      "status":  "todo",
-                                     "note":  ""
+                                     "note":  "in review: pull request #45 (Porter 2)"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -705,8 +705,8 @@
                                      "task":  "T51",
                                      "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
                                      "owner":  "Perry (Controle en PR\u0027s)",
-                                     "status":  "todo",
-                                     "note":  "first"
+                                     "status":  "in progress",
+                                     "note":  "cars first"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
