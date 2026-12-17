@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:30:36+01:00",
+    "updated":  "2026-12-17T11:32:33+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:30:36+01:00"
+                             "updated":  "2026-12-17T11:32:33+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:26:25Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T11:29:35+01:00"
+                        "state":  "waiting",
+                        "task":  "5 crew member(s) to finish",
+                        "since":  "2026-12-17T11:31:53+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -241,8 +241,8 @@
                                      "task":  "E3.S1.T2",
                                      "what":  "`TEAudio` layer with one master volume and placeholder cues",
                                      "owner":  "Tuner",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "todo",
+                                     "note":  "review done, merge in today\u0027s combined round: `M01Audio` cue lines, master mute, 0.08 ms for 8 cues"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -259,8 +259,8 @@
                                      "task":  "E6.S2.T4",
                                      "what":  "Testers can get the game from GitHub: playtest build as a GitHub pre-release, `TESTING.md`, README section, feedback issue template",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  "owner\u0027s request 2026-12-17"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `TESTING.md`, README section, playtest issue template, `Tools/Build/Publish-Playtest.ps1` (dry run checked"
                                  },
                                  {
                                      "section":  "Head office (crew)",
