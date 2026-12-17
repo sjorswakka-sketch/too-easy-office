@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:20:05+01:00",
+    "updated":  "2026-12-17T21:20:45+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:20:05+01:00"
+                             "updated":  "2026-12-17T21:20:45+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:19:42Z"
+                               "updated":  "2026-12-17T20:20:39Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T20:19:42Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T20:20:39Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T05",
-                        "since":  "2026-12-17T20:19:42Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 46",
+                        "since":  "2026-12-17T20:20:11Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  51,
+                             "title":  "T05: app and console store check for Just Popping Out",
+                             "state":  "open"
+                         },
                          {
                              "number":  46,
                              "title":  "T51: Car reference sheets (part one)",
@@ -831,7 +836,7 @@
                                      "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
                                      "owner":  "Felix (Visuals; Perry checks)",
                                      "status":  "todo",
-                                     "note":  "in review: #46, second review 5 errors (views, notes, night and dents, Galant section, game/paid sources)"
+                                     "note":  "cars part one done 2026-12-17: #46 merged after the third review, 4 errors recorded (placeholder notes, unnamed angles, counts, one expo photo); part two (props, how things break) later"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -1948,11 +1953,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T21:12:51+01:00",
-                "callsToday":  155,
-                "tokensToday":  3288769,
-                "costToday":  4.1393,
+                "lastCall":  "2026-12-17T21:20:25+01:00",
+                "callsToday":  156,
+                "tokensToday":  3313332,
+                "costToday":  4.254,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T21:20:25+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 46 third review"
+                               },
                                {
                                    "t":  "2026-12-17T21:12:51+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1972,11 +1982,6 @@
                                    "t":  "2026-12-17T20:46:53+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Mason 2: people-and-cars references"
-                               },
-                               {
-                                   "t":  "2026-12-17T20:34:28+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Mason: city street references"
                                }
                            ],
                 "agents":  [
