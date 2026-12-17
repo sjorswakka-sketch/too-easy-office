@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:28:22+01:00",
+    "updated":  "2026-12-17T18:29:02+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:28:22+01:00"
+                             "updated":  "2026-12-17T18:29:02+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:27:53Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:27:08+01:00"
+                        "since":  "2026-12-17T18:28:40+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -164,11 +164,6 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  47,
-                             "title":  "T05: Name check, part two (Home by Six clashes)",
-                             "state":  "open"
-                         },
                          {
                              "number":  46,
                              "title":  "T51: Car reference sheets (part one)",
@@ -1396,6 +1391,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T18:28:28+01:00",
+                                  "who":  "PR #47",
+                                  "text":  "T05: Name check, part two (Home by Six clashes)"
+                              },
                               {
                                   "t":  "2026-12-17T18:27:04+01:00",
                                   "who":  "Tinus",
