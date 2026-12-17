@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:40:52+01:00",
+    "updated":  "2026-12-17T17:41:30+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:40:52+01:00"
+                             "updated":  "2026-12-17T17:41:30+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:39:48Z"
+                               "updated":  "2026-12-17T16:41:25Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:40:52+01:00"
+                        "since":  "2026-12-17T17:41:10+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -123,7 +123,7 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "",
+                        "task":  "T53",
                         "since":  "2026-12-17T16:39:48Z"
                     },
                     {
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T08:58:22Z"
+                        "state":  "working",
+                        "task":  "T53",
+                        "since":  "2026-12-17T16:41:25Z"
                     }
                 ],
     "pullRequests":  [
@@ -678,12 +678,21 @@
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S3",
+                                     "task":  "T51",
+                                     "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  "first"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E5.S1",
                                      "task":  "T49",
                                      "what":  "Reference sheets: city, buildings and street furniture, realistic (research)",
                                      "owner":  "Perry (Controle en PR\u0027s)",
                                      "status":  "todo",
-                                     "note":  ""
+                                     "note":  "after T51 cars"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
