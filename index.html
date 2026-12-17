@@ -60,7 +60,7 @@ body.small .roster{display:block}
 .row:hover{background:#f6edd8}.row.sel{border-color:var(--line);background:#fff3c4}
 .dot{flex:none;width:10px;height:10px;margin-top:3px;border:1px solid var(--line)}
 .s-working{background:var(--ok)}.s-waiting{background:var(--wait)}.s-idle{background:var(--off)}.s-away{background:var(--away)}.s-unknown{background:#fff;border-style:dashed}
-.row .who{font-weight:700}.row .what{color:var(--muted);overflow-wrap:anywhere}.row .when{margin-left:auto;color:var(--muted);font-size:11.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .fn{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:baseline}.row .who{font-weight:700}.row .what{color:var(--muted);overflow-wrap:anywhere}.row .when{margin-left:auto;color:var(--muted);font-size:11.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ohead{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:6px 0 2px;display:flex;justify-content:space-between}
 #filters,#dfilters{display:flex;flex-wrap:wrap;gap:4px;padding:7px 10px 0}
 .chip{font:600 12px system-ui,"Segoe UI",Arial,sans-serif;border:2px solid var(--line);background:#fff;padding:2px 8px;cursor:pointer;color:var(--ink)}
@@ -120,7 +120,7 @@ body.small .roster{display:block}
   <span id="stale" class="tag" role="alert">Status is verouderd</span>
 </header>
 <div class="wrap">
-  <main id="offices" data-office-view="topdown-done-v5">
+  <main id="offices" data-office-view="topdown-done-v6">
     <p id="nodata" class="box" hidden>Geen verbinding met de status: de gegevens konden nog niet worden geladen. De pagina blijft het proberen.</p>
     <p id="legend">Aan het werk: aan het eigen bureau, het icoontje ernaast zegt wat voor werk. Wacht: zandloper met de reden. Pauze: in de lounge met een kopje. Afwezig: bordje op de stoel. Klik op iemand voor details.</p>
     <details id="sprint" class="box" open hidden><summary id="sp-title">Sprintbord</summary><div id="sp-body"></div></details>
@@ -1084,7 +1084,12 @@ var DEMO=null, LOG=[], KNOWN={}, FILTER="all", firstRender=true;
 function splitTasks(s){var m=/^(\d+)\s*(?:x|taken):\s*(.*)$/i.exec(s);if(!m)return null;var list=m[2].split(/\s*;\s*/).filter(Boolean);return {n:Math.max(+m[1],list.length),list:list};}
 function shortTasks(n,list){var prs=list.map(function(t){var x=/^(?:PR|pull requests?)\s*#?(\d+)/i.exec(t);return x?x[1]:null;});
   if(list.length>1&&prs.every(Boolean))return n+" taken: PR "+prs.join(", ");return n+" taken: "+list.join("; ");}
+/* one set of functions on both sides (TEAM.md): label = function first, then specialty; also maps Jens' own labels */
+var ROLES={Foreman:"Teamleider",Tinus:"Teamleider",Mason:"Backend \u00b7 wereld en sloop",Scribe:"Backend \u00b7 missies en verhaal",Danny:"Backend",Tuner:"Frontend \u00b7 spelgevoel, HUD en geluid",Felix:"Frontend en visuals",Tailor:"Visuals \u00b7 personage en animatie",Porter1:"Controle en PR's \u00b7 code Danny",Porter2:"Controle en PR's \u00b7 Felix en Perry",Porter3:"Controle en PR's \u00b7 tekst en Tinus, Naceur, Chiel",Perry:"Controle en PR's",Scout:"Test en QA",Smith:"Tools en build",Sjors:"Founder",Jens:"Op afstand",Naceur:"Meedenker"};
+var FNCOL={"Teamleider":"#d9822b","Backend":"#3d7ed8","Frontend":"#2fae6b","Visuals":"#b34fc4","Controle":"#d8483d","Test":"#c9a21a","Tools":"#6b7480"};
+function fnOf(role){var w=String(role||"").split(/ \u00b7 | en /)[0].split(" ")[0];return FNCOL[w]?w:"";}
 function normMember(m){
+  if(ROLES[m.id]&&m.role!==ROLES[m.id])m=Object.assign({},m,{role:ROLES[m.id]});
   var task=String(m.task||"").replace(/\s+/g," ").trim(),state=m.state,c;
   if(state==="waiting"&&(c=/^(\d+) crew member\(s\) to finish$/i.exec(task))){state="working";task="coördineert "+c[1]+" crew";}
   var sp=splitTasks(task),tasks=sp?sp.list:(task?[task]:[]);if(sp)task=shortTasks(sp.n,sp.list);
@@ -1207,7 +1212,7 @@ function renderPanel(){
   var rc={working:0,waiting:0};ms.forEach(function(m){var ch=CHARS[m.id];if(ch&&inFilter(ch.office)&&rc[ch.eff]!=null)rc[ch.eff]++;});document.getElementById("runN").textContent=rc.working+" aan het werk · "+rc.waiting+" wacht";
   var pp=document.getElementById("people");pp.textContent="";var total=0;
   OFF_ORDER.forEach(function(k){if(!inFilter(k))return;var o=OFF[k],h=el("div","ohead");h.appendChild(el("span",null,o.meta.title));h.appendChild(el("span",null,o.level==="fresh"?"":o.level==="unsure"?"onzeker":"geen verbinding"));pp.appendChild(h);
-    o.ms.forEach(function(m){total++;var ch=CHARS[m.id],eff=ch?ch.eff:"idle",r=el("div","row"+(SEL===m.id?" sel":""));r.appendChild(el("span","dot s-"+eff));var b=el("div");b.appendChild(el("span","who",m.name+" "));b.appendChild(el("span","what",m.role||""));r.appendChild(b);r.appendChild(el("span","when",LABEL[eff]));r.addEventListener("click",function(){select(m.id,true);});pp.appendChild(r);});});
+    o.ms.forEach(function(m){total++;var ch=CHARS[m.id],eff=ch?ch.eff:"idle",r=el("div","row"+(SEL===m.id?" sel":""));r.appendChild(el("span","dot s-"+eff));var b=el("div");var fn=fnOf(m.role),fd=el("span","fn");if(fn){fd.style.background=FNCOL[fn];fd.title=fn;}b.appendChild(el("span","who",m.name+" "));b.appendChild(fd);b.appendChild(el("span","what",m.role||""));r.appendChild(b);r.appendChild(el("span","when",LABEL[eff]));r.addEventListener("click",function(){select(m.id,true);});pp.appendChild(r);});});
   document.getElementById("allN").textContent=total+" mensen";
   var d=document.getElementById("detail"),m=null;ms.forEach(function(x){if(x.id===SEL)m=x;});
   if(!m){d.innerHTML='<div class="empty">Klik op iemand in een kantoor.</div>';return;}
