@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:39:12+01:00",
+    "updated":  "2026-12-17T18:39:53+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:39:12+01:00"
+                             "updated":  "2026-12-17T18:39:53+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:38:25+01:00"
+                        "since":  "2026-12-17T18:39:29+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -558,6 +558,42 @@
                                      "what":  "Loose end from #38: hints wait their turn after the shockwave tip instead of being dropped",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T7",
+                                     "what":  "Licence text (`LICENCE.txt`) in every playtest build (Sjors\u0027 go after T72)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T8",
+                                     "what":  "Unreal EULA and font licence copied into `Docs/Licences/`, version checked against the 10 December update (Sjors\u0027 go)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T9",
+                                     "what":  "Fab rules for collaborators in `TEAM.md` (Sjors\u0027 go)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T10",
+                                     "what":  "Check which terms were accepted at the MetaHuman cloud login (auto-rig, textures)",
+                                     "owner":  "Sjors (Founder)",
+                                     "status":  "todo",
                                      "note":  ""
                                  },
                                  {
