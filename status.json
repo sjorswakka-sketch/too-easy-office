@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:05:45+01:00",
+    "updated":  "2026-12-17T16:06:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:05:45+01:00"
+                             "updated":  "2026-12-17T16:06:27+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 4 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2 taken: own API agent loop; done column beside studios",
+                        "task":  "done column beside studios",
                         "since":  "2026-12-17T16:01:05+01:00"
                     },
                     {
@@ -502,8 +502,8 @@
                                      "task":  "E7.S1.T18",
                                      "what":  "Own API agent loop `Tools/AI/api_agent.py` (Messages API with tool use, worktree, budget cap, office desk, usage log) so tooling, docs and text-only tasks run on the API key instead of the plan (owner 2026-12-17: \"maximaliseer wel je gebruik van de api\")",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: test run on Haiku 4 turns, $0.004 (9016467); follow-up price tables and failure path as the loop\u0027s first real job"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -902,6 +902,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T16:05:57+01:00",
+                                "who":  "Smith",
+                                "text":  "own API agent loop"
+                            },
                             {
                                 "t":  "2026-12-17T16:05:09+01:00",
                                 "who":  "Scout",
