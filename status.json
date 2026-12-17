@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:17:45+01:00",
+    "updated":  "2026-12-17T16:18:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:17:45+01:00"
+                             "updated":  "2026-12-17T16:18:35+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:17:22Z"
@@ -903,6 +903,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T16:18:35+01:00",
+                                "who":  "Smith",
+                                "text":  "Smith: API loop cost test 2 (API)"
+                            },
+                            {
                                 "t":  "2026-12-17T16:12:40+01:00",
                                 "who":  "Smith",
                                 "text":  "Smith: API loop cheaper and cleaner (E7.S1.T18 follow-up) (API)"
@@ -1366,35 +1371,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:13:37+01:00",
-                "callsToday":  45,
-                "tokensToday":  791124,
-                "costToday":  2.1234,
+                "lastCall":  "2026-12-17T16:18:32+01:00",
+                "callsToday":  52,
+                "tokensToday":  840461,
+                "costToday":  2.1255,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T16:13:37+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
+                                   "t":  "2026-12-17T16:18:32+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  "agent Smith-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:13:33+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
+                                   "t":  "2026-12-17T16:18:30+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  "agent Smith-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:13:25+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
+                                   "t":  "2026-12-17T16:18:29+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  "agent Smith-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:13:13+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
+                                   "t":  "2026-12-17T16:18:27+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  "agent Smith-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:13:06+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
+                                   "t":  "2026-12-17T16:18:25+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  "agent Smith-6 (loop)"
                                }
                            ],
                 "agents":  [
@@ -1411,6 +1416,11 @@
                                {
                                    "role":  "Smith",
                                    "task":  "Smith: API loop cheaper and cleaner (E7.S1.T18 follow-up)",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Smith",
+                                   "task":  "Smith: API loop cost test 2",
                                    "since":  null
                                }
                            ]
