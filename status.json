@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:14:05+01:00",
+    "updated":  "2026-12-17T18:14:48+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:14:05+01:00"
+                             "updated":  "2026-12-17T18:14:48+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:13:42Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:10:18+01:00"
+                        "since":  "2026-12-17T18:14:48+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  45,
+                             "title":  "T69: Main menu, pause menu and settings: design and wireframes",
+                             "state":  "open"
+                         },
                          {
                              "number":  42,
                              "title":  "T40: M06 starts with the milk in hand",
