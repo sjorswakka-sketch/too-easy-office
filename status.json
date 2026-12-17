@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:41:54+01:00",
+    "updated":  "2026-12-17T16:42:33+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:41:54+01:00"
+                             "updated":  "2026-12-17T16:42:33+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:37:30Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:41:54+01:00"
+                        "state":  "working",
+                        "task":  "hero stand-ins E2.S2",
+                        "since":  "2026-12-17T16:42:21+01:00"
                     },
                     {
                         "id":  "Mason",
