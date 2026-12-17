@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T14:15:48+01:00",
+    "updated":  "2026-12-17T14:17:04+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:15:48+01:00"
+                             "updated":  "2026-12-17T14:17:04+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T13:08:38Z"
+                               "updated":  "2026-12-17T13:16:25Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T13:50:30+01:00"
                     },
                     {
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Test en merget · code Danny",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "combined round build",
-                        "since":  "2026-12-17T13:23:34+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T14:16:01+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "QA pass on the live office",
-                        "since":  "2026-12-17T14:00:51+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T14:16:45+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 35, 36, 37",
-                        "since":  "2026-12-17T12:07:43Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:16:25Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,21 +164,7 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  37,
-                             "title":  "T67: Clock and day survive a restart (story save)",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  36,
-                             "title":  "T71: M04 arena stands count as protected",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  35,
-                             "title":  "T70: M01 counts damage during its ending lines",
-                             "state":  "open"
-                         }
+
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
