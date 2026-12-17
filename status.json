@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:49:59+01:00",
+    "updated":  "2026-12-17T14:50:55+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:49:59+01:00"
+                             "updated":  "2026-12-17T14:50:55+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:46:39Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -403,8 +403,8 @@
                                      "task":  "E7.S1.T14",
                                      "what":  "Office: a compact \"Gedaan\" board per studio in its empty area, persisted per office, filled retroactively with everything done so far (owner\u0027s request)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 71 items Sjors, 36 Jens, 0 Naceur (c98f0fe"
                                  },
                                  {
                                      "section":  "Head office (crew)",
