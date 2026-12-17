@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:33:05+01:00",
+    "updated":  "2026-12-17T19:33:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:33:05+01:00"
+                             "updated":  "2026-12-17T19:33:44+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T19:28:56+01:00"
+                        "since":  "2026-12-17T19:33:11+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -835,8 +835,8 @@
                                      "task":  "T72",
                                      "what":  "Re-read the licence texts behind `Docs/THIRD_PARTY.md`; may Fab-derived assets be shared with collaborators in the private repo (Sjors\u0027 go 2026-12-17)",
                                      "owner":  "Tinus (Teamleider)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: #48 merged; 2 errors, fixed by Tinus"
                                  },
                                  {
                                      "section":  "Others",
