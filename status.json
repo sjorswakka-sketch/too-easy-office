@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:39:38+01:00",
+    "updated":  "2026-12-17T21:40:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:39:38+01:00"
+                             "updated":  "2026-12-17T21:40:18+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:38:52Z"
+                               "updated":  "2026-12-17T20:40:04Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T20:38:52Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T20:39:48Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T20:38:52Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 46, 51",
+                        "since":  "2026-12-17T20:39:42Z"
                     },
                     {
                         "id":  "Jens",
@@ -817,8 +817,8 @@
                                      "task":  "T05",
                                      "what":  "Name check against games, films and brands",
                                      "owner":  "Tinus (Teamleider)",
-                                     "status":  "todo",
-                                     "note":  "part two done 2026-12-17 (#47 merged, 0 errors); left: app and console stores for \"Just Popping Out\""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: parts one, two and the store check (#34, #47, #51); title clear"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
