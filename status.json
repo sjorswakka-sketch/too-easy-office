@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:07:38+01:00",
+    "updated":  "2026-12-17T15:08:11+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:07:38+01:00"
+                             "updated":  "2026-12-17T15:08:11+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:06:48Z"
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "fix playtest.ps1 -End (FD-7)",
-                        "since":  "2026-12-17T15:07:12+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:07:58+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -838,6 +838,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:07:58+01:00",
+                                "who":  "Scout",
+                                "text":  "fix playtest.ps1 -End (FD-7)"
+                            },
                             {
                                 "t":  "2026-12-17T15:06:26+01:00",
                                 "who":  "Scout",
