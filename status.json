@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:50:33+01:00",
+    "updated":  "2026-12-17T11:53:23+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:50:33+01:00"
+                             "updated":  "2026-12-17T11:53:23+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:46:35Z"
@@ -34,7 +34,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T10:36:16+01:00"
+                        "since":  "2026-12-17T11:53:23+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -97,7 +97,7 @@
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "office live correctness fixes",
-                        "since":  "2026-12-17T11:49:56+01:00"
+                        "since":  "2026-12-17T11:53:20+01:00"
                     },
                     {
                         "id":  "Tinus",
