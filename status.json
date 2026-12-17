@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:58:24+01:00",
+    "updated":  "2026-12-17T17:59:10+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:58:24+01:00"
+                             "updated":  "2026-12-17T17:59:10+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:57:06Z"
+                               "updated":  "2026-12-17T16:58:45Z"
                            }
               },
     "members":  [
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:55:50+01:00"
+                        "since":  "2026-12-17T17:58:47+01:00"
                     },
                     {
                         "id":  "Porter1",
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:35:33+01:00"
+                        "state":  "working",
+                        "task":  "PRs 41 and 42 (T68, T40)",
+                        "since":  "2026-12-17T17:59:10+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -141,7 +141,7 @@
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T68",
+                        "task":  "T40",
                         "since":  "2026-12-17T16:56:21Z"
                     },
                     {
@@ -164,6 +164,16 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  42,
+                             "title":  "T40: M06 starts with the milk in hand",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  41,
+                             "title":  "T68: Deadline lines name the real time",
+                             "state":  "open"
+                         },
                          {
                              "number":  38,
                              "title":  "T53: Tip at the shockwave line: cue at the line, sentence after release, retire on behaviour",
@@ -1315,6 +1325,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:59:08+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T68"
+                              },
                               {
                                   "t":  "2026-12-17T17:56:26+01:00",
                                   "who":  "Danny",
