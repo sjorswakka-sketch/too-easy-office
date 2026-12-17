@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:12:35+01:00",
+    "updated":  "2026-12-17T16:13:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:12:35+01:00"
+                             "updated":  "2026-12-17T16:13:21+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:07:20Z"
@@ -1366,11 +1366,26 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:12:35+01:00",
-                "callsToday":  40,
-                "tokensToday":  565469,
-                "costToday":  1.6132,
+                "lastCall":  "2026-12-17T16:13:25+01:00",
+                "callsToday":  43,
+                "tokensToday":  695720,
+                "costToday":  1.9266,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T16:13:25+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-5 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-17T16:13:13+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-5 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-17T16:13:06+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-5 (loop)"
+                               },
                                {
                                    "t":  "2026-12-17T16:12:35+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1378,21 +1393,6 @@
                                },
                                {
                                    "t":  "2026-12-17T16:12:33+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:12:31+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:12:30+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:12:27+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-5 (loop)"
                                }
