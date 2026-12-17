@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:01:02+01:00",
+    "updated":  "2026-12-17T16:01:43+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:01:02+01:00"
+                             "updated":  "2026-12-17T16:01:43+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2 taken: repo size check and FD-19; done column beside studios",
+                        "task":  "done column beside studios",
                         "since":  "2026-12-17T16:01:05+01:00"
                     },
                     {
@@ -484,8 +484,8 @@
                                      "task":  "E5.S3.T7",
                                      "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS); with FD-19 (API agent launcher: office call and error line)",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `Tools/Build/Check-RepoSize.ps1` (REPO SIZE OK: 1.22 GB); FD-19 fixed; the API key refuses Claude Code agents, so API work runs as direct calls (b7659c2"
                                  },
                                  {
                                      "section":  "Head office (crew)",
