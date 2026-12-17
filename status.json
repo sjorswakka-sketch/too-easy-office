@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:09:29+01:00",
+    "updated":  "2026-12-17T20:10:12+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:09:29+01:00"
+                             "updated":  "2026-12-17T20:10:12+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T20:06:46+01:00"
+                        "since":  "2026-12-17T20:10:12+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:35:30+01:00"
+                        "state":  "working",
+                        "task":  "realistic monsters and Ulmgrath",
+                        "since":  "2026-12-17T20:09:52+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -78,7 +78,7 @@
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "realistic buildings and streets",
+                        "task":  "2 taken: 2: realistic pedestrians and cars; realistic buildings and streets",
                         "since":  "2026-12-17T20:09:27+01:00"
                     },
                     {
@@ -1255,6 +1255,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T20:09:38+01:00",
+                                "who":  "Mason",
+                                "text":  "realistic buildings and streets"
+                            },
                             {
                                 "t":  "2026-12-17T19:35:16+01:00",
                                 "who":  "Smith",
