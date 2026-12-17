@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:04:04+01:00",
+    "updated":  "2026-12-17T17:04:46+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:04:04+01:00"
+                             "updated":  "2026-12-17T17:04:46+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:57:37Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:03:33+01:00"
+                        "state":  "working",
+                        "task":  "check after Mason night merge",
+                        "since":  "2026-12-17T17:04:19+01:00"
                     },
                     {
                         "id":  "Porter2",
