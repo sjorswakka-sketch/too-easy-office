@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:15:50+01:00",
+    "updated":  "2026-12-17T12:17:07+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:15:50+01:00"
+                             "updated":  "2026-12-17T12:17:07+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:06:44Z"
+                               "updated":  "2026-12-17T11:16:48Z"
                            }
               },
     "members":  [
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "building that collapses by itself",
-                        "since":  "2026-12-17T12:15:49+01:00"
+                        "state":  "waiting",
+                        "task":  "wacht op testruns",
+                        "since":  "2026-12-17T12:16:39+01:00"
                     },
                     {
                         "id":  "Scribe",
