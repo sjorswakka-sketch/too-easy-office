@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:17:33+01:00",
+    "updated":  "2026-12-17T18:18:13+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:17:33+01:00"
+                             "updated":  "2026-12-17T18:18:13+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:17:29Z"
+                               "updated":  "2026-12-17T17:17:52Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:15:44+01:00"
+                        "since":  "2026-12-17T18:18:06+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Felix",
-                        "since":  "2026-12-17T17:15:40Z"
+                        "state":  "working",
+                        "task":  "T51",
+                        "since":  "2026-12-17T17:17:42Z"
                     },
                     {
                         "id":  "Danny",
@@ -164,16 +164,7 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  42,
-                             "title":  "T40: M06 starts with the milk in hand",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  41,
-                             "title":  "T68: Deadline lines name the real time",
-                             "state":  "open"
-                         }
+
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
@@ -1368,6 +1359,16 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T18:17:48+01:00",
+                                  "who":  "PR #41",
+                                  "text":  "T68: Deadline lines name the real time"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:17:48+01:00",
+                                  "who":  "PR #42",
+                                  "text":  "T40: M06 starts with the milk in hand"
+                              },
                               {
                                   "t":  "2026-12-17T18:17:14+01:00",
                                   "who":  "PR #45",
