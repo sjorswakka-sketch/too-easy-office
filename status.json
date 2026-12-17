@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:16:03+01:00",
+    "updated":  "2026-12-17T21:16:43+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:16:03+01:00"
+                             "updated":  "2026-12-17T21:16:43+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:15:27Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:08:23+01:00"
+                        "since":  "2026-12-17T21:16:40+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T21:09:33+01:00"
+                        "state":  "working",
+                        "task":  "Megascans into the city",
+                        "since":  "2026-12-17T21:16:26+01:00"
                     },
                     {
                         "id":  "Scribe",
