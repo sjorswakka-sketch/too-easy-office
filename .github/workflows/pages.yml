@@ -1,0 +1,38 @@
+# Deploys the office page to GitHub Pages: index.html from main plus the newest status.json from branch data.
+# Runs on every push to main (page) or data (status). A custom Actions deploy is used because the classic
+# branch build has a soft limit of 10 builds per hour; the status changes more often than that.
+name: Deploy office page
+on:
+  push:
+    branches: [main, data]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+# One deploy at a time; a newer push replaces the waiting one, and every run reads the newest data anyway.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          git fetch --depth=1 origin data
+          git show FETCH_HEAD:status.json > _site/status.json
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
