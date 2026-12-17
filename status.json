@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:22:52+01:00",
+    "updated":  "2026-12-17T20:23:33+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:22:52+01:00"
+                             "updated":  "2026-12-17T20:23:33+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T19:20:12Z"
@@ -1964,11 +1964,6 @@
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: rename the game in the documents people read",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Tailor",
-                                   "task":  "Tailor: FD-21, shot scripts must not lose or overwrite saves",
                                    "since":  null
                                }
                            ]
