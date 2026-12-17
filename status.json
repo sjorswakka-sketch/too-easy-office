@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:07:17+01:00",
+    "updated":  "2026-12-17T14:08:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:07:17+01:00"
+                             "updated":  "2026-12-17T14:08:31+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:58:35Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T13:50:30+01:00"
                     },
                     {
@@ -95,9 +95,9 @@
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:00:19+01:00"
+                        "state":  "working",
+                        "task":  "Porter tri-desk in the office",
+                        "since":  "2026-12-17T14:07:47+01:00"
                     },
                     {
                         "id":  "Tinus",
