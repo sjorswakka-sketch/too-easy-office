@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T11:15:40+01:00",
+    "updated":  "2026-12-17T11:17:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:15:40+01:00"
+                             "updated":  "2026-12-17T11:17:40+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T10:06:15Z"
+                               "updated":  "2026-12-17T10:16:20Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-17T11:14:59+01:00"
+                        "since":  "2026-12-17T11:17:34+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -86,9 +86,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "play M01 in the package",
-                        "since":  "2026-12-17T11:15:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:17:38+01:00"
                     },
                     {
                         "id":  "Smith",
