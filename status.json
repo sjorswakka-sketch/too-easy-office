@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:29:57+01:00",
+    "updated":  "2026-12-17T14:30:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:29:57+01:00"
+                             "updated":  "2026-12-17T14:30:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:26:28Z"
@@ -286,8 +286,8 @@
                                      "task":  "E6.S2.T5",
                                      "what":  "Publish the first playtest build after today\u0027s combined round",
                                      "owner":  "Foreman",
-                                     "status":  "todo",
-                                     "note":  "after the round build"
+                                     "status":  "done",
+                                     "note":  "2026-12-17"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -331,8 +331,8 @@
                                      "task":  "E3.S4.T4",
                                      "what":  "Fresh package from today\u0027s main and the first playtest pre-release on GitHub",
                                      "owner":  "Smith, Foreman",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `playtest-2026-12-17-1` (zip 1.1 GB, upload verified"
                                  },
                                  {
                                      "section":  "Head office (crew)",
