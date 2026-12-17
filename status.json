@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:40:34+01:00",
+    "updated":  "2026-12-17T16:41:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:40:34+01:00"
+                             "updated":  "2026-12-17T16:41:15+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:37:30Z"
@@ -1391,11 +1391,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:24:59+01:00",
-                "callsToday":  54,
-                "tokensToday":  846634,
-                "costToday":  2.1675,
+                "lastCall":  "2026-12-17T16:41:08+01:00",
+                "callsToday":  55,
+                "tokensToday":  848949,
+                "costToday":  2.1811,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T16:41:08+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Tailor: DEVLOG E2.S2"
+                               },
                                {
                                    "t":  "2026-12-17T16:24:59+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1413,11 +1418,6 @@
                                },
                                {
                                    "t":  "2026-12-17T16:18:30+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "agent Smith-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:18:29+01:00",
                                    "model":  "claude-haiku-5-5",
                                    "label":  "agent Smith-6 (loop)"
                                }
