@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:49:16+01:00",
+    "updated":  "2026-12-17T17:49:56+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:49:16+01:00"
+                             "updated":  "2026-12-17T17:49:56+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:48:30Z"
+                               "updated":  "2026-12-17T16:49:37Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:48:50+01:00"
+                        "since":  "2026-12-17T17:49:52+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-17T16:48:30Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T16:49:37Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T62",
-                        "since":  "2026-12-17T16:48:30Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:49:37Z"
                     },
                     {
                         "id":  "Perry",
@@ -1310,6 +1310,16 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:49:59+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T62"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:49:59+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Danny"
+                              },
                               {
                                   "t":  "2026-12-17T17:48:39+01:00",
                                   "who":  "Danny",
