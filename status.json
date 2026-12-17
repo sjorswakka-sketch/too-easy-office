@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:56:21+01:00",
+    "updated":  "2026-12-17T17:57:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:56:21+01:00"
+                             "updated":  "2026-12-17T17:57:05+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:56:14Z"
+                               "updated":  "2026-12-17T16:57:06Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T16:56:14Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T16:56:21Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 38",
-                        "since":  "2026-12-17T16:50:58Z"
+                        "state":  "working",
+                        "task":  "T68",
+                        "since":  "2026-12-17T16:56:21Z"
                     },
                     {
                         "id":  "Jens",
