@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:33:37+01:00",
+    "updated":  "2026-12-17T15:34:19+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:33:37+01:00"
+                             "updated":  "2026-12-17T15:34:19+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:27:01Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T15:24:44+01:00"
                     },
                     {
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:23:34+01:00"
+                        "state":  "working",
+                        "task":  "Jens\u0027 queue and state bookkeeping",
+                        "since":  "2026-12-17T15:33:54+01:00"
                     },
                     {
                         "id":  "Naceur",
