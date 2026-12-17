@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:22:57+01:00",
+    "updated":  "2026-12-17T13:24:14+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:22:57+01:00"
+                             "updated":  "2026-12-17T13:24:14+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:18:16Z"
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T13:22:49+01:00"
+                        "state":  "waiting",
+                        "task":  "3 crew member(s) to finish",
+                        "since":  "2026-12-17T13:24:00+01:00"
                     },
                     {
                         "id":  "Porter",
                         "name":  "Porter",
                         "role":  "Test en merget",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:22:57+01:00"
+                        "state":  "working",
+                        "task":  "combined round build",
+                        "since":  "2026-12-17T13:23:34+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -95,9 +95,9 @@
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:21:59+01:00"
+                        "state":  "working",
+                        "task":  "animation stops after a click",
+                        "since":  "2026-12-17T13:23:04+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -327,8 +327,8 @@
                                      "task":  "T71",
                                      "what":  "M04 arena stands count as protected",
                                      "owner":  "Danny",
-                                     "status":  "in progress",
-                                     "note":  "pull request #36, Porter testing with #35"
+                                     "status":  "todo",
+                                     "note":  "review done (pull request #36, 0 errors), in today\u0027s combined round"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -336,8 +336,8 @@
                                      "task":  "T70",
                                      "what":  "M01 counts damage until its result shows",
                                      "owner":  "Danny",
-                                     "status":  "in progress",
-                                     "note":  "pull request #35, Porter testing"
+                                     "status":  "todo",
+                                     "note":  "review done (pull request #35, 0 errors), in today\u0027s combined round"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -345,8 +345,8 @@
                                      "task":  "T67",
                                      "what":  "Clock and day survive a restart",
                                      "owner":  "Danny",
-                                     "status":  "in progress",
-                                     "note":  "pull request #37, Porter testing with #35, #36"
+                                     "status":  "todo",
+                                     "note":  "review done (pull request #37, 0 errors), in today\u0027s combined round"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
