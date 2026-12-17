@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:10:35+01:00",
+    "updated":  "2026-12-17T17:11:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:10:35+01:00"
+                             "updated":  "2026-12-17T17:11:18+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:07:54Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -1425,33 +1425,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T17:10:32+01:00",
-                "callsToday":  63,
-                "tokensToday":  934509,
-                "costToday":  2.3964,
+                "lastCall":  "2026-12-17T17:11:16+01:00",
+                "callsToday":  74,
+                "tokensToday":  1295951,
+                "costToday":  2.5345,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T17:10:32+01:00",
+                                   "t":  "2026-12-17T17:11:16+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:10:29+01:00",
+                                   "t":  "2026-12-17T17:11:10+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:10:27+01:00",
+                                   "t":  "2026-12-17T17:11:09+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:10:24+01:00",
+                                   "t":  "2026-12-17T17:11:08+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:10:21+01:00",
+                                   "t":  "2026-12-17T17:11:04+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-2 (loop)"
                                }
@@ -1460,6 +1460,11 @@
                                {
                                    "role":  "Scout",
                                    "task":  "You are Scout. Read PROJECT_STATE.md and write Docs/AI_LOOP_TEST.md with three f",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Scout: FD-20, hidden runs must not depend on leftover saves",
                                    "since":  null
                                },
                                {
