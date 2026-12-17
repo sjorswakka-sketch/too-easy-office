@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:24:14+01:00",
+    "updated":  "2026-12-17T18:24:57+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:24:14+01:00"
+                             "updated":  "2026-12-17T18:24:57+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:24:08Z"
@@ -1715,11 +1715,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:22:43+01:00",
-                "callsToday":  121,
-                "tokensToday":  2821655,
-                "costToday":  3.3143,
+                "lastCall":  "2026-12-17T18:24:37+01:00",
+                "callsToday":  122,
+                "tokensToday":  2838430,
+                "costToday":  3.3719,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T18:24:37+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 46 review"
+                               },
                                {
                                    "t":  "2026-12-17T18:22:43+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1737,11 +1742,6 @@
                                },
                                {
                                    "t":  "2026-12-17T18:22:29+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:22:27+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                }
