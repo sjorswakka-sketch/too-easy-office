@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:07:49+01:00",
+    "updated":  "2026-12-17T16:08:33+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:07:49+01:00"
+                             "updated":  "2026-12-17T16:08:33+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:07:20Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 4 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -115,7 +115,7 @@
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "done column beside studios",
-                        "since":  "2026-12-17T16:01:05+01:00"
+                        "since":  "2026-12-17T16:08:39+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -1361,33 +1361,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:07:46+01:00",
-                "callsToday":  28,
-                "tokensToday":  246872,
-                "costToday":  0.9337,
+                "lastCall":  "2026-12-17T16:08:14+01:00",
+                "callsToday":  34,
+                "tokensToday":  434580,
+                "costToday":  1.3626,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T16:07:46+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-4 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:07:43+01:00",
+                                   "t":  "2026-12-17T16:08:14+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Smith: done column devlog"
                                },
                                {
-                                   "t":  "2026-12-17T16:07:43+01:00",
+                                   "t":  "2026-12-17T16:08:10+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-4 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:07:21+01:00",
+                                   "t":  "2026-12-17T16:08:05+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-4 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:07:15+01:00",
+                                   "t":  "2026-12-17T16:08:03+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-17T16:08:00+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-4 (loop)"
                                }
@@ -1396,6 +1396,11 @@
                                {
                                    "role":  "Scout",
                                    "task":  "You are Scout. Read PROJECT_STATE.md and write Docs/AI_LOOP_TEST.md with three f",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Smith",
+                                   "task":  "Smith: one price table and the failure path of the API loop",
                                    "since":  null
                                }
                            ]
