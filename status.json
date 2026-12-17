@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:33:08+01:00",
+    "updated":  "2026-12-17T18:33:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:33:08+01:00"
+                             "updated":  "2026-12-17T18:33:44+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:33:08+01:00"
+                        "since":  "2026-12-17T18:33:39+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:33:07+01:00"
+                        "state":  "working",
+                        "task":  "rename in tools and office",
+                        "since":  "2026-12-17T18:33:14+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -1740,11 +1740,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:33:01+01:00",
-                "callsToday":  144,
-                "tokensToday":  3188221,
-                "costToday":  3.6923,
+                "lastCall":  "2026-12-17T18:33:06+01:00",
+                "callsToday":  145,
+                "tokensToday":  3215725,
+                "costToday":  3.7021,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T18:33:06+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scribe-3 (loop)"
+                               },
                                {
                                    "t":  "2026-12-17T18:33:01+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1764,11 +1769,6 @@
                                    "t":  "2026-12-17T18:32:52+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:32:50+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-3 (loop)"
                                }
                            ],
                 "agents":  [
@@ -1785,6 +1785,11 @@
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: bring Docs/HARDCODED_TEXT.md up to date with today\u0027s merges",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scribe",
+                                   "task":  "Scribe: rename the game in the documents people read",
                                    "since":  null
                                },
                                {
