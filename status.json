@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:13:10+01:00",
+    "updated":  "2026-12-17T19:13:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:13:10+01:00"
+                             "updated":  "2026-12-17T19:13:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -1894,11 +1894,6 @@
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: rename the game in the documents people read",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Smith",
-                                   "task":  "Smith: API loop cheaper and cleaner (E7.S1.T18 follow-up)",
                                    "since":  null
                                },
                                {
