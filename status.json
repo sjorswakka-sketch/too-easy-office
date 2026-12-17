@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:55:29+01:00",
+    "updated":  "2026-12-17T12:56:47+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:55:29+01:00"
+                             "updated":  "2026-12-17T12:56:47+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:55:24Z"
+                               "updated":  "2026-12-17T11:56:43Z"
                            }
               },
     "members":  [
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T12:55:28+01:00"
+                        "state":  "waiting",
+                        "task":  "3 crew member(s) to finish",
+                        "since":  "2026-12-17T12:56:47+01:00"
                     },
                     {
                         "id":  "Porter",
                         "name":  "Porter",
                         "role":  "Test en merget",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T12:08:24+01:00"
+                        "state":  "working",
+                        "task":  "PR 33 (T65 proofread)",
+                        "since":  "2026-12-17T12:55:45+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -104,9 +104,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T11:53:44Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T11:56:27Z"
                     },
                     {
                         "id":  "Danny",
@@ -122,9 +122,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:55:24Z"
+                        "state":  "working",
+                        "task":  "T05",
+                        "since":  "2026-12-17T11:56:15Z"
                     },
                     {
                         "id":  "Jens",
@@ -381,7 +381,7 @@
                                      "what":  "Apply the seven approved proofread suggestions",
                                      "owner":  "Perry",
                                      "status":  "in progress",
-                                     "note":  "branch pushed 2026-12-17"
+                                     "note":  "pull request #33, Porter testing"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -416,8 +416,8 @@
                                      "task":  "T05",
                                      "what":  "Name check against games, films and brands",
                                      "owner":  "Tinus",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "in progress",
+                                     "note":  "branch pushed 2026-12-17"
                                  },
                                  {
                                      "section":  "Others",
