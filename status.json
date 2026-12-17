@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:57:17+01:00",
+    "updated":  "2026-12-17T11:59:17+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:57:17+01:00"
+                             "updated":  "2026-12-17T11:59:17+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:56:39Z"
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T11:50:20+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:57:57+01:00"
                     },
                     {
                         "id":  "Porter",
                         "name":  "Porter",
                         "role":  "Test en merget",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "office test",
-                        "since":  "2026-12-17T11:56:22+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:58:43+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "building that collapses by itself",
-                        "since":  "2026-12-17T11:18:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:58:43+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -97,7 +97,7 @@
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "office live correctness fixes",
-                        "since":  "2026-12-17T11:53:20+01:00"
+                        "since":  "2026-12-17T11:59:14+01:00"
                     },
                     {
                         "id":  "Tinus",
