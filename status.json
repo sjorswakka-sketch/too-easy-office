@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:31:25+01:00",
+    "updated":  "2026-12-17T20:32:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:31:25+01:00"
+                             "updated":  "2026-12-17T20:32:06+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T19:25:40Z"
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T19:46:33+01:00"
+                        "state":  "working",
+                        "task":  "live Blender showroom",
+                        "since":  "2026-12-17T20:31:53+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -642,6 +642,15 @@
                                      "what":  "Look and frame-time check of the whole pass (60 fps or better), then a playtest release",
                                      "owner":  "Scout, Smith",
                                      "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T21",
+                                     "what":  "Live Blender showroom: every asset side by side, well spaced, updated automatically while the crew works; Unreal stays the game and the push line (owner 2026-12-17)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
                                      "note":  ""
                                  },
                                  {
