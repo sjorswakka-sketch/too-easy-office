@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:02:50+01:00",
+    "updated":  "2026-12-17T15:03:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:02:50+01:00"
+                             "updated":  "2026-12-17T15:03:31+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:56:43Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:30:58+01:00"
+                        "state":  "working",
+                        "task":  "findings board and backlog order",
+                        "since":  "2026-12-17T15:03:30+01:00"
                     },
                     {
                         "id":  "Smith",
