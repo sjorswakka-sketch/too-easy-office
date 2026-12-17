@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:45:21+01:00",
+    "updated":  "2026-12-17T13:46:34+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:45:21+01:00"
+                             "updated":  "2026-12-17T13:46:34+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:38:25Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T13:44:42+01:00"
+                        "since":  "2026-12-17T13:46:34+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -293,6 +293,24 @@
                                      "owner":  "Smith",
                                      "status":  "done",
                                      "note":  "2026-12-17: top-down style with richer detail and activity icons (owner preferred it over isometric"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T10",
+                                     "what":  "Live office bug sweep: animation after clicks, several tasks per crew member, coordinator state, consistent counts, stale task texts, phone view, every control (owner\u0027s request)",
+                                     "owner":  "Smith",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T11",
+                                     "what":  "Independent QA pass on the live office after the sweep; bugs back to Smith",
+                                     "owner":  "Scout",
+                                     "status":  "todo",
+                                     "note":  "after E7.S1.T10"
                                  },
                                  {
                                      "section":  "Head office (crew)",
