@@ -2,7 +2,7 @@
 # Runs on every push to main (page) or data (status). A push only starts the workflow files of the pushed branch,
 # so this same file lives on both branches; Publish-OfficeWebPage.ps1 keeps both copies equal (source:
 # Tools/Office/web-pages.yml in the private repo). A custom Actions deploy is used because the classic branch
-# build has a soft limit of 10 builds per hour; the status is written about once a minute.
+# build has a soft limit of 10 builds per hour; the status is written about every 35 s.
 name: Deploy office page
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,5 +36,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # deploy-pages often reads the artifact list before the upload is visible ("No artifacts named github-pages",
+      # about one run in three on 2026-12-17), which left Pages a whole write behind. Retry twice after a short wait.
+      - id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.deploy1.outcome == 'failure'
+        run: sleep 8
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 15
       - id: deployment
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
