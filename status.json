@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:49:56+01:00",
+    "updated":  "2026-12-17T17:50:37+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:49:56+01:00"
+                             "updated":  "2026-12-17T17:50:37+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:49:37Z"
+                               "updated":  "2026-12-17T16:50:23Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T16:49:37Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T16:49:44Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 38",
-                        "since":  "2026-12-17T16:48:02Z"
+                        "state":  "working",
+                        "task":  "T62",
+                        "since":  "2026-12-17T16:49:44Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  39,
+                             "title":  "T62: Script that checks the test map names real scenarios",
+                             "state":  "open"
+                         },
                          {
                              "number":  38,
                              "title":  "T53: Tip at the shockwave line: cue at the line, sentence after release, retire on behaviour",
@@ -1310,6 +1315,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:50:44+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 38"
+                              },
                               {
                                   "t":  "2026-12-17T17:49:59+01:00",
                                   "who":  "Danny",
