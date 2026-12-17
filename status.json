@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:21:20+01:00",
+    "updated":  "2026-12-17T17:21:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:21:20+01:00"
+                             "updated":  "2026-12-17T17:21:59+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -70,7 +70,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T17:09:22+01:00"
+                        "since":  "2026-12-17T17:22:03+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -457,8 +457,8 @@
                                      "task":  "E2.S2.T4, T1, T3",
                                      "what":  "Hero without stand-ins: buzz cut shows hair, eye colour changes the eyes, beards work or leave the creator (pulled in 2026-12-17, owner)",
                                      "owner":  "Tailor (Visuals)",
-                                     "status":  "in progress",
-                                     "note":  "buzz cut, blue eyes, goatee and full beard merged (207e843); short beard and green eyes being redone"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: buzz cut, beards (short, full, goatee), eye colours readable on both bases (207e843, 95be92e"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -511,8 +511,17 @@
                                      "task":  "E7.S1.T19",
                                      "what":  "FD-20: hidden runs start from a clean appearance save (or set the body explicitly), and the save backup is cleared every run",
                                      "owner":  "Scout (Test en QA)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (ec4a17c, f72a01f; saves identical before and after"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T20",
+                                     "what":  "FD-21: the shot scripts use the same safe save handling as `run_hidden.ps1`",
+                                     "owner":  "Tailor (Visuals)",
+                                     "status":  "in progress",
+                                     "note":  "API loop"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -911,6 +920,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T17:22:03+01:00",
+                                "who":  "Tailor",
+                                "text":  "Tailor: FD-21, shot scripts must not lose or overwrite saves (API)"
+                            },
                             {
                                 "t":  "2026-12-17T17:21:21+01:00",
                                 "who":  "Scout",
