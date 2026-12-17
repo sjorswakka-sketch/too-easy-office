@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:01:07+01:00",
+    "updated":  "2026-12-17T18:01:48+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:01:07+01:00"
+                             "updated":  "2026-12-17T18:01:48+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:00:56Z"
+                               "updated":  "2026-12-17T17:01:43Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:00:40+01:00"
+                        "since":  "2026-12-17T18:01:48+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:52:25+01:00"
+                        "state":  "working",
+                        "task":  "PR 43 (T63 validator)",
+                        "since":  "2026-12-17T18:01:40+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T17:00:56Z"
+                        "state":  "waiting",
+                        "task":  "Felix",
+                        "since":  "2026-12-17T17:01:08Z"
                     },
                     {
                         "id":  "Danny",
@@ -141,7 +141,7 @@
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Porter: PR 41, 42",
+                        "task":  "Porter: PR 41, 42, 43",
                         "since":  "2026-12-17T17:00:56Z"
                     },
                     {
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:45:57Z"
+                        "state":  "working",
+                        "task":  "T66",
+                        "since":  "2026-12-17T17:01:08Z"
                     }
                 ],
     "pullRequests":  [
@@ -660,8 +660,8 @@
                                      "task":  "T63",
                                      "what":  "Spelling and wording rule for the data validator",
                                      "owner":  "Danny (Backend; Perry checks)",
-                                     "status":  "in progress",
-                                     "note":  "2026-12-17 evening"
+                                     "status":  "todo",
+                                     "note":  "in review: pull request #43 (Porter 3)"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -669,8 +669,8 @@
                                      "task":  "T66 step 1",
                                      "what":  "Ulmgrath: three silhouettes for Sjors to pick",
                                      "owner":  "Felix (Frontend en visuals)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "in progress",
+                                     "note":  "2026-12-17 evening"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
