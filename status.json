@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:37:09+01:00",
+    "updated":  "2026-12-17T18:37:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:37:09+01:00"
+                             "updated":  "2026-12-17T18:37:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:37:07+01:00"
+                        "since":  "2026-12-17T18:37:38+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -33,7 +33,7 @@
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "combined check after rename",
+                        "task":  "2 taken: combined check after rename; PRs 49 and 50 (T73, T39)",
                         "since":  "2026-12-17T18:35:51+01:00"
                     },
                     {
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:02:52+01:00"
+                        "state":  "working",
+                        "task":  "PR 48 (T72 licences)",
+                        "since":  "2026-12-17T18:37:29+01:00"
                     },
                     {
                         "id":  "Naceur",
