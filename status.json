@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:25:36+01:00",
+    "updated":  "2026-12-17T18:26:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:25:36+01:00"
+                             "updated":  "2026-12-17T18:26:15+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:25:24Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:23:48+01:00"
+                        "since":  "2026-12-17T18:25:54+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -721,16 +721,16 @@
                                      "story":  "E5.S3",
                                      "task":  "T51",
                                      "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
-                                     "owner":  "Perry (Controle en PR\u0027s)",
-                                     "status":  "in progress",
-                                     "note":  "cars first"
+                                     "owner":  "Felix (Visuals; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  "in review: #46, 4 errors to fix (views, counts, notes, night and dents)"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E5.S1",
                                      "task":  "T49",
                                      "what":  "Reference sheets: city, buildings and street furniture, realistic (research)",
-                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "owner":  "Felix (Visuals; Perry checks)",
                                      "status":  "todo",
                                      "note":  "after T51 cars"
                                  },
@@ -739,7 +739,7 @@
                                      "story":  "E3.S1",
                                      "task":  "T52",
                                      "what":  "Reference list: sound and interface, from the sound design and the chosen music (research)",
-                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "owner":  "Felix (Visuals; Perry checks)",
                                      "status":  "todo",
                                      "note":  "after T49"
                                  },
