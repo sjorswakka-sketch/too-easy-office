@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:20:37+01:00",
+    "updated":  "2026-12-17T15:21:22+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:20:37+01:00"
+                             "updated":  "2026-12-17T15:21:22+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:16:55Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:06:44+01:00"
                     },
                     {
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "punched building falls whole (FD-16)",
-                        "since":  "2026-12-17T15:07:12+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:21:22+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -829,6 +829,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:21:22+01:00",
+                                "who":  "Mason",
+                                "text":  "punched building falls whole (FD-16)"
+                            },
                             {
                                 "t":  "2026-12-17T15:10:29+01:00",
                                 "who":  "Smith",
