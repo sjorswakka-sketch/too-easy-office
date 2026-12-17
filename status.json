@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:22:06+01:00",
+    "updated":  "2026-12-17T21:22:47+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:22:06+01:00"
+                             "updated":  "2026-12-17T21:22:47+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:21:02Z"
@@ -1985,11 +1985,6 @@
                                }
                            ],
                 "agents":  [
-                               {
-                                   "role":  "Scribe",
-                                   "task":  "Scribe: bring Docs/HARDCODED_TEXT.md up to date with today\u0027s merges",
-                                   "since":  null
-                               },
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: rename the game in the documents people read",
