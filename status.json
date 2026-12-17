@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:55:49+01:00",
+    "updated":  "2026-12-17T18:56:26+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:55:49+01:00"
+                             "updated":  "2026-12-17T18:56:26+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -1825,11 +1825,21 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:33:06+01:00",
-                "callsToday":  145,
-                "tokensToday":  3215725,
-                "costToday":  3.7021,
+                "lastCall":  "2026-12-17T18:56:27+01:00",
+                "callsToday":  147,
+                "tokensToday":  3221424,
+                "costToday":  3.7378,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T18:56:27+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 1: PR 50 report"
+                               },
+                               {
+                                   "t":  "2026-12-17T18:56:18+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 1: PR 49 report"
+                               },
                                {
                                    "t":  "2026-12-17T18:33:06+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1842,16 +1852,6 @@
                                },
                                {
                                    "t":  "2026-12-17T18:32:59+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:32:54+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:32:52+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-3 (loop)"
                                }
