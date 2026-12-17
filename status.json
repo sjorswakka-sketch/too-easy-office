@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:10:50+01:00",
+    "updated":  "2026-12-17T20:11:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:10:50+01:00"
+                             "updated":  "2026-12-17T20:11:35+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T20:10:12+01:00"
+                        "since":  "2026-12-17T20:11:35+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -1941,11 +1941,6 @@
                                }
                            ],
                 "agents":  [
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Scout: FD-20, hidden runs must not depend on leftover saves",
-                                   "since":  null
-                               },
                                {
                                    "role":  "Scribe",
                                    "task":  "Scribe: bring Docs/HARDCODED_TEXT.md up to date with today\u0027s merges",
