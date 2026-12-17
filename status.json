@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:08:52+01:00",
+    "updated":  "2026-12-17T20:09:29+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:08:52+01:00"
+                             "updated":  "2026-12-17T20:09:29+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:35:30+01:00"
+                        "state":  "working",
+                        "task":  "realistic buildings and streets",
+                        "since":  "2026-12-17T20:09:27+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -607,6 +607,42 @@
                                      "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `playtest-2026-12-17-2` (packaged from a clean worktree; M01 Clean A in the package; zip 1.1 GB with JustPoppingOut.exe and LICENCE.txt"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S5",
+                                     "task":  "E5.S5.T1",
+                                     "what":  "Realistic pass v1: buildings and streets (materials, wear, glass, road and pavement)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S5",
+                                     "task":  "E5.S5.T2",
+                                     "what":  "Realistic pass v1: pedestrians and cars (better free models or materials, variety; Felix\u0027 car references)",
+                                     "owner":  "Mason 2 (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S5",
+                                     "task":  "E5.S5.T3",
+                                     "what":  "Realistic pass v1: the monsters, including Ulmgrath built out from Felix\u0027 silhouette A, wider and more colossal (T66 step 2, taken over on the owner\u0027s word)",
+                                     "owner":  "Tailor (Visuals)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S5",
+                                     "task":  "E5.S5.T4",
+                                     "what":  "Look and frame-time check of the whole pass (60 fps or better), then a playtest release",
+                                     "owner":  "Scout, Smith",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
