@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:00:30+01:00",
+    "updated":  "2026-12-17T18:01:07+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:00:30+01:00"
+                             "updated":  "2026-12-17T18:01:07+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:00:16Z"
+                               "updated":  "2026-12-17T17:00:56Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:59:44+01:00"
+                        "since":  "2026-12-17T18:00:40+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T17:00:16Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T17:00:56Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T63",
-                        "since":  "2026-12-17T17:00:16Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 41, 42",
+                        "since":  "2026-12-17T17:00:56Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  43,
+                             "title":  "T63: Spelling and wording rule for the data validator",
+                             "state":  "open"
+                         },
                          {
                              "number":  42,
                              "title":  "T40: M06 starts with the milk in hand",
