@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:44:16+01:00",
+    "updated":  "2026-12-17T21:44:56+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:44:16+01:00"
+                             "updated":  "2026-12-17T21:44:56+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:40:04Z"
@@ -1963,11 +1963,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T21:20:25+01:00",
-                "callsToday":  156,
-                "tokensToday":  3313332,
-                "costToday":  4.254,
+                "lastCall":  "2026-12-17T21:44:49+01:00",
+                "callsToday":  157,
+                "tokensToday":  3318355,
+                "costToday":  4.2861,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T21:44:49+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Mason: DEVLOG Megascans round 2"
+                               },
                                {
                                    "t":  "2026-12-17T21:20:25+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1987,11 +1992,6 @@
                                    "t":  "2026-12-17T21:02:30+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Mason: realistic pass devlog and role notes"
-                               },
-                               {
-                                   "t":  "2026-12-17T20:46:53+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Mason 2: people-and-cars references"
                                }
                            ],
                 "agents":  [
