@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:53:23+01:00",
+    "updated":  "2026-12-17T11:55:19+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:53:23+01:00"
+                             "updated":  "2026-12-17T11:55:19+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:46:35Z"
@@ -34,7 +34,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T11:53:23+01:00"
+                        "since":  "2026-12-17T11:53:39+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -68,9 +68,9 @@
                         "name":  "Scribe",
                         "role":  "Missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Rebuttal hits and facades",
-                        "since":  "2026-12-17T11:01:17+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:55:17+01:00"
                     },
                     {
                         "id":  "Tuner",
