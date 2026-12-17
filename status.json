@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:20:00+01:00",
+    "updated":  "2026-12-17T16:20:41+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:20:00+01:00"
+                             "updated":  "2026-12-17T16:20:41+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:17:22Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -466,8 +466,8 @@
                                      "task":  "E3.S3.T1, T2",
                                      "what":  "Save and continue: new game resets the story and keeps settings, continue restores state (by console command until the menu of E3.S2.T2 exists); a restart in the epilogue stays there (pulled in 2026-12-17, owner)",
                                      "owner":  "Scribe (Backend)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `te.Save.NewGame`, `te.Save.Continue`, `SaveContinue` and `SaveEpilogue` pass, M01Clean A; a real process restart not yet tried (7ad88ea"
                                  },
                                  {
                                      "section":  "Head office (crew)",
