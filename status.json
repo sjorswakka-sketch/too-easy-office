@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:44:08+01:00",
+    "updated":  "2026-12-17T13:45:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:44:08+01:00"
+                             "updated":  "2026-12-17T13:45:21+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:38:25Z"
@@ -24,8 +24,8 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T13:24:00+01:00"
+                        "task":  "2 crew member(s) to finish",
+                        "since":  "2026-12-17T13:44:42+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "building that collapses by itself",
-                        "since":  "2026-12-17T13:43:30+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:44:15+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -192,8 +192,8 @@
                                      "task":  "E1.S2.T4",
                                      "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
                                      "owner":  "Mason",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "todo",
+                                     "note":  "review done, in today\u0027s combined round: cause = Chaos collision damage from heavy threat rubble shoved by traffic; 40 of 40 Roam clean"
                                  },
                                  {
                                      "section":  "Head office (crew)",
