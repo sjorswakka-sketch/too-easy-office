@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:50:37+01:00",
+    "updated":  "2026-12-17T17:51:23+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:50:37+01:00"
+                             "updated":  "2026-12-17T17:51:23+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:50:23Z"
+                               "updated":  "2026-12-17T16:51:09Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:49:52+01:00"
+                        "since":  "2026-12-17T17:51:03+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T16:49:44Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T16:50:58Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T62",
-                        "since":  "2026-12-17T16:49:44Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 38, 39, 40",
+                        "since":  "2026-12-17T16:50:58Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  40,
+                             "title":  "T61: Script that checks the queue against the task files",
+                             "state":  "open"
+                         },
                          {
                              "number":  39,
                              "title":  "T62: Script that checks the test map names real scenarios",
@@ -1315,6 +1320,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:51:27+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Perry"
+                              },
                               {
                                   "t":  "2026-12-17T17:50:44+01:00",
                                   "who":  "Perry",
