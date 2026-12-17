@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:08:51+01:00",
+    "updated":  "2026-12-17T15:09:33+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:08:51+01:00"
+                             "updated":  "2026-12-17T15:09:33+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:06:48Z"
@@ -21,10 +21,10 @@
                     {
                         "id":  "Foreman",
                         "name":  "Foreman",
-                        "role":  "Coördinator",
+                        "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 3 crew",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T15:06:44+01:00"
                     },
                     {
@@ -66,7 +66,7 @@
                     {
                         "id":  "Tailor",
                         "name":  "Tailor",
-                        "role":  "Personage en animatie",
+                        "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
@@ -75,7 +75,7 @@
                     {
                         "id":  "Mason",
                         "name":  "Mason",
-                        "role":  "Wereld en sloop",
+                        "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "punched building falls whole (FD-16)",
@@ -84,7 +84,7 @@
                     {
                         "id":  "Scribe",
                         "name":  "Scribe",
-                        "role":  "Missies en verhaal",
+                        "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
@@ -93,7 +93,7 @@
                     {
                         "id":  "Tuner",
                         "name":  "Tuner",
-                        "role":  "Spelgevoel en interface",
+                        "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
@@ -102,16 +102,16 @@
                     {
                         "id":  "Scout",
                         "name":  "Scout",
-                        "role":  "Speltest en QA",
+                        "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "function per task on the boards",
-                        "since":  "2026-12-17T15:08:20+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:09:11+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
-                        "role":  "Gereedschap en build",
+                        "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "office role labels by function",
@@ -177,7 +177,7 @@
                                      "story":  "E1.S1",
                                      "task":  "E1.S1.T1",
                                      "what":  "Merge and test Jens\u0027 pull requests for E1.S1 and E1.S3 as they arrive",
-                                     "owner":  "Porter",
+                                     "owner":  "Porter (Controle en PR\u0027s)",
                                      "status":  "todo",
                                      "note":  "per pull request"
                                  },
@@ -186,7 +186,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T1",
                                      "what":  "Rebuttal and Vorrak no longer walk through facades",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): they slide along facades (`M07Strikes`, `M02Walk`"
                                  },
@@ -195,7 +195,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T4",
                                      "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
-                                     "owner":  "Mason",
+                                     "owner":  "Mason (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): cause = Chaos collision damage from heavy threat rubble shoved by traffic; 40 of 40 Roam clean"
                                  },
@@ -204,7 +204,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T2",
                                      "what":  "Decision: how Rebuttal treats a standing hero",
-                                     "owner":  "Sjors",
+                                     "owner":  "Sjors (Founder)",
                                      "status":  "done",
                                      "note":  "2026-12-17: slower hits"
                                  },
@@ -213,7 +213,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T3",
                                      "what":  "Implement that choice: Rebuttal strikes a standing hero less often (about every 8 s instead of 3 s)",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): 8 s standing, 3 s fighting"
                                  },
@@ -222,7 +222,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T6",
                                      "what":  "A grown Rebuttal (each absorbed punch makes him bigger) still overlaps facades by up to about 8 m: scale the clearance with his size, or squeeze him",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): gap 0 cm at every scale up to 1.52 (squeeze to 0.48"
                                  },
@@ -231,7 +231,7 @@
                                      "story":  "E3.S4",
                                      "task":  "E3.S4.T1",
                                      "what":  "First packaged Windows build (Development)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 1.7 GB, 6 min, starts and quits hidden"
                                  },
@@ -240,7 +240,7 @@
                                      "story":  "E3.S4",
                                      "task":  "E3.S4.T2",
                                      "what":  "Play M01 from the package and quit; size and start time noted",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "done",
                                      "note":  "2026-12-17: M01 Clean A in the package, map in 3 s"
                                  },
@@ -249,7 +249,7 @@
                                      "story":  "E3.S1",
                                      "task":  "E3.S1.T1",
                                      "what":  "Sound design on one page: events, placeholders, audio API",
-                                     "owner":  "Tuner",
+                                     "owner":  "Tuner (Frontend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `Docs/SOUND_DESIGN.md` (MetaSounds, 26 events"
                                  },
@@ -258,7 +258,7 @@
                                      "story":  "E3.S1",
                                      "task":  "E3.S1.T2",
                                      "what":  "`TEAudio` layer with one master volume and placeholder cues",
-                                     "owner":  "Tuner",
+                                     "owner":  "Tuner (Frontend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): `M01Audio` cue lines, master mute, 0.08 ms for 8 cues"
                                  },
@@ -267,7 +267,7 @@
                                      "story":  "E3.S4",
                                      "task":  "E3.S4.T3",
                                      "what":  "Package step in `check.ps1` (`-Packaged`, and part of `-Release`)",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `check.ps1 -Packaged` PASS (M01 Clean A"
                                  },
@@ -276,7 +276,7 @@
                                      "story":  "E6.S2",
                                      "task":  "E6.S2.T4",
                                      "what":  "Testers can get the game from GitHub: playtest build as a GitHub pre-release, `TESTING.md`, README section, feedback issue template",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `TESTING.md`, README section, playtest issue template, `Tools/Build/Publish-Playtest.ps1` (dry run checked"
                                  },
@@ -285,7 +285,7 @@
                                      "story":  "E6.S2",
                                      "task":  "E6.S2.T5",
                                      "what":  "Publish the first playtest build after today\u0027s combined round",
-                                     "owner":  "Foreman",
+                                     "owner":  "Foreman (Teamleider)",
                                      "status":  "done",
                                      "note":  "2026-12-17"
                                  },
@@ -294,7 +294,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T9",
                                      "what":  "Office view in an isometric pixel-art style: a station per person, walking and working animations, side panel with tasks, agent details and activity log (owner\u0027s request with a style reference)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: top-down style with richer detail and activity icons (owner preferred it over isometric"
                                  },
@@ -303,7 +303,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T10",
                                      "what":  "Live office bug sweep: animation after clicks, several tasks per crew member, coordinator state, consistent counts, stale task texts, phone view, every control, and variation between the studios (owner\u0027s request)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: seven fixes, each measured (f64f7a1"
                                  },
@@ -312,7 +312,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T11",
                                      "what":  "Independent QA pass on the live office after the sweep; bugs back to Smith",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 7 bugs (2 medium, 5 low), data and animation pass; fixes to Smith"
                                  },
@@ -321,7 +321,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T12",
                                      "what":  "Fix the 7 bugs from Scout\u0027s office QA (`Docs/PLAYTEST_OFFICE_2026-12-17.md`)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: online data 23 to 63 s old, phone text 10 px or more (8b3c839"
                                  },
@@ -330,7 +330,7 @@
                                      "story":  "E3.S4",
                                      "task":  "E3.S4.T4",
                                      "what":  "Fresh package from today\u0027s main and the first playtest pre-release on GitHub",
-                                     "owner":  "Smith, Foreman",
+                                     "owner":  "Smith (Tools en build), Foreman (Teamleider)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `playtest-2026-12-17-1` (zip 1.1 GB, upload verified"
                                  },
@@ -339,7 +339,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T13",
                                      "what":  "`M04Stands`: move the screenshot after the punch (it eats the 1.2 s hold); note the `M04Arena` walk-in flake (stopped 3666 cm from Brask, radius 3600)",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "done",
                                      "note":  "2026-12-17: M04Stands Clean B with the protected stand damaged; M04Arena 3 of 3"
                                  },
@@ -348,7 +348,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T7",
                                      "what":  "S02: Dessik\u0027s confront lines no longer cut off the soldier lines (pulled in 2026-12-17)",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `S02Both` plays all soldier lines, then Dessik"
                                  },
@@ -357,7 +357,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T8",
                                      "what":  "Traffic keeps out of a defeated threat\u0027s rubble (pulled in 2026-12-17)",
-                                     "owner":  "Mason",
+                                     "owner":  "Mason (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 9 pieces blocked, 0 cars through"
                                  },
@@ -366,7 +366,7 @@
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T9",
                                      "what":  "Prove collision damage still works on a punched building (pulled in 2026-12-17)",
-                                     "owner":  "Mason",
+                                     "owner":  "Mason (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: it works (`SqueezePunched`); finding: a heavy hit fells the whole punched building"
                                  },
@@ -375,7 +375,7 @@
                                      "story":  "E3.S1",
                                      "task":  "E3.S1.T3",
                                      "what":  "Punch, impact, collapse and debris cues, with simple generated placeholder sounds so the game is no longer silent (pulled in 2026-12-17)",
-                                     "owner":  "Tuner",
+                                     "owner":  "Tuner (Frontend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 12 cues with generated sounds, 0.13 ms worst frame; not yet heard on a device"
                                  },
@@ -384,7 +384,7 @@
                                      "story":  "E6.S1",
                                      "task":  "E6.S1.T2",
                                      "what":  "`Docs/THIRD_PARTY.md`: every third-party asset with its licence (pulled in 2026-12-17)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 12 items, no blocker for a packaged game; repo must stay private (Fab-derived assets in git"
                                  },
@@ -393,7 +393,7 @@
                                      "story":  "E6.S1",
                                      "task":  "E6.S1.T6",
                                      "what":  "Unreal Engine credit line in the game and the release notes (Sjors\u0027 go 2026-12-17)",
-                                     "owner":  "Tuner",
+                                     "owner":  "Tuner (Frontend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 2.5 s at boot, under the end panel, in the notes; wording to be confirmed in T72"
                                  },
@@ -402,7 +402,7 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T14",
                                      "what":  "Office: a compact \"Gedaan\" board per studio in its empty area, persisted per office, filled retroactively with everything done so far (owner\u0027s request)",
-                                     "owner":  "Smith",
+                                     "owner":  "Smith (Tools en build)",
                                      "status":  "done",
                                      "note":  "2026-12-17: 71 items Sjors, 36 Jens, 0 Naceur (c98f0fe"
                                  },
@@ -411,16 +411,16 @@
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T15",
                                      "what":  "FD-7: `playtest.ps1 -End` errors when no saves existed at `-Begin` (bug, pulled forward from sprint 2)",
-                                     "owner":  "Scout",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "done",
+                                     "note":  "2026-12-17: fixed in ac4cc2b"
                                  },
                                  {
                                      "section":  "Head office (crew)",
                                      "story":  "E1.S2",
                                      "task":  "E1.S2.T10",
                                      "what":  "FD-16: a heavy hit fells a punched building whole; break only the pieces near the contact (bug, pulled forward from sprint 2)",
-                                     "owner":  "Mason",
+                                     "owner":  "Mason (Backend)",
                                      "status":  "in progress",
                                      "note":  ""
                                  },
@@ -429,7 +429,7 @@
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T1",
                                      "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
-                                     "owner":  "Sjors",
+                                     "owner":  "Sjors (Founder)",
                                      "status":  "todo",
                                      "note":  "when he has time"
                                  },
@@ -438,7 +438,7 @@
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T2",
                                      "what":  "Turn Sjors\u0027 notes into stories",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "blocked",
                                      "note":  "on E2.S1.T1"
                                  },
@@ -447,7 +447,7 @@
                                      "story":  "E8.S1",
                                      "task":  "E8.S1.T1",
                                      "what":  "Paste Naceur\u0027s answers into part 1 and group them",
-                                     "owner":  "Scout",
+                                     "owner":  "Scout (Test en QA)",
                                      "status":  "blocked",
                                      "note":  "on N01 to N03"
                                  },
@@ -456,7 +456,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T71",
                                      "what":  "M04 arena stands count as protected",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (pull request #36 merged, 0 errors"
                                  },
@@ -465,7 +465,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T70",
                                      "what":  "M01 counts damage until its result shows",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (pull request #35 merged, 0 errors"
                                  },
@@ -474,7 +474,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T67",
                                      "what":  "Clock and day survive a restart",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (pull request #37 merged, 0 errors"
                                  },
@@ -483,7 +483,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T68",
                                      "what":  "Deadline lines name the real time",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -492,7 +492,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T40",
                                      "what":  "M06 starts on its second step",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -501,7 +501,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T39",
                                      "what":  "World event grading tolerance and resolved objective",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "todo",
                                      "note":  "if room"
                                  },
@@ -510,7 +510,7 @@
                                      "story":  "E1.S1",
                                      "task":  "T38",
                                      "what":  "News blames the hero only for his own damage",
-                                     "owner":  "Danny",
+                                     "owner":  "Danny (Backend)",
                                      "status":  "todo",
                                      "note":  "if room"
                                  },
@@ -519,7 +519,7 @@
                                      "story":  "E1.S3",
                                      "task":  "T65",
                                      "what":  "Apply the seven approved proofread suggestions",
-                                     "owner":  "Danny (Perry checks)",
+                                     "owner":  "Danny (Backend; Perry checks)",
                                      "status":  "done",
                                      "note":  "2026-12-17: pull request #33 merged, 0 errors"
                                  },
@@ -528,7 +528,7 @@
                                      "story":  "E1.S3",
                                      "task":  "E1.S3.T1",
                                      "what":  "Wire the three new line keys from T65 into C++: `S01_END_LATE_HERO_03` (`TESideMission01.cpp`, Late ending), `S02_CONFRONT_SOLDIER_03` and `S02_CONFRONT_MONSTER_04` (`TESideMission02.cpp`)",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (merged in the combined round): all three lines logged (`S01Late`, `S02Talk`"
                                  },
@@ -537,7 +537,7 @@
                                      "story":  "E1.S3",
                                      "task":  "T63",
                                      "what":  "Spelling and wording rule for the data validator",
-                                     "owner":  "Danny (Perry checks)",
+                                     "owner":  "Danny (Backend; Perry checks)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -546,7 +546,7 @@
                                      "story":  "E5.S2",
                                      "task":  "T66 step 1",
                                      "what":  "Ulmgrath: three silhouettes for Sjors to pick",
-                                     "owner":  "Felix",
+                                     "owner":  "Felix (Frontend en visuals)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -555,7 +555,7 @@
                                      "story":  "E3.S2",
                                      "task":  "T69",
                                      "what":  "Menus, settings and accessibility: design and wireframes",
-                                     "owner":  "Felix",
+                                     "owner":  "Felix (Frontend en visuals)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -564,7 +564,7 @@
                                      "story":  "E6.S1",
                                      "task":  "T05",
                                      "what":  "Name check against games, films and brands",
-                                     "owner":  "Tinus",
+                                     "owner":  "Tinus (Teamleider)",
                                      "status":  "done",
                                      "note":  "2026-12-17 (first screening, pull request #34, 0 errors); part two: trademark registers, Hollow Fleet, unsearched story names"
                                  },
@@ -573,7 +573,7 @@
                                      "story":  "E8.S1",
                                      "task":  "N01 to N03",
                                      "what":  "Hello and setup, player guide notes, wish list",
-                                     "owner":  "Naceur",
+                                     "owner":  "Naceur (Test en QA)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -582,7 +582,7 @@
                                      "story":  "E5.S2",
                                      "task":  "E5.S2.T1",
                                      "what":  "Pick one Ulmgrath silhouette",
-                                     "owner":  "Sjors",
+                                     "owner":  "Sjors (Founder)",
                                      "status":  "blocked",
                                      "note":  "on T66 step 1"
                                  },
@@ -591,7 +591,7 @@
                                      "story":  "E3.S2",
                                      "task":  "E3.S2.T1",
                                      "what":  "Pick the accessibility items from T69",
-                                     "owner":  "Sjors",
+                                     "owner":  "Sjors (Founder)",
                                      "status":  "blocked",
                                      "note":  "on T69"
                                  },
@@ -600,7 +600,7 @@
                                      "story":  "E6.S1",
                                      "task":  "T72",
                                      "what":  "Re-read the licence texts behind `Docs/THIRD_PARTY.md`; may Fab-derived assets be shared with collaborators in the private repo (Sjors\u0027 go 2026-12-17)",
-                                     "owner":  "Tinus",
+                                     "owner":  "Tinus (Teamleider)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
@@ -609,7 +609,7 @@
                                      "story":  "E6.S1",
                                      "task":  "E6.S1.T1",
                                      "what":  "Decide the title and \"Parcel Point\" (both clash in the name check)",
-                                     "owner":  "Sjors",
+                                     "owner":  "Sjors (Founder)",
                                      "status":  "todo",
                                      "note":  "title chosen 2026-12-17: \"Home by Six\"; Parcel Point still open"
                                  },
@@ -618,7 +618,7 @@
                                      "story":  "E6.S1",
                                      "task":  "E6.S1.T4",
                                      "what":  "Title shortlist: 5 candidates, pre-screened",
-                                     "owner":  "Scribe",
+                                     "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: `Docs/TITLE_SHORTLIST.md`"
                                  },
@@ -634,20 +634,11 @@
                                  {
                                      "section":  "Bugs at the top (open findings)",
                                      "story":  "1",
-                                     "task":  "FD-7",
-                                     "what":  "E7.S1.T15",
-                                     "owner":  "`playtest.ps1 -End` no longer errors when no saves existed at `-Begin` (planted test: delete saves, `-Begin`, `-End`)",
-                                     "status":  "todo",
-                                     "note":  "Scout"
-                                 },
-                                 {
-                                     "section":  "Bugs at the top (open findings)",
-                                     "story":  "2",
                                      "task":  "FD-16",
                                      "what":  "E1.S2.T10",
                                      "owner":  "A heavy hit on a punched building breaks the pieces near the contact, not the whole building (`SqueezePunched`: not 100 %)",
                                      "status":  "todo",
-                                     "note":  "Mason"
+                                     "note":  "Mason (Backend)"
                                  }
                              ]
                },
@@ -838,6 +829,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:09:11+01:00",
+                                "who":  "Scout",
+                                "text":  "function per task on the boards"
+                            },
                             {
                                 "t":  "2026-12-17T15:07:58+01:00",
                                 "who":  "Scout",
