@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:20:45+01:00",
+    "updated":  "2026-12-17T21:21:24+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:20:45+01:00"
+                             "updated":  "2026-12-17T21:21:24+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:20:39Z"
+                               "updated":  "2026-12-17T20:21:02Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:19:11+01:00"
+                        "since":  "2026-12-17T21:20:53+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -141,7 +141,7 @@
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Porter: PR 46",
+                        "task":  "Porter: PR 46, 51",
                         "since":  "2026-12-17T20:20:11Z"
                     },
                     {
