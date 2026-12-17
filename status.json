@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:10:15+01:00",
+    "updated":  "2026-12-17T19:11:09+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:10:15+01:00"
+                             "updated":  "2026-12-17T19:11:09+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:58:37+01:00"
+                        "since":  "2026-12-17T19:11:05+01:00"
                     },
                     {
                         "id":  "Porter1",
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "combined check after T73/T39",
-                        "since":  "2026-12-17T18:57:06+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T19:11:04+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -1210,6 +1210,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T19:11:04+01:00",
+                                "who":  "Porter 1",
+                                "text":  "combined check after T73/T39"
+                            },
                             {
                                 "t":  "2026-12-17T18:56:44+01:00",
                                 "who":  "Porter 1",
