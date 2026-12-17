@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:34:00+01:00",
+    "updated":  "2026-12-17T21:34:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:34:00+01:00"
+                             "updated":  "2026-12-17T21:34:42+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:33:56Z"
+                               "updated":  "2026-12-17T20:34:19Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T20:33:56Z"
+                        "state":  "waiting",
+                        "task":  "Felix",
+                        "since":  "2026-12-17T20:34:19Z"
                     },
                     {
                         "id":  "Danny",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T20:18:23Z"
+                        "state":  "working",
+                        "task":  "T51",
+                        "since":  "2026-12-17T20:34:19Z"
                     }
                 ],
     "pullRequests":  [
