@@ -120,7 +120,7 @@ body.small .roster{display:block}
   <span id="stale" class="tag" role="alert">Status is verouderd</span>
 </header>
 <div class="wrap">
-  <main id="offices" data-office-view="topdown-done-v6">
+  <main id="offices" data-office-view="topdown-api-v1">
     <p id="nodata" class="box" hidden>Geen verbinding met de status: de gegevens konden nog niet worden geladen. De pagina blijft het proberen.</p>
     <p id="legend">Aan het werk: aan het eigen bureau, het icoontje ernaast zegt wat voor werk. Wacht: zandloper met de reden. Pauze: in de lounge met een kopje. Afwezig: bordje op de stoel. Klik op iemand voor details.</p>
     <details id="sprint" class="box" open hidden><summary id="sp-title">Sprintbord</summary><div id="sp-body"></div></details>
@@ -406,7 +406,7 @@ function layout(key,ms){
   ms.forEach(function(m){if(!groups[m.group]){groups[m.group]=[];order.push(m.group);}groups[m.group].push(m);});
   order.sort(function(a,b){var ia=ZONE_ORDER.indexOf(a),ib=ZONE_ORDER.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||(a<b?-1:1);});
   order.forEach(function(gn){groups[gn].sort(function(a,b){return (/^Porter\d/.test(a.id)?0:1)-(/^Porter\d/.test(b.id)?0:1);});});
-  var zones=order.map(function(gname){var n=groups[gname].length,cols=Math.min(n,3),rows=Math.ceil(n/cols);return {g:gname,ms:groups[gname],cols:cols,rows:rows,w:cols*6+2,h:rows*PITCH+1};});
+  var zones=order.map(function(gname){var n=groups[gname].length,cols=Math.min(n,3),rows=Math.ceil(n/cols);return {g:gname,ms:groups[gname],cols:cols,rows:rows,w:cols*6+2,h:Math.max(rows*PITCH+1,key==="hq"&&gname==="founder"?18:0)};});
   /* done board: the first empty station slot of a zone (two side by side make a wide board); with none, the first zone grows by one slot */
   var bz=null;zones.forEach(function(z){if(!bz&&z.cols*z.rows>z.ms.length)bz=z;});
   if(!bz&&zones.length){bz=zones[0];var n1=bz.ms.length+1;bz.cols=Math.min(n1,3);bz.rows=Math.ceil(n1/bz.cols);bz.w=bz.cols*6+2;bz.h=bz.rows*PITCH+1;}
@@ -437,6 +437,7 @@ function buildOffice(key,ms,sec){
     else if(z.g==="_lounge")addLounge(o,z);
     else if(z.g==="_hub")addHub(o,z);
   });
+  if(key==="hq")addHolo(o);
   /* planters along the low front wall, wall clock with the real time */
   for(x=4;x<W-3;x+=7){(function(px,k){obj(o,px,(H-1)*T-16,32,26,H*T,function(g){box(g,0,13,32,13,4,POT,shade(POT,-.35));R(g,"#4a3020",2,14,28,2);var r=rng(px+3);for(var i=0;i<6;i++){var lx=3+i*5,c=["#2f7a3a","#3f9a4a","#5cbf55"][i%3];R(g,shade(c,-.4),lx-1,4+(i%3)*2,5,11-(i%3)*2);R(g,c,lx,5+(i%3)*2,3,9-(i%3)*2);R(g,shade(c,.3),lx,5+(i%3)*2,1,2);if(k%2&&i%2)R(g,["#f2c230","#ff8fb0","#fffaf0"][(r()*3)|0],lx,3+(i%3)*2,2,2);}},plantAnim(px+16,(H-1)*T-10,px));})(x*T,x);}
   obj(o,4*T-5,9,16,16,1,function(g){R(g,OUT,0,0,16,16);R(g,"#8a6a3f",1,1,14,14);R(g,"#fff8e8",2,2,12,12);R(g,"#3b2f26",7,2,2,1);R(g,"#3b2f26",7,13,2,1);R(g,"#3b2f26",2,7,1,2);R(g,"#3b2f26",13,7,1,2);},function(ctx,t){var d=new Date(),hA=((d.getHours()%12)+d.getMinutes()/60)/12*Math.PI*2,mA=d.getMinutes()/60*Math.PI*2,cx=4*T+3,cy=17;
@@ -638,6 +639,58 @@ function addBoard(o,z){
     if(cork){R(g,"#7a4f2e",1,1,w-3,h-3);R(g,"#a7744a",1,1,w-3,1);R(g,"#c99a5e",4,4,w-9,h-9);var r=rng(w*7+h);for(i=0;i<w*h/22;i++)R(g,r()<.5?"#b5854c":"#d8ad72",4+((r()*(w-10))|0),4+((r()*(h-10))|0),1,1);}
     else{R(g,"#9aa3ad",1,1,w-3,h-3);R(g,"#d7dbe0",1,1,w-3,1);R(g,"#f7f9fb",4,4,w-9,h-9);R(g,"#e3e8ee",5,5,w-11,1);R(g,"#7d8792",6,h-5,w-13,2);R(g,"#c0453a",10,h-6,6,2);R(g,"#3f6aa8",18,h-6,6,2);}
   });
+}
+/* ---------- API hologram: the Anthropic API (credits used as extra hands) as a projector pad near Foreman's desk ----------
+   States: on = a call in the last 2 minutes or an API agent runs; standby = key set up but idle; off = no key or no data.
+   Data: status.js `api` (see Sync-OfficeStatus.ps1 Get-ApiBlock). ?apisim=on|standby|off shows sample data (tests). */
+var API_SIM=(/[?&]apisim=(on|standby|off)\b/.exec(location.search)||[])[1]||null;
+function simApi(k){var now=Date.now();function iso(ms){return new Date(now-ms).toISOString();}
+  if(k==="off")return {keyPresent:false,lastCall:null,callsToday:0,tokensToday:0,costToday:0,recent:[],agents:[]};
+  return {keyPresent:true,lastCall:iso(k==="on"?25e3:36e5),callsToday:14,tokensToday:48230,costToday:.372,
+    recent:[{t:iso(k==="on"?25e3:36e5),model:"claude-sonnet-5-5",label:"agent Tailor-2"},{t:iso(k==="on"?9e4:372e4),model:"claude-haiku-5-5",label:"svg-test"},{t:iso(k==="on"?3e5:39e5),model:"claude-opus-5-5",label:"plan review"}],
+    agents:k==="on"?[{role:"Tailor",task:"HUD icon set",since:iso(24e4)},{role:"Scribe",task:"Mission texts draft",since:iso(6e4)}]:[]};}
+function apiData(){if(API_SIM)return simApi(API_SIM);var st=window.OFFICE_STATUS;return st&&st.api||null;}
+function apiState(a){if(!a||!a.keyPresent)return "off";var lc=a.lastCall?new Date(a.lastCall):null;
+  if((a.agents&&a.agents.length)||(lc&&!isNaN(lc)&&Date.now()-lc<12e4&&Date.now()-lc>-6e4))return "on";return "standby";}
+var API_LABEL={on:"aan",standby:"stand-by (klaar)",off:"uit"},API_COL={on:"#1fb5d6",standby:"#6f8794",off:"#8c8f9c"};
+function fmtTok(n){n=+n||0;return n<1000?String(n):(n/1000).toFixed(n<1e4?1:0).replace(".",",")+"k";}
+function fmtCost(c){c=+c||0;return c>0&&c<.01?"<$0,01":"$"+c.toFixed(2).replace(".",",");}
+function addHolo(o){
+  /* in Sjors' own director area (zone "founder"), below his desk and name plate */
+  var z=null;o.zones.forEach(function(q){if(q.g==="founder")z=q;});if(!z||!z.ms||!z.ms.length)return;
+  var s=o.stations[z.ms[0].id];if(!s)return;
+  var tx=s.cx+1,ty=z.ty+9;
+  for(var i=0;i<3;i++)for(var j=0;j<2;j++)block(o,tx+i,ty+j);
+  o.holo={x:(tx+1.5)*T,y:ty*T,tx:tx,ty:ty};
+}
+/* the projector and its projection (world pixels; cx is the centre, py the top of the pad) */
+function drawHolo(ctx,cx,py,t,st){
+  cx=Math.round(cx);py=Math.round(py)+4;var calm=still(),on=st==="on",sb=st==="standby",col=on?"#6fe6ff":sb?"#3b8ea5":"#4a4f58",i,r,k;
+  R(ctx,"rgba(0,0,0,.2)",cx-22,py+13,48,4);
+  R(ctx,OUT,cx-24,py-2,48,16);R(ctx,"#58606c",cx-23,py-1,46,12);R(ctx,"#7b8492",cx-23,py-1,46,1);R(ctx,"#3c434b",cx-23,py+9,46,3);R(ctx,"#2c333c",cx-23,py+9,46,1);
+  for(i=0;i<5;i++)R(ctx,i%2?"#69727f":"#3c434b",cx-19+i*9,py+10,4,1);
+  R(ctx,OUT,cx-15,py-4,30,6);R(ctx,"#2c333c",cx-14,py-3,28,4);R(ctx,col,cx-13,py-3,26,2);if(on)R(ctx,"#d9f8ff",cx-9,py-3,18,1);
+  R(ctx,OUT,cx+17,py+2,5,5);R(ctx,on?"#3ddc84":sb?"#d9a21b":"#c0453a",cx+18,py+3,3,3);
+  if(st==="off")return;
+  var fl=calm?1:(((Math.floor(t*13)*7919)%9===0)?.6:1)*(.9+.1*Math.sin(t*9)),a=(on?1:.4)*fl,ang=calm?.7:t*(on?1.5:.45);
+  var oy=py-4;
+  /* light on the pad */
+  ctx.globalAlpha=a*.18;R(ctx,col,cx-20,py+1,40,4);
+  /* beam: narrow at the emitter, wider above */
+  for(r=0;r<38;r+=2){ctx.globalAlpha=a*(.32*(1-r/40)+.03);var w=14+Math.round(r*.4);R(ctx,col,cx-(w>>1),oy-r-2,w,2);}
+  /* rotating globe with meridians and parallels; back half dimmer; scanlines shimmer when on */
+  var gy=oy-27,Rr=12,sh=calm?0:Math.floor(t*(on?16:5));
+  for(var y=-Rr;y<=Rr;y++){
+    if(!calm&&((gy+y+sh)&3)===0&&on)continue;
+    var half=Math.sqrt(Math.max(0,1-(y*y)/(Rr*Rr)))*Rr,hw=Math.round(half);
+    ctx.globalAlpha=a*.85;R(ctx,col,cx-hw,gy+y,1,1);R(ctx,col,cx+hw-1,gy+y,1,1);
+    if(y===0||Math.abs(y)===6){ctx.globalAlpha=a*.55;R(ctx,col,cx-hw,gy+y,hw*2,1);}
+    for(k=0;k<6;k++){var lam=ang+k*Math.PI/6*2,xx=Math.round(Math.sin(lam)*half),front=Math.cos(lam)>0;ctx.globalAlpha=a*(front?.95:.35);R(ctx,front&&on?"#d9f8ff":col,cx+xx,gy+y,1,1);}
+  }
+  ctx.globalAlpha=a*.9;R(ctx,"#ffffff",cx-1,gy-1,3,3);
+  /* a few rising specks while on */
+  if(on&&!calm)for(i=0;i<5;i++){var q=(t*9+i*8)%36;ctx.globalAlpha=a*(1-q/36);R(ctx,"#bff3ff",cx+Math.round(Math.sin(i*2.3+t)*9),oy-q-2,1,1);}
+  ctx.globalAlpha=1;
 }
 function addHub(o,z){
   var hx=z.tx,hy=z.ty,w=z.w,h=z.h,tw=Math.max(3,w-6),tx=hx+Math.floor((w-tw)/2),ty=hy+Math.max(2,Math.floor(h/2)-1),i;
@@ -846,10 +899,12 @@ function drawOffice(o,t){
   var items=o.objs.slice(),chs=[];
   o.ms.forEach(function(m){var ch=CHARS[m.id];if(ch&&!ch.hidden){items.push({b:ch.y+.5,ch:ch});chs.push(ch);}});
   if(caps.rest.length){var s0=o.stations[o.pipe.stn];items.push({b:s0.cy*T+50.7,rest:caps.rest});}
+  var apiSt=apiState(apiData());if(o.holo)items.push({b:o.holo.y+T,holo:o.holo});
   items.sort(function(a,b){return a.b-b.b||((a.n||0)-(b.n||0));});
   for(var i=0;i<items.length;i++){var it=items[i];
     if(it.ch)drawChar(ctx,o,it.ch,t);
     else if(it.rest)it.rest.forEach(function(c){capsule(ctx,c.x,c.y,c.back);});
+    else if(it.holo)drawHolo(ctx,it.holo.x,it.holo.y,t,apiSt);
     else{ctx.drawImage(it.c,it.x,it.y);if(it.anim)it.anim(ctx,t);}}
   /* chat in the lounge and the selection marker */
   chs.forEach(function(ch){
@@ -937,6 +992,7 @@ function labels(o,ctx,t){
       ctx.fillStyle="#7a1f18";ctx.fillRect(sx-ww/2-u,sy-u,ww+2*u,13*u);ctx.fillStyle="#c0453a";ctx.fillRect(sx-ww/2,sy,ww,11*u);ctx.fillStyle="#fff";ctx.fillText(txt,sx-ww/2+4*u,sy+8.5*u);}
   });
   drawBoard(o,ctx,u,SM,f,boxes);
+  drawApiPlate(o,ctx,u,SM,f,boxes);
   /* activity icon next to everyone at their desk; the hourglass carries the reason */
   o.ms.forEach(function(m){var ch=CHARS[m.id],s=o.stations[m.id];if(!ch||ch.hidden||ch.path||!s||!ch.tgt||ch.tgt.kind!=="seat")return;
     var act=activity(m,ch.eff,s.kind);if(!ICONS[act])return;
@@ -973,6 +1029,24 @@ function labels(o,ctx,t){
       ctx.fillStyle="#1f2433";lines.forEach(function(l,i){ctx.fillText(l,bx2+6*u,by2+13*u*(i+1)-1*u);});}}
   if(SM&&DONE_OPEN===o.key)drawBoardPop(o,ctx,u,f);
   o.hit=hit;
+}
+/* readout under the projector: state, calls and tokens today, estimated spend, running API agents */
+function drawApiPlate(o,ctx,u,SM,f,boxes){
+  var h=o.holo;if(!h)return;var a=apiData(),st=apiState(a),L=[],i;
+  var title="API \u00b7 "+(st==="standby"?"klaar":API_LABEL[st]);
+  if(st==="off")L.push(a&&a.keyPresent===false?"geen sleutel":"geen gegevens");
+  else{L.push(a.callsToday+" calls \u00b7 "+fmtTok(a.tokensToday)+" tokens");L.push("\u2248 "+fmtCost(a.costToday)+" vandaag");
+    (a.agents||[]).slice(0,SM?1:2).forEach(function(g){L.push(g.role+": "+g.task);});if((a.agents||[]).length>(SM?1:2))L.push("+"+((a.agents||[]).length-(SM?1:2))+" meer");}
+  if(SM)L=L.slice(0,st==="off"?1:2).concat(st==="on"&&(a.agents||[]).length?L.slice(2,3):[]);
+  var fs=f(9.5),lh=(SM?12:12)*u,x=h.x,y=h.y+27,maxW=Math.min(150*u,o.W*T-12);
+  ctx.font="800 "+f(10)+"px "+FONT;var w=ctx.measureText(title).width;ctx.font="600 "+fs+"px "+FONT;
+  L=L.map(function(l){return fit(ctx,l,maxW-12*u);});L.forEach(function(l){w=Math.max(w,ctx.measureText(l).width);});
+  w=Math.min(maxW,w+14*u);var hh=lh*(L.length+1)+6*u,bx=Math.max(4,Math.min(o.W*T-4-w,x-w/2));
+  ctx.fillStyle=OUT;ctx.fillRect(bx-1.5*u,y-1.5*u,w+3*u,hh+3*u);ctx.fillStyle=SEL==="@api"?"#fff2c0":"#fffaf0";ctx.fillRect(bx,y,w,hh);ctx.fillStyle=API_COL[st];ctx.fillRect(bx,y,3*u,hh);
+  ctx.font="800 "+f(10)+"px "+FONT;ctx.fillStyle=st==="on"?"#0f7f99":"#1f2433";ctx.fillText(title,bx+7*u,y+lh-1*u);
+  ctx.font="600 "+fs+"px "+FONT;ctx.fillStyle="#3a3f4c";L.forEach(function(l,k){ctx.fillText(l,bx+7*u,y+lh*(k+2)-2*u);});
+  boxes.push([bx-2*u,y-2*u,w+4*u,hh+4*u]);
+  o.bhit=o.bhit||[];o.bhit.push([bx,y,w,hh,"api"]);o.bhit.push([h.x-26,h.y-42,52,48,"api"]);
 }
 /* ---------- done board: what this studio finished, newest on top; click (or tap the small-screen tag) for the full list ---------- */
 var DONE_BY={}, DONE_OPEN=null, DFILTER="all", DSEARCH="";
@@ -1024,7 +1098,8 @@ function boardAt(o,e){
   for(var i=0;i<o.bhit.length;i++){var h=o.bhit[i];if(wx>=h[0]&&wx<=h[0]+h[2]&&wy>=h[1]&&wy<=h[1]+h[3])return h[4];}return null;
 }
 function showDone(key){DFILTER=key;DONE_OPEN=null;markDirty();renderDone();var c=document.getElementById("doneCard");if(c)c.scrollIntoView({block:"nearest",behavior:still()?"auto":"smooth"});}
-function boardTap(o,kind){if(S<.8&&kind==="board"){DONE_OPEN=DONE_OPEN===o.key?null:o.key;markDirty();return;}if(kind==="pop"&&doneOf(o.key).length<=3){DONE_OPEN=null;markDirty();return;}showDone(o.key);}
+function selectApi(){SEL="@api";TAPPED=true;markDirty();renderPanel();var c=document.getElementById("detail");if(c&&S<.8)c.scrollIntoView({block:"nearest",behavior:still()?"auto":"smooth"});}
+function boardTap(o,kind){if(kind==="api"){selectApi();return;}if(S<.8&&kind==="board"){DONE_OPEN=DONE_OPEN===o.key?null:o.key;markDirty();return;}if(kind==="pop"&&doneOf(o.key).length<=3){DONE_OPEN=null;markDirty();return;}showDone(o.key);}
 function readDone(st){
   DONE_BY={};var d=st.done||{};
   Object.keys(d).forEach(function(k){DONE_BY[k]=(d[k]||[]).filter(function(e){return e&&e.text;}).map(function(e){return {t:new Date(e.t),who:String(e.who||""),text:String(e.text),key:k};}).filter(function(e){return !isNaN(e.t);}).sort(function(a,b){return b.t-a.t;});});
@@ -1122,7 +1197,7 @@ function syncOffices(ms){
     host.insertBefore(sec,legend);
     var o=buildOffice(k,byKey[k],sec);o.canvas=cv;o.ctx=cv.getContext("2d");OFF[k]=o;
     cv.addEventListener("click",function(e){pick(o,e);});
-    cv.addEventListener("mousemove",function(e){var bk=boardAt(o,e),p=bk?null:pickAt(o,e);cv.style.cursor=p||bk?"pointer":"default";cv.title=bk?"Gedaan in "+o.meta.title+": klik voor de hele lijst":p?(p.name+": "+LABEL[(CHARS[p.id]||{}).eff||"idle"]):"";});
+    cv.addEventListener("mousemove",function(e){var bk=boardAt(o,e),p=bk?null:pickAt(o,e);cv.style.cursor=p||bk?"pointer":"default";cv.title=bk==="api"?"API-hologram: klik voor details":bk?"Gedaan in "+o.meta.title+": klik voor de hele lijst":p?(p.name+": "+LABEL[(CHARS[p.id]||{}).eff||"idle"]):"";});
   });
   visAt=0;
   sizeOffices();return true;
@@ -1173,7 +1248,7 @@ function applyState(st){
   if(firstRender){seedLog(ms);}
   updateCaps(st.pullRequests||[],t);
   firstRender=false;
-  if((!SEL||!CHARS[SEL])&&S>=.8){var w=ms.filter(function(m){return m.state==="working";})[0]||ms[0];SEL=w?w.id:null;}
+  if((!SEL||!CHARS[SEL])&&SEL!=="@api"&&S>=.8){var w=ms.filter(function(m){return m.state==="working";})[0]||ms[0];SEL=w?w.id:null;}
   kick();
 }
 /* ---------- activity log ---------- */
@@ -1215,6 +1290,7 @@ function renderPanel(){
     o.ms.forEach(function(m){total++;var ch=CHARS[m.id],eff=ch?ch.eff:"idle",r=el("div","row"+(SEL===m.id?" sel":""));r.appendChild(el("span","dot s-"+eff));var b=el("div");var fn=fnOf(m.role),fd=el("span","fn");if(fn){fd.style.background=FNCOL[fn];fd.title=fn;}b.appendChild(el("span","who",m.name+" "));b.appendChild(fd);b.appendChild(el("span","what",m.role||""));r.appendChild(b);r.appendChild(el("span","when",LABEL[eff]));r.addEventListener("click",function(){select(m.id,true);});pp.appendChild(r);});});
   document.getElementById("allN").textContent=total+" mensen";
   var d=document.getElementById("detail"),m=null;ms.forEach(function(x){if(x.id===SEL)m=x;});
+  if(SEL==="@api"){renderApiCard(d);return;}
   if(!m){d.innerHTML='<div class="empty">Klik op iemand in een kantoor.</div>';return;}
   var ch=CHARS[m.id],o=ch&&OFF[ch.office],s=o&&o.stations[m.id],eff=ch?ch.eff:"idle",since=m.since?new Date(m.since):null;
   var key=m.id+eff+(m.task||"")+"|"+(m.tasks||[]).join(";")+(m.since||"")+(o&&o.level);if(d.dataset.sig===key){var sn=d.querySelector(".sincev");if(sn&&since&&!isNaN(since))sn.textContent=hhmm(since)+" ("+ago(since)+")";return;}d.dataset.sig=key;
@@ -1227,6 +1303,22 @@ function renderPanel(){
   if(m.tasks&&m.tasks.length>1){var tf=fld("Huidige taken ("+m.tasks.length+")","","wide");var ul=el("ul","tasks");m.tasks.forEach(function(x){ul.appendChild(el("li",null,x));});tf.appendChild(ul);}
   else fld("Huidige taak",eff==="waiting"?"wacht op: "+(m.task||"iets"):(m.task||"geen"),"wide");
   var sb=fld("Sinds",since&&!isNaN(since)?hhmm(since)+" ("+ago(since)+")":"onbekend","wide");sb.className="sincev";
+  d.appendChild(g);
+}
+function renderApiCard(d){
+  var a=apiData(),st=apiState(a),key="api|"+st+"|"+JSON.stringify(a)+"|"+(API_SIM||"");
+  if(d.dataset.sig===key)return;d.dataset.sig=key;d.textContent="";
+  var top=el("div","dc"),pc=mk(48,56),g0=pc.getContext("2d");g0.imageSmoothingEnabled=false;R(g0,"#2a3140",0,0,48,56);drawHolo(g0,24,34,(performance.now()-now0)/1000,st);top.appendChild(pc);
+  var nm=el("div");nm.appendChild(el("div","nm","API"));nm.appendChild(el("div","rl","Anthropic API \u00b7 extra handen voor Foreman"));top.appendChild(nm);d.appendChild(top);
+  var g=el("div","grid2");function fld(l,v,cls){var f=el("div","fld"+(cls?" "+cls:""));f.appendChild(el("span",null,l));var b=el("b",null,v);f.appendChild(b);g.appendChild(f);return b;}
+  fld("Status",API_LABEL[st]).style.color=st==="on"?"#0f7f99":"#6d6656";
+  if(!a||!a.keyPresent){fld("Sleutel",a?"niet ingesteld":"geen gegevens","wide");d.appendChild(g);return;}
+  var lc=a.lastCall?new Date(a.lastCall):null;fld("Laatste call",lc&&!isNaN(lc)?hhmm(lc)+" ("+ago(lc)+")":"nog geen");
+  fld("Calls vandaag",String(a.callsToday||0));fld("Tokens vandaag",(+a.tokensToday||0).toLocaleString("nl-NL"));fld("Geschat vandaag",fmtCost(a.costToday)+" (schatting)");
+  var ag=a.agents||[],af=fld("Lopende API-agents ("+ag.length+")",ag.length?"":"geen","wide");
+  if(ag.length){var ul=el("ul","tasks");ag.forEach(function(x){var s=x.since?new Date(x.since):null;ul.appendChild(el("li",null,x.role+": "+x.task+(s&&!isNaN(s)?" ("+ago(s)+")":"")));});af.appendChild(ul);}
+  var rc=a.recent||[],rf=fld("Laatste calls",rc.length?"":"nog geen","wide");
+  if(rc.length){var ul2=el("ul","tasks");rc.slice(0,5).forEach(function(x){var s=x.t?new Date(x.t):null;ul2.appendChild(el("li",null,(s&&!isNaN(s)?hhmm(s):"?")+" \u00b7 "+String(x.model||"").replace(/^claude-/,"")+(x.label?" \u00b7 "+x.label:"")));});rf.appendChild(ul2);}
   d.appendChild(g);
 }
 /* ---------- header, sprint, data ---------- */
@@ -1321,10 +1413,11 @@ setInterval(function(){
   restarts++;if(!restartLogged){restartLogged=true;console.warn("Office: animation loop stalled for 2 s, restarted");}
   if(raf)cancelAnimationFrame(raf);raf=0;lastT=0;updateVisible(true);markDirty();
 },500);
-window.__office={frames:function(){return frameN;},draws:function(){return drawN;},restarts:function(){return restarts;},raf:function(){return raf;},chars:function(){return CHARS;},
+window.__office={holo:function(){var o=OFF.hq;return {state:apiState(apiData()),holo:o&&o.holo,bhit:o&&o.bhit};},frames:function(){return frameN;},draws:function(){return drawN;},restarts:function(){return restarts;},raf:function(){return raf;},chars:function(){return CHARS;},
   /* done boards (test hook): scale, redraw, the board, plates, desks and signs per office, the open phone note */
   scale:function(){return S;},redraw:function(){markDirty();},doneOpen:function(){return DONE_OPEN;},
   boards:function(){return OFF_ORDER.map(function(k){var o=OFF[k];return {k:k,board:o.board,hit:o.hit,bhit:o.bhit,items:doneOf(k).length,stations:Object.keys(o.stations).map(function(id){return [o.stations[id].cx,o.stations[id].cy];}),zones:o.zones.map(function(z){return [z.g,z.tx,z.ty];}),top:o.canvas.getBoundingClientRect().top,left:o.canvas.getBoundingClientRect().left};});}};
+if(/[?&]apisel=1\b/.test(location.search))setTimeout(function(){selectApi();},400);   /* test: open the API card at load */
 function frame(ts){
   raf=0;frameN++;var go=true;
   try{go=frameBody(ts);}
@@ -1335,7 +1428,7 @@ function frameBody(ts){
   var moving=false;updateVisible(false);
   OFF_ORDER.forEach(function(k){OFF[k].ms.forEach(function(m){var ch=CHARS[m.id];if(ch&&stepChar(ch,dt))moving=true;});});
   if(anyCapMoving())moving=true;
-  var fps=still()?0:moving?30:8,due=fps&&(ts-lastDraw>=1000/fps-2||ts<lastDraw),dirty=false;
+  var holoOn=OFF.hq&&OFF.hq.holo&&apiState(apiData())==="on",fps=still()?0:moving?30:holoOn?12:8,due=fps&&(ts-lastDraw>=1000/fps-2||ts<lastDraw),dirty=false;
   /* only an office on screen can be drawn, so only its dirty flag counts; and only a timed draw moves lastDraw.
      (The cause of the freeze: markDirty() flags every office, an off-screen one stays dirty, and resetting lastDraw
      on every dirty frame kept `due` false for good, so the offices on screen were never animated again.) */
