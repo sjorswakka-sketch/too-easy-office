@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:24:33+01:00",
+    "updated":  "2026-12-17T15:25:16+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:24:33+01:00"
+                             "updated":  "2026-12-17T15:25:16+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:16:55Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:24:05+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T15:24:44+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:10:29+01:00"
+                        "state":  "working",
+                        "task":  "API tools for the project",
+                        "since":  "2026-12-17T15:25:16+01:00"
                     },
                     {
                         "id":  "Tinus",
