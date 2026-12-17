@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:47:39+01:00",
+    "updated":  "2026-12-17T14:48:28+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:47:39+01:00"
+                             "updated":  "2026-12-17T14:48:28+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:46:39Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 3 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -43,7 +43,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T13:23:34+01:00"
+                        "since":  "2026-12-17T14:47:56+01:00"
                     },
                     {
                         "id":  "Porter3",
@@ -793,6 +793,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T14:47:56+01:00",
+                                "who":  "Porter 2",
+                                "text":  "office test"
+                            },
                             {
                                 "t":  "2026-12-17T14:46:08+01:00",
                                 "who":  "Scribe",
