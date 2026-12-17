@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:47:13+01:00",
+    "updated":  "2026-12-17T17:47:54+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:47:13+01:00"
+                             "updated":  "2026-12-17T17:47:54+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:46:20Z"
+                               "updated":  "2026-12-17T16:47:43Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:45:54+01:00"
+                        "since":  "2026-12-17T17:47:35+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -123,26 +123,26 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T16:46:09Z"
+                        "task":  "Danny",
+                        "since":  "2026-12-17T16:47:33Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T12:06:40Z"
+                        "state":  "working",
+                        "task":  "T61",
+                        "since":  "2026-12-17T16:47:33Z"
                     },
                     {
                         "id":  "Perry",
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T53",
-                        "since":  "2026-12-17T16:46:04Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:47:21Z"
                     },
                     {
                         "id":  "Jens",
@@ -1310,6 +1310,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:47:57+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T53"
+                              },
                               {
                                   "t":  "2026-12-17T17:46:39+01:00",
                                   "who":  "Felix",
