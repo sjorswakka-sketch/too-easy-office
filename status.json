@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T12:44:20+01:00",
+    "updated":  "2026-12-17T12:45:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:44:20+01:00"
+                             "updated":  "2026-12-17T12:45:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T11:36:58Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T12:44:04+01:00"
+                        "state":  "waiting",
+                        "task":  "2 crew member(s) to finish",
+                        "since":  "2026-12-17T12:44:40+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -59,9 +59,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "building that collapses by itself",
-                        "since":  "2026-12-17T12:32:35+01:00"
+                        "state":  "waiting",
+                        "task":  "wacht op testruns",
+                        "since":  "2026-12-17T12:44:30+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -95,9 +95,9 @@
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
+                        "state":  "working",
                         "task":  "",
-                        "since":  "2026-12-17T12:44:05+01:00"
+                        "since":  "2026-12-17T12:44:30+01:00"
                     },
                     {
                         "id":  "Tinus",
