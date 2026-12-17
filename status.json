@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:30:22+01:00",
+    "updated":  "2026-12-17T18:31:04+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:30:22+01:00"
+                             "updated":  "2026-12-17T18:31:04+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:20:54+01:00"
+                        "state":  "working",
+                        "task":  "2 taken: in-game title and Parcel Hatch; Scribe: rename the game in the documents people read (API)",
+                        "since":  "2026-12-17T18:30:38+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:39:40+01:00"
+                        "state":  "working",
+                        "task":  "rename in tools and office",
+                        "since":  "2026-12-17T18:30:47+01:00"
                     },
                     {
                         "id":  "Tinus",
