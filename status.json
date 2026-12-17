@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:26:15+01:00",
+    "updated":  "2026-12-17T18:26:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:26:15+01:00"
+                             "updated":  "2026-12-17T18:26:59+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:25:24Z"
+                               "updated":  "2026-12-17T17:26:51Z"
                            }
               },
     "members":  [
@@ -123,7 +123,7 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T05",
+                        "task":  "",
                         "since":  "2026-12-17T17:17:42Z"
                     },
                     {
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T05",
-                        "since":  "2026-12-17T17:25:24Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 46",
+                        "since":  "2026-12-17T17:26:51Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  47,
+                             "title":  "T05: Name check, part two (Home by Six clashes)",
+                             "state":  "open"
+                         },
                          {
                              "number":  46,
                              "title":  "T51: Car reference sheets (part one)",
@@ -1392,6 +1397,11 @@
                         ],
                  "jens":  [
                               {
+                                  "t":  "2026-12-17T18:27:04+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T05"
+                              },
+                              {
                                   "t":  "2026-12-17T18:25:40+01:00",
                                   "who":  "Perry",
                                   "text":  "Porter: PR 46"
@@ -1720,11 +1730,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:25:17+01:00",
-                "callsToday":  123,
-                "tokensToday":  2856205,
-                "costToday":  3.4393,
+                "lastCall":  "2026-12-17T18:26:33+01:00",
+                "callsToday":  124,
+                "tokensToday":  2857444,
+                "costToday":  3.4471,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T18:26:33+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Tuner: hint queue devlog"
+                               },
                                {
                                    "t":  "2026-12-17T18:25:17+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1742,11 +1757,6 @@
                                },
                                {
                                    "t":  "2026-12-17T18:22:39+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:22:34+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                }
