@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:26:42+01:00",
+    "updated":  "2026-12-17T17:27:16+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:26:42+01:00"
+                             "updated":  "2026-12-17T17:27:16+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "Wacht op Jens\u0027 kant, Naceur en Sjors; houdt alles draaiend",
-                        "since":  "2026-12-17T17:26:42+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T17:26:55+01:00"
                     },
                     {
                         "id":  "Porter1",
