@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:06:52+01:00",
+    "updated":  "2026-12-17T15:07:38+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:06:52+01:00"
+                             "updated":  "2026-12-17T15:07:38+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:06:48Z"
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:06:00+01:00"
+                        "state":  "working",
+                        "task":  "punched building falls whole (FD-16)",
+                        "since":  "2026-12-17T15:07:12+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:06:26+01:00"
+                        "state":  "working",
+                        "task":  "fix playtest.ps1 -End (FD-7)",
+                        "since":  "2026-12-17T15:07:12+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -405,6 +405,24 @@
                                      "owner":  "Smith",
                                      "status":  "done",
                                      "note":  "2026-12-17: 71 items Sjors, 36 Jens, 0 Naceur (c98f0fe"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T15",
+                                     "what":  "FD-7: `playtest.ps1 -End` errors when no saves existed at `-Begin` (bug, pulled forward from sprint 2)",
+                                     "owner":  "Scout",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T10",
+                                     "what":  "FD-16: a heavy hit fells a punched building whole; break only the pieces near the contact (bug, pulled forward from sprint 2)",
+                                     "owner":  "Mason",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
