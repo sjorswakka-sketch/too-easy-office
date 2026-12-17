@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:53:42+01:00",
+    "updated":  "2026-12-17T16:54:25+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:53:42+01:00"
+                             "updated":  "2026-12-17T16:54:25+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:47:34Z"
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:37:15+01:00"
+                        "state":  "working",
+                        "task":  "combined check after Tailor",
+                        "since":  "2026-12-17T16:54:06+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:53:39+01:00"
+                        "state":  "working",
+                        "task":  "short beard and green eyes",
+                        "since":  "2026-12-17T16:54:18+01:00"
                     },
                     {
                         "id":  "Mason",
