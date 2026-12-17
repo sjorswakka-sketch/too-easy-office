@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:08:28+01:00",
+    "updated":  "2026-12-17T17:09:09+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:08:28+01:00"
+                             "updated":  "2026-12-17T17:09:09+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:07:54Z"
@@ -1406,11 +1406,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:58:31+01:00",
-                "callsToday":  57,
-                "tokensToday":  866554,
-                "costToday":  2.2864,
+                "lastCall":  "2026-12-17T17:08:48+01:00",
+                "callsToday":  58,
+                "tokensToday":  872062,
+                "costToday":  2.329,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T17:08:48+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Tailor: beard and eye colour docs"
+                               },
                                {
                                    "t":  "2026-12-17T16:58:31+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1430,11 +1435,6 @@
                                    "t":  "2026-12-17T16:24:59+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Mason: DEVLOG E5.S3"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:19:22+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Scribe: DEVLOG E3.S3"
                                }
                            ],
                 "agents":  [
