@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:39:32+01:00",
+    "updated":  "2026-12-17T14:40:14+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:39:32+01:00"
+                             "updated":  "2026-12-17T14:40:14+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:36:33Z"
@@ -401,7 +401,7 @@
                                      "section":  "Head office (crew)",
                                      "story":  "E7.S1",
                                      "task":  "E7.S1.T14",
-                                     "what":  "Office: a compact \"Gedaan\" board per studio in its empty area, persisted per office (owner\u0027s request)",
+                                     "what":  "Office: a compact \"Gedaan\" board per studio in its empty area, persisted per office, filled retroactively with everything done so far (owner\u0027s request)",
                                      "owner":  "Smith",
                                      "status":  "in progress",
                                      "note":  ""
