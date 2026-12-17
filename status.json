@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T14:46:16+01:00",
+    "updated":  "2026-12-17T14:46:56+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:46:16+01:00"
+                             "updated":  "2026-12-17T14:46:56+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T13:36:33Z"
+                               "updated":  "2026-12-17T13:46:39Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -349,8 +349,8 @@
                                      "task":  "E1.S2.T7",
                                      "what":  "S02: Dessik\u0027s confront lines no longer cut off the soldier lines (pulled in 2026-12-17)",
                                      "owner":  "Scribe",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `S02Both` plays all soldier lines, then Dessik"
                                  },
                                  {
                                      "section":  "Head office (crew)",
