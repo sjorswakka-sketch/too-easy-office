@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T19:05:10+01:00",
+    "updated":  "2026-12-17T19:06:04+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T19:05:10+01:00"
+                             "updated":  "2026-12-17T19:06:04+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -1871,11 +1871,6 @@
                                }
                            ],
                 "agents":  [
-                               {
-                                   "role":  "Scout",
-                                   "task":  "You are Scout. Read PROJECT_STATE.md and write Docs/AI_LOOP_TEST.md with three f",
-                                   "since":  null
-                               },
                                {
                                    "role":  "Scout",
                                    "task":  "Scout: FD-20, hidden runs must not depend on leftover saves",
