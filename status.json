@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T15:57:00+01:00",
+    "updated":  "2026-12-17T15:57:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:57:00+01:00"
+                             "updated":  "2026-12-17T15:57:40+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T14:47:10Z"
+                               "updated":  "2026-12-17T14:57:15Z"
                            }
               },
     "members":  [
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:57:03+01:00"
+                        "state":  "working",
+                        "task":  "repo size check and FD-19",
+                        "since":  "2026-12-17T15:57:16+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -482,7 +482,7 @@
                                      "section":  "Head office (crew)",
                                      "story":  "E5.S3",
                                      "task":  "E5.S3.T7",
-                                     "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS)",
+                                     "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS); with FD-19 (API agent launcher: office call and error line)",
                                      "owner":  "Smith (Tools en build)",
                                      "status":  "in progress",
                                      "note":  ""
@@ -1348,11 +1348,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T15:56:31+01:00",
-                "callsToday":  11,
-                "tokensToday":  36430,
-                "costToday":  0.519,
+                "lastCall":  "2026-12-17T15:57:39+01:00",
+                "callsToday":  12,
+                "tokensToday":  36448,
+                "costToday":  0.5191,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T15:57:39+01:00",
+                                   "model":  "claude-haiku-5-5",
+                                   "label":  ""
+                               },
                                {
                                    "t":  "2026-12-17T15:56:31+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1372,11 +1377,6 @@
                                    "t":  "2026-12-17T15:33:33+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "sprite: agenda"
-                               },
-                               {
-                                   "t":  "2026-12-17T15:33:12+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "sprite: reputation"
                                }
                            ],
                 "agents":  [
