@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:08:11+01:00",
+    "updated":  "2026-12-17T15:08:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:08:11+01:00"
+                             "updated":  "2026-12-17T15:08:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:06:48Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T15:06:44+01:00"
                     },
                     {
@@ -104,18 +104,18 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:07:58+01:00"
+                        "state":  "working",
+                        "task":  "function per task on the boards",
+                        "since":  "2026-12-17T15:08:20+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:49:59+01:00"
+                        "state":  "working",
+                        "task":  "office role labels by function",
+                        "since":  "2026-12-17T15:08:20+01:00"
                     },
                     {
                         "id":  "Tinus",
