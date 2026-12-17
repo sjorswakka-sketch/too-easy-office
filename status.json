@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:45:34+01:00",
+    "updated":  "2026-12-17T21:46:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:45:34+01:00"
+                             "updated":  "2026-12-17T21:46:15+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:45:28Z"
+                               "updated":  "2026-12-17T20:45:51Z"
                            }
               },
     "members":  [
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:45:29+01:00"
+                        "since":  "2026-12-17T21:46:03+01:00"
                     },
                     {
                         "id":  "Porter1",
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T19:34:15+01:00"
+                        "state":  "working",
+                        "task":  "combined check before release",
+                        "since":  "2026-12-17T21:45:57+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T20:45:28Z"
+                        "state":  "waiting",
+                        "task":  "Felix",
+                        "since":  "2026-12-17T20:45:35Z"
                     },
                     {
                         "id":  "Danny",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T20:38:47Z"
+                        "state":  "working",
+                        "task":  "T51",
+                        "since":  "2026-12-17T20:45:35Z"
                     }
                 ],
     "pullRequests":  [
