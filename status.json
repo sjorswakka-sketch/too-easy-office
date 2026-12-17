@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:05:34+01:00",
+    "updated":  "2026-12-17T15:06:12+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:05:34+01:00"
+                             "updated":  "2026-12-17T15:06:12+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:56:43Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "traffic out of threat rubble",
-                        "since":  "2026-12-17T14:34:32+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:06:00+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -167,10 +167,10 @@
 
                      ],
     "sprint":  {
-                   "name":  "Sprint 1",
-                   "dates":  "Thursday 2026-12-17 to Tuesday 2026-12-22 18:00",
+                   "name":  "Sprint 2",
+                   "dates":  "bugs first (prepared 2026-12-17)",
                    "goal":  "no known bugs in the missions and the world, and the first steps of the missing basics (a packaged build and the sound plumbing), so that Sjors\u0027 first real play session is about feel, not bugs.",
-                   "end":  "2026-12-22T18:00:00+01:00",
+                   "end":  "2026-12-17T18:00:00+01:00",
                    "tasks":  [
                                  {
                                      "section":  "Head office (crew)",
@@ -603,6 +603,42 @@
                                      "owner":  "Scribe",
                                      "status":  "done",
                                      "note":  "2026-12-17: `Docs/TITLE_SHORTLIST.md`"
+                                 },
+                                 {
+                                     "section":  "Bugs at the top (open findings)",
+                                     "story":  "Order",
+                                     "task":  "Finding",
+                                     "what":  "Task",
+                                     "owner":  "What",
+                                     "status":  "todo",
+                                     "note":  "Owner"
+                                 },
+                                 {
+                                     "section":  "Bugs at the top (open findings)",
+                                     "story":  "1",
+                                     "task":  "FD-7",
+                                     "what":  "E7.S1.T15",
+                                     "owner":  "`playtest.ps1 -End` no longer errors when no saves existed at `-Begin` (planted test: delete saves, `-Begin`, `-End`)",
+                                     "status":  "todo",
+                                     "note":  "Scout"
+                                 },
+                                 {
+                                     "section":  "Bugs at the top (open findings)",
+                                     "story":  "2",
+                                     "task":  "FD-5",
+                                     "what":  "E1.S2.T8",
+                                     "owner":  "Traffic keeps out of a defeated threat\u0027s rubble (carried over only if not done in sprint 1)",
+                                     "status":  "todo",
+                                     "note":  "Mason"
+                                 },
+                                 {
+                                     "section":  "Bugs at the top (open findings)",
+                                     "story":  "3",
+                                     "task":  "FD-6",
+                                     "what":  "E1.S2.T9",
+                                     "owner":  "Prove collision damage on a punched building (carried over only if not done in sprint 1)",
+                                     "status":  "todo",
+                                     "note":  "Mason"
                                  }
                              ]
                },
@@ -793,6 +829,11 @@
 
                                  ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:06:00+01:00",
+                                "who":  "Mason",
+                                "text":  "traffic out of threat rubble"
+                            },
                             {
                                 "t":  "2026-12-17T15:00:21+01:00",
                                 "who":  "Tuner",
