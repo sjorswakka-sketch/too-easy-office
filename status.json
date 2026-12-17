@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:07:11+01:00",
+    "updated":  "2026-12-17T18:07:54+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:07:11+01:00"
+                             "updated":  "2026-12-17T18:07:54+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:06:54Z"
+                               "updated":  "2026-12-17T17:07:39Z"
                            }
               },
     "members":  [
@@ -41,9 +41,9 @@
                         "name":  "Porter 2",
                         "role":  "Controle en PR\u0027s · Felix en Perry",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:59:44+01:00"
+                        "state":  "working",
+                        "task":  "PR 44 (T66 silhouettes)",
+                        "since":  "2026-12-17T18:07:46+01:00"
                     },
                     {
                         "id":  "Porter3",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T17:06:20Z"
+                        "state":  "waiting",
+                        "task":  "Felix",
+                        "since":  "2026-12-17T17:07:29Z"
                     },
                     {
                         "id":  "Danny",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:05:44Z"
+                        "state":  "working",
+                        "task":  "T69",
+                        "since":  "2026-12-17T17:07:17Z"
                     }
                 ],
     "pullRequests":  [
