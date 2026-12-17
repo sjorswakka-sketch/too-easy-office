@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:58:10+01:00",
+    "updated":  "2026-12-17T16:58:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:58:10+01:00"
+                             "updated":  "2026-12-17T16:58:52+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:57:37Z"
@@ -1396,11 +1396,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:53:15+01:00",
-                "callsToday":  56,
-                "tokensToday":  850558,
-                "costToday":  2.1905,
+                "lastCall":  "2026-12-17T16:58:31+01:00",
+                "callsToday":  57,
+                "tokensToday":  866554,
+                "costToday":  2.2864,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T16:58:31+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Mason: DEVLOG and role notes (night, damage marks)"
+                               },
                                {
                                    "t":  "2026-12-17T16:53:15+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1420,11 +1425,6 @@
                                    "t":  "2026-12-17T16:19:22+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Scribe: DEVLOG E3.S3"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:18:32+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "agent Smith-6 (loop)"
                                }
                            ],
                 "agents":  [
