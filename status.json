@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:27:42+01:00",
+    "updated":  "2026-12-17T18:28:22+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:27:42+01:00"
+                             "updated":  "2026-12-17T18:28:22+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:27:14Z"
+                               "updated":  "2026-12-17T17:27:53Z"
                            }
               },
     "members":  [
@@ -123,7 +123,7 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "",
+                        "task":  "T73",
                         "since":  "2026-12-17T17:17:42Z"
                     },
                     {
@@ -131,9 +131,9 @@
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:00:11Z"
+                        "state":  "working",
+                        "task":  "T73",
+                        "since":  "2026-12-17T17:27:53Z"
                     },
                     {
                         "id":  "Perry",
@@ -710,7 +710,7 @@
                                      "what":  "Name check against games, films and brands",
                                      "owner":  "Tinus (Teamleider)",
                                      "status":  "todo",
-                                     "note":  "part one done 2026-12-17 (pull request #34, 0 errors); part two in progress: first the new title \"Home by Six\", then registers, Hollow Fleet, unsearched names"
+                                     "note":  "part two done 2026-12-17 (#47 merged, 0 errors); left: app and console stores for \"Just Popping Out\""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -790,8 +790,8 @@
                                      "task":  "E6.S1.T1",
                                      "what":  "Decide the title and \"Parcel Point\" (both clash in the name check)",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "todo",
-                                     "note":  "title chosen 2026-12-17: \"Home by Six\"; Parcel Point still open"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: title \"Just Popping Out\" (Home by Six clashes), Parcel Point becomes \"The Parcel Hatch\""
                                  },
                                  {
                                      "section":  "Others",
