@@ -62,7 +62,7 @@ body.small .roster{display:block}
 .s-working{background:var(--ok)}.s-waiting{background:var(--wait)}.s-idle{background:var(--off)}.s-away{background:var(--away)}.s-unknown{background:#fff;border-style:dashed}
 .row .who{font-weight:700}.row .what{color:var(--muted);overflow-wrap:anywhere}.row .when{margin-left:auto;color:var(--muted);font-size:11.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ohead{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:6px 0 2px;display:flex;justify-content:space-between}
-#filters{display:flex;flex-wrap:wrap;gap:4px;padding:7px 10px 0}
+#filters,#dfilters{display:flex;flex-wrap:wrap;gap:4px;padding:7px 10px 0}
 .chip{font:600 12px system-ui,"Segoe UI",Arial,sans-serif;border:2px solid var(--line);background:#fff;padding:2px 8px;cursor:pointer;color:var(--ink)}
 .chip.on{background:var(--accent)}
 #detail .dc{display:flex;gap:10px;align-items:center;margin-bottom:6px}
@@ -74,9 +74,12 @@ body.small .roster{display:block}
 .fld b{font-size:13px;overflow-wrap:anywhere}
 .fld ul.tasks{margin:2px 0 0 16px;padding:0;font-weight:700;font-size:13px}
 .fld.wide{grid-column:1/3}
-#log{list-style:none;margin:0;padding:0;max-height:240px;overflow:auto;font-size:12.5px}
-#log li{display:flex;gap:7px;padding:3px 2px;border-bottom:1px dotted #d3c6a8;cursor:pointer}
-#log time{color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+#log,#done{list-style:none;margin:0;padding:0;max-height:240px;overflow:auto;font-size:12.5px}
+#done{max-height:320px}
+#done .ok{color:var(--muted);font-size:11px;margin-left:4px}
+#dsearch{width:100%;box-sizing:border-box;margin:0 0 6px;padding:3px 6px;border:2px solid var(--line);font:13px system-ui,"Segoe UI",Arial,sans-serif}
+#log li,#done li{display:flex;gap:7px;padding:3px 2px;border-bottom:1px dotted #d3c6a8;cursor:pointer}
+#log time,#done time{color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
 #log .demo{color:#8a5ad0}
 .btn{display:block;width:100%;margin:0 0 6px;padding:6px;border:2px solid var(--line);background:#fff;font:700 12.5px system-ui,"Segoe UI",Arial,sans-serif;cursor:pointer;color:var(--ink)}
 .btn.prim{background:var(--accent)}
@@ -117,7 +120,7 @@ body.small .roster{display:block}
   <span id="stale" class="tag" role="alert">Status is verouderd</span>
 </header>
 <div class="wrap">
-  <main id="offices" data-office-view="topdown-detail-v4">
+  <main id="offices" data-office-view="topdown-done-v5">
     <p id="nodata" class="box" hidden>Geen verbinding met de status: de gegevens konden nog niet worden geladen. De pagina blijft het proberen.</p>
     <p id="legend">Aan het werk: aan het eigen bureau, het icoontje ernaast zegt wat voor werk. Wacht: zandloper met de reden. Pauze: in de lounge met een kopje. Afwezig: bordje op de stoel. Klik op iemand voor details.</p>
     <details id="sprint" class="box" open hidden><summary id="sp-title">Sprintbord</summary><div id="sp-body"></div></details>
@@ -126,7 +129,7 @@ body.small .roster{display:block}
     <section class="card box"><h2>Lopende taken <small id="runN">0</small></h2><div id="filters" aria-label="Filter per kantoor"></div><div class="in" id="running"></div></section>
     <section class="card box"><h2>Geselecteerd <small>details</small></h2><div class="in" id="detail"><div class="empty">Klik op iemand in een kantoor.</div></div></section>
     <section class="card box"><h2>Iedereen <small id="allN"></small></h2><div class="in" id="people"></div></section>
-    <section class="card box"><h2>Activiteit <small>wat de pagina zag</small></h2><div class="in"><ol id="log"></ol></div></section>
+    <section class="card box" id="doneCard"><h2>Gedaan <small id="doneN"></small></h2><div id="dfilters" aria-label="Gedaan per kantoor"></div><div class="in"><input id="dsearch" type="search" placeholder="Zoek in wat er gedaan is" aria-label="Zoek in wat er gedaan is"><ol id="done"></ol></div></section>
     <section class="card box"><h2>Bediening</h2><div class="in">
       <button class="btn prim" id="bDemo" type="button">Demo afspelen (30 s, alleen op dit scherm)</button>
       <button class="btn" id="bMotion" type="button">Beweging uitzetten</button>
@@ -404,6 +407,10 @@ function layout(key,ms){
   order.sort(function(a,b){var ia=ZONE_ORDER.indexOf(a),ib=ZONE_ORDER.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||(a<b?-1:1);});
   order.forEach(function(gn){groups[gn].sort(function(a,b){return (/^Porter\d/.test(a.id)?0:1)-(/^Porter\d/.test(b.id)?0:1);});});
   var zones=order.map(function(gname){var n=groups[gname].length,cols=Math.min(n,3),rows=Math.ceil(n/cols);return {g:gname,ms:groups[gname],cols:cols,rows:rows,w:cols*6+2,h:rows*PITCH+1};});
+  /* done board: the first empty station slot of a zone (two side by side make a wide board); with none, the first zone grows by one slot */
+  var bz=null;zones.forEach(function(z){if(!bz&&z.cols*z.rows>z.ms.length)bz=z;});
+  if(!bz&&zones.length){bz=zones[0];var n1=bz.ms.length+1;bz.cols=Math.min(n1,3);bz.rows=Math.ceil(n1/bz.cols);bz.w=bz.cols*6+2;bz.h=bz.rows*PITCH+1;}
+  if(bz){var bi=bz.ms.length,bc=bi%bz.cols;bz.board={col:bc,row:Math.floor(bi/bz.cols),wide:bc+1<bz.cols&&bi+1<bz.cols*bz.rows};}
   var big=ms.length>3;
   zones.push({g:"_lounge",w:big?12:8,h:big?7:6});
   var sum=zones.reduce(function(a,z){return a+z.w;},0);
@@ -426,6 +433,7 @@ function buildOffice(key,ms,sec){
   o.zones.forEach(function(z){z.tx=z.x+1;z.ty=z.y+4;});
   o.zones.forEach(function(z){
     if(z.ms)z.ms.forEach(function(m,i){addStation(o,m,z.tx+1+(i%z.cols)*6,z.ty+1+Math.floor(i/z.cols)*PITCH,z);});
+    if(z.board)addBoard(o,z);
     else if(z.g==="_lounge")addLounge(o,z);
     else if(z.g==="_hub")addHub(o,z);
   });
@@ -619,6 +627,17 @@ function addLounge(o,z){
       function(ctx,t){var on=!still(),p=on?Math.floor(t*3+k)%4:0,x=ax*T+5,y=(gy-1)*T-16+8;R(ctx,["#1a2a5a","#2a1a4a","#0f3a2a","#3a2a0a"][p],x,y,6,5);R(ctx,["#5fe0ff","#ff8fb0","#4dff9a","#f2c230"][p],x+((p*2)%5),y+1,2,2);R(ctx,"#fffaf0",x+(p%3)*2,y+4,1,1);});
       o.seats.push({tile:[ax,gy],face:"up",pose:"stand",cup:false,tag:k});});
   }
+}
+/* the studio's "Gedaan" board in its empty station slot: cork pinboard on wood and carpet floors, whiteboard on tiles and concrete; the text is drawn crisp in labels() */
+function addBoard(o,z){
+  var b=z.board,cx=z.tx+1+b.col*6,cy=z.ty+1+b.row*PITCH,tw=b.wide?12:6,x=cx*T+2,y=cy*T+4,w=tw*T-12,h=PITCH*T-8,i,j,cork=/wood|carpet/.test(o.style.floor);
+  for(i=0;i<tw-1;i++)for(j=0;j<PITCH-1;j++)block(o,cx+i,cy+j);
+  o.board={x:x,y:y,w:w,h:h,cork:cork,wide:b.wide};
+  obj(o,x,y,w,h+6,y+h+6,function(g){
+    R(g,"rgba(0,0,0,.18)",3,4,w-3,h);R(g,"#3c434b",8,h-2,3,8);R(g,"#3c434b",w-11,h-2,3,8);R(g,OUT,0,0,w-1,h-1);
+    if(cork){R(g,"#7a4f2e",1,1,w-3,h-3);R(g,"#a7744a",1,1,w-3,1);R(g,"#c99a5e",4,4,w-9,h-9);var r=rng(w*7+h);for(i=0;i<w*h/22;i++)R(g,r()<.5?"#b5854c":"#d8ad72",4+((r()*(w-10))|0),4+((r()*(h-10))|0),1,1);}
+    else{R(g,"#9aa3ad",1,1,w-3,h-3);R(g,"#d7dbe0",1,1,w-3,1);R(g,"#f7f9fb",4,4,w-9,h-9);R(g,"#e3e8ee",5,5,w-11,1);R(g,"#7d8792",6,h-5,w-13,2);R(g,"#c0453a",10,h-6,6,2);R(g,"#3f6aa8",18,h-6,6,2);}
+  });
 }
 function addHub(o,z){
   var hx=z.tx,hy=z.ty,w=z.w,h=z.h,tw=Math.max(3,w-6),tx=hx+Math.floor((w-tw)/2),ty=hy+Math.max(2,Math.floor(h/2)-1),i;
@@ -917,6 +936,7 @@ function labels(o,ctx,t){
     if(eff==="away"&&(!ch||ch.hidden)){var sx=s.feet[0],sy=s.feet[1]-17,txt=/uitgenodigd/i.test(m.task||"")?"uitgenodigd":"afwezig";ctx.font="800 "+f(8.5)+"px "+FONT;var ww=ctx.measureText(txt).width+8*u;
       ctx.fillStyle="#7a1f18";ctx.fillRect(sx-ww/2-u,sy-u,ww+2*u,13*u);ctx.fillStyle="#c0453a";ctx.fillRect(sx-ww/2,sy,ww,11*u);ctx.fillStyle="#fff";ctx.fillText(txt,sx-ww/2+4*u,sy+8.5*u);}
   });
+  drawBoard(o,ctx,u,SM,f,boxes);
   /* activity icon next to everyone at their desk; the hourglass carries the reason */
   o.ms.forEach(function(m){var ch=CHARS[m.id],s=o.stations[m.id];if(!ch||ch.hidden||ch.path||!s||!ch.tgt||ch.tgt.kind!=="seat")return;
     var act=activity(m,ch.eff,s.kind);if(!ICONS[act])return;
@@ -951,7 +971,75 @@ function labels(o,ctx,t){
       ctx.fillStyle=OUT;ctx.fillRect(bx2-1.5*u,by2-1.5*u,bw+3*u,bh+3*u);ctx.fillStyle="#fffaf0";ctx.fillRect(bx2,by2,bw,bh);ctx.fillStyle=SCOL[e2]||SCOL.idle;ctx.fillRect(bx2,by2,3*u,bh);
       ctx.fillStyle=OUT;ctx.beginPath();ctx.moveTo(ax-5*u,by2+bh);ctx.lineTo(ax+5*u,by2+bh);ctx.lineTo(ax,by2+bh+7*u);ctx.closePath();ctx.fill();
       ctx.fillStyle="#1f2433";lines.forEach(function(l,i){ctx.fillText(l,bx2+6*u,by2+13*u*(i+1)-1*u);});}}
+  if(SM&&DONE_OPEN===o.key)drawBoardPop(o,ctx,u,f);
   o.hit=hit;
+}
+/* ---------- done board: what this studio finished, newest on top; click (or tap the small-screen tag) for the full list ---------- */
+var DONE_BY={}, DONE_OPEN=null, DFILTER="all", DSEARCH="";
+var MON=["jan","feb","mrt","apr","mei","jun","jul","aug","sep","okt","nov","dec"];
+function whenShort(t){return t.toDateString()===new Date().toDateString()?hhmm(t):t.getDate()+" "+MON[t.getMonth()];}
+function doneOf(key){return DONE_BY[key]||[];}
+function drawBoard(o,ctx,u,SM,f,boxes){
+  var B=o.board;o.bhit=[];if(!B)return;var items=doneOf(o.key),x0=B.x+5,y0=B.y+5,iw=B.w-11,ih=B.h-11;
+  boxes.push([B.x,B.y,B.w,B.h]);o.bhit.push([B.x,B.y,B.w,B.h,"board"]);
+  ctx.fillStyle="#fffaf0";var hh=(SM?14:13)*u;
+  if(SM){/* phone: a small tag, two lines of at least 10 CSS px; a tap opens the three newest */
+    ctx.font="800 "+f(10)+"px "+FONT;var l1="Gedaan",l2=items.length?"("+items.length+")":"nog niets",tw=Math.max(ctx.measureText(l1).width,ctx.measureText(l2).width)+8*u,th=27*u,tx=B.x+(B.w-tw)/2,ty=B.y+(B.h-th)/2;
+    ctx.fillStyle=OUT;ctx.fillRect(tx-u,ty-u,tw+2*u,th+2*u);ctx.fillStyle=DONE_OPEN===o.key?"#f2c230":"#fffaf0";ctx.fillRect(tx,ty,tw,th);ctx.fillStyle="#2f9e57";ctx.fillRect(tx,ty,tw,2*u);
+    ctx.fillStyle="#1f2433";ctx.fillText(l1,tx+(tw-ctx.measureText(l1).width)/2,ty+12*u);ctx.font="600 "+f(10)+"px "+FONT;ctx.fillStyle="#6d6656";ctx.fillText(l2,tx+(tw-ctx.measureText(l2).width)/2,ty+24*u);return;}
+  /* header strip */
+  ctx.fillStyle=OUT;ctx.fillRect(x0-u,y0-u,iw+2*u,hh+2*u);ctx.fillStyle="#2f9e57";ctx.fillRect(x0,y0,iw,hh);
+  ctx.fillStyle="#fff";ctx.font="800 "+f(9.5)+"px "+FONT;ctx.fillText("GEDAAN",x0+4*u,y0+hh-3.5*u);
+  var cnt=String(items.length);ctx.font="700 "+f(9)+"px "+FONT;ctx.fillText(cnt,x0+iw-4*u-ctx.measureText(cnt).width,y0+hh-3.5*u);
+  var lh=11.5*u,per=B.wide?1:2,itemH=per*lh+3*u,top=y0+hh+3*u,foot=11*u,avail=y0+ih-top,n=Math.min(B.wide?6:5,items.length);
+  if(n*itemH>avail)n=Math.max(1,Math.floor((avail-(items.length>n?foot:0))/itemH));
+  while(n>1&&n*itemH+(items.length>n?foot:0)>avail)n--;
+  if(!items.length){ctx.fillStyle="#fffaf0";ctx.fillRect(x0+2*u,top,iw-4*u,2*lh+4*u);ctx.fillStyle="#6d6656";ctx.font="italic 600 "+f(8.5)+"px "+FONT;ctx.fillText("nog niets af,",x0+5*u,top+lh);ctx.fillText("dat komt nog",x0+5*u,top+2*lh);return;}
+  var pins=["#c0453a","#3f6aa8","#f2c230","#2f9e57","#8f5fd0","#e07b28"];
+  for(var i=0;i<n;i++){var it=items[i],y=top+i*itemH,tm=whenShort(it.t);
+    ctx.fillStyle=B.cork?"#fffaf0":"rgba(255,250,240,.0)";if(B.cork)ctx.fillRect(x0+1*u,y,iw-2*u,itemH-2*u);
+    ctx.fillStyle=pins[i%pins.length];ctx.fillRect(x0+3*u,y+2.5*u,4*u,4*u);
+    ctx.font="600 "+f(8.5)+"px "+FONT;ctx.fillStyle="#6d6656";ctx.fillText(tm,x0+9*u,y+lh-2*u);var xw=x0+9*u+ctx.measureText(tm+" ").width;
+    ctx.font="800 "+f(9.5)+"px "+FONT;ctx.fillStyle="#1f2433";var who=fit(ctx,it.who,x0+iw-3*u-xw);ctx.fillText(who,xw,y+lh-2*u);
+    ctx.font="500 "+f(9.5)+"px "+FONT;ctx.fillStyle="#22703f";
+    if(per===1){var xt=xw+ctx.measureText(who+" ").width+2*u;if(x0+iw-3*u-xt>20*u)ctx.fillText(fit(ctx,"· "+it.text,x0+iw-3*u-xt),xt,y+lh-2*u);}
+    else ctx.fillText(fit(ctx,it.text,iw-12*u),x0+9*u,y+2*lh-2.5*u);}
+  if(items.length>n){var mt="alles ("+items.length+") ›";ctx.font="700 "+f(8.5)+"px "+FONT;var mw=ctx.measureText(mt).width+6*u,my=y0+ih-foot;
+    ctx.fillStyle="#1f2433";ctx.fillRect(x0+iw-mw,my,mw,foot);ctx.fillStyle="#fff";ctx.fillText(mt,x0+iw-mw+3*u,my+foot-3*u);}
+}
+/* phone: the three newest in a note over the board, at least 10 CSS px; tapping it opens the full list in the side panel */
+function drawBoardPop(o,ctx,u,f){
+  var B=o.board;if(!B)return;var items=doneOf(o.key).slice(0,3),lh=13*u,w=Math.min(200*u,o.W*T-8),lines=[];
+  ctx.font="700 "+f(10)+"px "+FONT;
+  items.forEach(function(it){lines.push(["b",whenShort(it.t)+" "+it.who]);lines.push(["t",fit(ctx,it.text,w-12*u)]);});
+  if(!items.length)lines.push(["t","nog niets af, dat komt nog"]);
+  lines.push(["m",doneOf(o.key).length>3?"tik: alles ("+doneOf(o.key).length+")":"tik: sluiten"]);
+  var h=lines.length*lh+8*u,x=Math.max(4,Math.min(o.W*T-4-w,B.x+B.w/2-w/2)),y=Math.max(3*T,Math.min(o.H*T-T-h,B.y+B.h/2-h/2));
+  ctx.fillStyle=OUT;ctx.fillRect(x-1.5*u,y-1.5*u,w+3*u,h+3*u);ctx.fillStyle="#fffaf0";ctx.fillRect(x,y,w,h);ctx.fillStyle="#2f9e57";ctx.fillRect(x,y,3*u,h);
+  lines.forEach(function(l,i){ctx.font=(l[0]==="b"?"800 ":l[0]==="m"?"700 ":"500 ")+f(10)+"px "+FONT;ctx.fillStyle=l[0]==="b"?"#1f2433":l[0]==="m"?"#3f6aa8":"#22703f";ctx.fillText(l[0]==="b"?fit(ctx,l[1],w-12*u):l[1],x+7*u,y+4*u+lh*(i+1)-3*u);});
+  o.bhit.unshift([x,y,w,h,"pop"]);
+}
+function boardAt(o,e){
+  if(!o.bhit||!o.bhit.length)return null;var r=o.canvas.getBoundingClientRect(),wx=(e.clientX-r.left)/r.width*o.W*T,wy=(e.clientY-r.top)/r.height*o.H*T;
+  for(var i=0;i<o.bhit.length;i++){var h=o.bhit[i];if(wx>=h[0]&&wx<=h[0]+h[2]&&wy>=h[1]&&wy<=h[1]+h[3])return h[4];}return null;
+}
+function showDone(key){DFILTER=key;DONE_OPEN=null;markDirty();renderDone();var c=document.getElementById("doneCard");if(c)c.scrollIntoView({block:"nearest",behavior:still()?"auto":"smooth"});}
+function boardTap(o,kind){if(S<.8&&kind==="board"){DONE_OPEN=DONE_OPEN===o.key?null:o.key;markDirty();return;}if(kind==="pop"&&doneOf(o.key).length<=3){DONE_OPEN=null;markDirty();return;}showDone(o.key);}
+function readDone(st){
+  DONE_BY={};var d=st.done||{};
+  Object.keys(d).forEach(function(k){DONE_BY[k]=(d[k]||[]).filter(function(e){return e&&e.text;}).map(function(e){return {t:new Date(e.t),who:String(e.who||""),text:String(e.text),key:k};}).filter(function(e){return !isNaN(e.t);}).sort(function(a,b){return b.t-a.t;});});
+}
+function renderDone(){
+  var fb=document.getElementById("dfilters"),ol=document.getElementById("done");if(!fb||!ol)return;
+  if(DFILTER!=="all"&&!OFF[DFILTER])DFILTER="all";
+  var sig=OFF_ORDER.map(function(k){return k+doneOf(k).length;}).join("|")+DFILTER;
+  if(fb.dataset.sig!==sig){fb.dataset.sig=sig;fb.textContent="";[["all","Alle kantoren"]].concat(OFF_ORDER.map(function(k){return [k,OFF[k].meta.title];})).forEach(function(fl){var b=el("button","chip"+(DFILTER===fl[0]?" on":""),fl[1]+" ("+(fl[0]==="all"?OFF_ORDER.reduce(function(a,k){return a+doneOf(k).length;},0):doneOf(fl[0]).length)+")");b.type="button";b.addEventListener("click",function(){DFILTER=fl[0];renderDone();});fb.appendChild(b);});}
+  var list=[];OFF_ORDER.forEach(function(k){if(DFILTER==="all"||DFILTER===k)list=list.concat(doneOf(k));});list.sort(function(a,b){return b.t-a.t;});
+  var q=DSEARCH.trim().toLowerCase();if(q)list=list.filter(function(e){return (e.who+" "+e.text).toLowerCase().indexOf(q)>=0;});
+  ol.textContent="";list.forEach(function(e){var li=el("li");li.appendChild(el("time",null,e.t.getDate()+" "+MON[e.t.getMonth()]+" "+hhmm(e.t)));var sp=el("span");sp.appendChild(el("b",null,e.who+" "));sp.appendChild(document.createTextNode(e.text));
+    if(DFILTER==="all"&&OFF[e.key])sp.appendChild(el("span","ok",OFF[e.key].meta.title));li.appendChild(sp);li.addEventListener("click",function(){if(OFF[e.key])OFF[e.key].sec.scrollIntoView({block:"nearest"});});ol.appendChild(li);});
+  if(!list.length)ol.appendChild(el("li","empty",q?"Niets gevonden.":"Nog niets gedaan, dat komt nog."));
+  document.getElementById("doneN").textContent=list.length+" klaar";
 }
 /* ---------- pull request capsules ---------- */
 var CAPS={},firstCaps=true;
@@ -1029,7 +1117,7 @@ function syncOffices(ms){
     host.insertBefore(sec,legend);
     var o=buildOffice(k,byKey[k],sec);o.canvas=cv;o.ctx=cv.getContext("2d");OFF[k]=o;
     cv.addEventListener("click",function(e){pick(o,e);});
-    cv.addEventListener("mousemove",function(e){var p=pickAt(o,e);cv.style.cursor=p?"pointer":"default";cv.title=p?(p.name+": "+LABEL[(CHARS[p.id]||{}).eff||"idle"]):"";});
+    cv.addEventListener("mousemove",function(e){var bk=boardAt(o,e),p=bk?null:pickAt(o,e);cv.style.cursor=p||bk?"pointer":"default";cv.title=bk?"Gedaan in "+o.meta.title+": klik voor de hele lijst":p?(p.name+": "+LABEL[(CHARS[p.id]||{}).eff||"idle"]):"";});
   });
   visAt=0;
   sizeOffices();return true;
@@ -1050,7 +1138,7 @@ function pickAt(o,e){
   if(!hitId)o.ms.forEach(function(m){var s=o.stations[m.id];if(s&&wx>=s.cx*T&&wx<=(s.cx+6)*T&&wy>=s.cy*T-T&&wy<=(s.cy+4)*T)hitId=m.id;});
   return hitId?o.ms.filter(function(m){return m.id===hitId;})[0]:null;
 }
-function pick(o,e){var m=pickAt(o,e);if(!m)return;if(S<.8&&TAPPED&&SEL===m.id){SEL=null;TAPPED=false;markDirty();renderPanel();return;}select(m.id,false);}
+function pick(o,e){var bk=boardAt(o,e);if(bk){boardTap(o,bk);return;}var m=pickAt(o,e);if(!m)return;if(S<.8&&TAPPED&&SEL===m.id){SEL=null;TAPPED=false;markDirty();renderPanel();return;}select(m.id,false);}
 function select(id,scroll){SEL=id;TAPPED=true;markDirty();renderPanel();if(scroll){var ch=CHARS[id],o=ch&&OFF[ch.office];if(o)o.sec.scrollIntoView({block:"nearest",behavior:still()?"auto":"smooth"});}}
 function markDirty(){OFF_ORDER.forEach(function(k){OFF[k].dirty=true;});visAt=0;kick();}
 function applyState(st){
@@ -1205,7 +1293,7 @@ function renderRoster(){
 }
 function render(){
   var st=window.OFFICE_STATUS;if(!st||!st.members)return;
-  renderSprint();applyState(st);renderCounts(st);renderRoster();renderPanel();renderUpdated();
+  readDone(st);renderSprint();applyState(st);renderCounts(st);renderRoster();renderPanel();renderDone();renderUpdated();
 }
 /* ---------- animation loop: one requestAnimationFrame, paused when hidden ----------
    Robust by design (2026-12-17 fix, "everything freezes after a click", cause explained in frameBody): which offices
@@ -1228,7 +1316,10 @@ setInterval(function(){
   restarts++;if(!restartLogged){restartLogged=true;console.warn("Office: animation loop stalled for 2 s, restarted");}
   if(raf)cancelAnimationFrame(raf);raf=0;lastT=0;updateVisible(true);markDirty();
 },500);
-window.__office={frames:function(){return frameN;},draws:function(){return drawN;},restarts:function(){return restarts;},raf:function(){return raf;},chars:function(){return CHARS;}};
+window.__office={frames:function(){return frameN;},draws:function(){return drawN;},restarts:function(){return restarts;},raf:function(){return raf;},chars:function(){return CHARS;},
+  /* done boards (test hook): scale, redraw, the board, plates, desks and signs per office, the open phone note */
+  scale:function(){return S;},redraw:function(){markDirty();},doneOpen:function(){return DONE_OPEN;},
+  boards:function(){return OFF_ORDER.map(function(k){var o=OFF[k];return {k:k,board:o.board,hit:o.hit,bhit:o.bhit,items:doneOf(k).length,stations:Object.keys(o.stations).map(function(id){return [o.stations[id].cx,o.stations[id].cy];}),zones:o.zones.map(function(z){return [z.g,z.tx,z.ty];}),top:o.canvas.getBoundingClientRect().top,left:o.canvas.getBoundingClientRect().left};});}};
 function frame(ts){
   raf=0;frameN++;var go=true;
   try{go=frameBody(ts);}
@@ -1265,6 +1356,7 @@ if(RMQ.addEventListener)RMQ.addEventListener("change",function(){if(window.OFFIC
 /* ---------- controls ---------- */
 document.getElementById("bMotion").addEventListener("click",function(){motionOff=!motionOff;this.textContent=motionOff?"Beweging aanzetten":"Beweging uitzetten";
   OFF_ORDER.forEach(function(k){OFF[k].ms.forEach(function(m){var ch=CHARS[m.id];if(ch&&ch.tgt&&motionOff)retarget(OFF[k],ch,ch.tgt,true);});});for(var c in CAPS)CAPS[c].legs=[];markDirty();});
+document.getElementById("dsearch").addEventListener("input",function(e){DSEARCH=e.target.value||"";renderDone();});
 document.getElementById("bClear").addEventListener("click",function(){SEL=null;TAPPED=false;renderPanel();markDirty();});
 document.getElementById("bDemo").addEventListener("click",function(){startDemo();});
 function startDemo(){
