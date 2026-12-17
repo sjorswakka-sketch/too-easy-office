@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:26:00+01:00",
+    "updated":  "2026-12-17T17:26:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:26:00+01:00"
+                             "updated":  "2026-12-17T17:26:42+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating 1 crew",
-                        "since":  "2026-12-17T15:53:30+01:00"
+                        "state":  "waiting",
+                        "task":  "Wacht op Jens\u0027 kant, Naceur en Sjors; houdt alles draaiend",
+                        "since":  "2026-12-17T17:26:42+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "real-run check of save scripts",
-                        "since":  "2026-12-17T17:23:32+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T17:26:24+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -520,8 +520,8 @@
                                      "task":  "E7.S1.T20",
                                      "what":  "FD-21: the shot scripts use the same safe save handling as `run_hidden.ps1`",
                                      "owner":  "Tailor (Visuals)",
-                                     "status":  "in progress",
-                                     "note":  "API loop"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: shared `QASaves.ps1`, real runs keep saves identical (daaeff1"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -920,6 +920,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T17:26:24+01:00",
+                                "who":  "Scout",
+                                "text":  "real-run check of save scripts"
+                            },
                             {
                                 "t":  "2026-12-17T17:22:03+01:00",
                                 "who":  "Tailor",
