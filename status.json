@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:04:01+01:00",
+    "updated":  "2026-12-17T16:04:46+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:04:01+01:00"
+                             "updated":  "2026-12-17T16:04:46+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2 taken: done column beside studios; own API agent loop",
+                        "task":  "2 taken: own API agent loop; done column beside studios",
                         "since":  "2026-12-17T16:01:05+01:00"
                     },
                     {
