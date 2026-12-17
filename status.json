@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:41:25+01:00",
+    "updated":  "2026-12-17T18:42:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:41:25+01:00"
+                             "updated":  "2026-12-17T18:42:18+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:39:29+01:00"
+                        "since":  "2026-12-17T18:42:18+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -33,7 +33,7 @@
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "2 taken: combined check after rename; PRs 49 and 50 (T73, T39)",
+                        "task":  "PRs 49 and 50 (T73, T39)",
                         "since":  "2026-12-17T18:35:51+01:00"
                     },
                     {
@@ -557,8 +557,8 @@
                                      "task":  "E2.S3.T6",
                                      "what":  "Loose end from #38: hints wait their turn after the shockwave tip instead of being dropped",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (aafc21d; Collateral shown 3.5 s after the report, behind the tip"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -595,6 +595,15 @@
                                      "owner":  "Sjors (Founder)",
                                      "status":  "todo",
                                      "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T5",
+                                     "what":  "Rename to Just Popping Out: everything players and testers see (window title, credits, The Parcel Hatch, docs, tools, office, playtest zip with `JustPoppingOut.exe`), GitHub repository `just-popping-out`; internal names stay (owner 2026-12-17)",
+                                     "owner":  "Scribe, Smith, Foreman",
+                                     "status":  "done",
+                                     "note":  "2026-12-17: combined check green (window title, S03 goal \u0027The Parcel Hatch\u0027, M01Clean A"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -1192,6 +1201,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T18:41:49+01:00",
+                                "who":  "Porter 1",
+                                "text":  "combined check after rename"
+                            },
                             {
                                 "t":  "2026-12-17T18:38:24+01:00",
                                 "who":  "Porter 3",
