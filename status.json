@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:07:23+01:00",
+    "updated":  "2026-12-17T21:08:01+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:07:23+01:00"
+                             "updated":  "2026-12-17T21:08:01+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:06:50Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:05:13+01:00"
+                        "since":  "2026-12-17T21:07:27+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -78,7 +78,7 @@
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2 taken: 2: realistic pedestrians and cars; Megascans shortlist",
+                        "task":  "2: realistic pedestrians and cars",
                         "since":  "2026-12-17T20:09:27+01:00"
                     },
                     {
@@ -1270,6 +1270,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T21:07:27+01:00",
+                                "who":  "Mason",
+                                "text":  "Megascans shortlist"
+                            },
+                            {
                                 "t":  "2026-12-17T20:42:01+01:00",
                                 "who":  "Smith",
                                 "text":  "live Blender showroom"
@@ -1933,11 +1938,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T21:02:30+01:00",
-                "callsToday":  153,
-                "tokensToday":  3276069,
-                "costToday":  4.053,
+                "lastCall":  "2026-12-17T21:08:00+01:00",
+                "callsToday":  154,
+                "tokensToday":  3281925,
+                "costToday":  4.0939,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T21:08:00+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Mason 2: DEVLOG and role notes"
+                               },
                                {
                                    "t":  "2026-12-17T21:02:30+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1957,11 +1967,6 @@
                                    "t":  "2026-12-17T20:16:26+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Tailor: monster references"
-                               },
-                               {
-                                   "t":  "2026-12-17T19:34:22+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Porter 3: PR 46 re-review"
                                }
                            ],
                 "agents":  [
