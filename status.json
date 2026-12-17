@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T13:03:34+01:00",
+    "updated":  "2026-12-17T13:05:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:03:34+01:00"
+                             "updated":  "2026-12-17T13:05:05+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T12:03:25Z"
+                               "updated":  "2026-12-17T12:04:29Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-17T13:03:26+01:00"
+                        "since":  "2026-12-17T13:04:27+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -33,7 +33,7 @@
                         "role":  "Test en merget",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "PR 33 (T65 proofread)",
+                        "task":  "2x: PR 33 (T65 proofread); PR 35 (T70 M01 damage)",
                         "since":  "2026-12-17T12:55:45+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T12:02:21Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T12:04:29Z"
                     },
                     {
                         "id":  "Danny",
@@ -122,9 +122,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T71",
-                        "since":  "2026-12-17T12:02:21Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 33, 35, 36",
+                        "since":  "2026-12-17T12:04:29Z"
                     },
                     {
                         "id":  "Jens",
@@ -146,6 +146,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  36,
+                             "title":  "T71: M04 arena stands count as protected",
+                             "state":  "open"
+                         },
                          {
                              "number":  35,
                              "title":  "T70: M01 counts damage during its ending lines",
@@ -332,7 +337,7 @@
                                      "what":  "M01 counts damage until its result shows",
                                      "owner":  "Danny",
                                      "status":  "in progress",
-                                     "note":  ""
+                                     "note":  "pull request #35, Porter testing"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -458,7 +463,7 @@
                                      "what":  "Decide the title and \"Parcel Point\" (both clash in the name check)",
                                      "owner":  "Sjors",
                                      "status":  "todo",
-                                     "note":  "title: a new one (2026-12-17); picks from the shortlist; Parcel Point still open"
+                                     "note":  "title chosen 2026-12-17: \"Home by Six\"; Parcel Point still open"
                                  },
                                  {
                                      "section":  "Others",
@@ -466,8 +471,8 @@
                                      "task":  "E6.S1.T4",
                                      "what":  "Title shortlist: 5 candidates, pre-screened",
                                      "owner":  "Scribe",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: `Docs/TITLE_SHORTLIST.md`"
                                  }
                              ]
                }
