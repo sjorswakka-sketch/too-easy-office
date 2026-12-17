@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T14:08:31+01:00",
+    "updated":  "2026-12-17T14:09:45+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:08:31+01:00"
+                             "updated":  "2026-12-17T14:09:45+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T12:58:35Z"
+                               "updated":  "2026-12-17T13:08:38Z"
                            }
               },
     "members":  [
@@ -28,12 +28,30 @@
                         "since":  "2026-12-17T13:50:30+01:00"
                     },
                     {
-                        "id":  "Porter",
-                        "name":  "Porter",
-                        "role":  "Test en merget",
+                        "id":  "Porter1",
+                        "name":  "Porter 1",
+                        "role":  "Test en merget · code Danny",
                         "group":  "hq",
                         "state":  "working",
                         "task":  "combined round build",
+                        "since":  "2026-12-17T13:23:34+01:00"
+                    },
+                    {
+                        "id":  "Porter2",
+                        "name":  "Porter 2",
+                        "role":  "Test en merget · Felix en Perry",
+                        "group":  "hq",
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:23:34+01:00"
+                    },
+                    {
+                        "id":  "Porter3",
+                        "name":  "Porter 3",
+                        "role":  "Test en merget · tekst en Tinus, Naceur, Chiel",
+                        "group":  "hq",
+                        "state":  "idle",
+                        "task":  "",
                         "since":  "2026-12-17T13:23:34+01:00"
                     },
                     {
