@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:52:57+01:00",
+    "updated":  "2026-12-17T12:54:14+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:52:57+01:00"
+                             "updated":  "2026-12-17T12:54:14+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:52:14Z"
+                               "updated":  "2026-12-17T11:54:00Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T12:51:25+01:00"
+                        "since":  "2026-12-17T12:53:47+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -105,17 +105,17 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T11:52:14Z"
+                        "task":  "T65",
+                        "since":  "2026-12-17T11:53:44Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T09:19:21Z"
+                        "state":  "working",
+                        "task":  "T65",
+                        "since":  "2026-12-17T11:53:13Z"
                     },
                     {
                         "id":  "Perry",
@@ -376,8 +376,8 @@
                                      "task":  "T65",
                                      "what":  "Apply the seven approved proofread suggestions",
                                      "owner":  "Perry",
-                                     "status":  "todo",
-                                     "note":  "first: it unblocks T68, T40"
+                                     "status":  "in progress",
+                                     "note":  "branch pushed 2026-12-17"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
