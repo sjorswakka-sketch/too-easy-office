@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T20:18:52+01:00",
+    "updated":  "2026-12-17T20:19:30+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:18:52+01:00"
+                             "updated":  "2026-12-17T20:19:30+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:29:28Z"
+                               "updated":  "2026-12-17T19:19:12Z"
                            }
               },
     "members":  [
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-17T17:29:18Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T19:18:11Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T73",
-                        "since":  "2026-12-17T17:27:53Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T18:28:23Z"
                     },
                     {
                         "id":  "Perry",
@@ -142,7 +142,7 @@
                         "group":  "branch",
                         "state":  "waiting",
                         "task":  "Porter: PR 46",
-                        "since":  "2026-12-17T17:26:51Z"
+                        "since":  "2026-12-17T18:33:50Z"
                     },
                     {
                         "id":  "Jens",
@@ -160,7 +160,7 @@
                         "group":  "branch",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T17:21:00Z"
+                        "since":  "2026-12-17T18:32:22Z"
                     }
                 ],
     "pullRequests":  [
@@ -902,358 +902,6 @@
                  "solo:Naceur":  [
 
                                  ],
-                 "jens":  [
-                              {
-                                  "t":  "2026-12-17T19:34:43+01:00",
-                                  "who":  "PR #48",
-                                  "text":  "T72: Licence texts re-read; two gaps before release"
-                              },
-                              {
-                                  "t":  "2026-12-17T19:11:33+01:00",
-                                  "who":  "PR #49",
-                                  "text":  "T73: News and the Late result use the moved deadline"
-                              },
-                              {
-                                  "t":  "2026-12-17T19:11:33+01:00",
-                                  "who":  "PR #50",
-                                  "text":  "T39: World event grading tolerance and the resolved objective"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:28:28+01:00",
-                                  "who":  "PR #47",
-                                  "text":  "T05: Name check, part two (Home by Six clashes)"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:27:04+01:00",
-                                  "who":  "Tinus",
-                                  "text":  "T05"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:25:40+01:00",
-                                  "who":  "Perry",
-                                  "text":  "Porter: PR 46"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:24:19+01:00",
-                                  "who":  "Tinus",
-                                  "text":  "T51"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:21:36+01:00",
-                                  "who":  "Felix",
-                                  "text":  "T51"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:17:48+01:00",
-                                  "who":  "PR #41",
-                                  "text":  "T68: Deadline lines name the real time"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:17:48+01:00",
-                                  "who":  "PR #42",
-                                  "text":  "T40: M06 starts with the milk in hand"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:17:14+01:00",
-                                  "who":  "PR #45",
-                                  "text":  "T69: Main menu, pause menu and settings: design and wireframes"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:13:26+01:00",
-                                  "who":  "Felix",
-                                  "text":  "T69"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:08:56+01:00",
-                                  "who":  "PR #44",
-                                  "text":  "T66 step 1: three silhouettes for Ulmgrath, please pick one"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:06:32+01:00",
-                                  "who":  "Perry",
-                                  "text":  "Porter: PR 41, 42"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:05:48+01:00",
-                                  "who":  "Felix",
-                                  "text":  "T66"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:05:48+01:00",
-                                  "who":  "Tinus",
-                                  "text":  "Felix"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:03:29+01:00",
-                                  "who":  "PR #43",
-                                  "text":  "T63: Spelling and wording rule for the data validator"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:00:19+01:00",
-                                  "who":  "PR #38",
-                                  "text":  "T53: Tip at the shockwave line: cue at the line, sentence after release, retire on behaviour"
-                              },
-                              {
-                                  "t":  "2026-12-17T18:00:30+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T63"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:59:08+01:00",
-                                  "who":  "Perry",
-                                  "text":  "T68"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:56:26+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T40"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:55:44+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T68"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:53:08+01:00",
-                                  "who":  "PR #39",
-                                  "text":  "T62: Script that checks the test map names real scenarios"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:53:08+01:00",
-                                  "who":  "PR #40",
-                                  "text":  "T61: Script that checks the queue against the task files"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:51:27+01:00",
-                                  "who":  "Tinus",
-                                  "text":  "Perry"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:50:44+01:00",
-                                  "who":  "Perry",
-                                  "text":  "Porter: PR 38"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:49:59+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T62"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:49:59+01:00",
-                                  "who":  "Tinus",
-                                  "text":  "Danny"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:48:39+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T61"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:47:57+01:00",
-                                  "who":  "Perry",
-                                  "text":  "T53"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:46:39+01:00",
-                                  "who":  "Felix",
-                                  "text":  "T53"
-                              },
-                              {
-                                  "t":  "2026-12-17T17:42:13+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T53 (not in sprint; asked to do T68 first)"
-                              },
-                              {
-                                  "t":  "2026-12-17T15:31:07+01:00",
-                                  "who":  "Perry",
-                                  "text":  "Porter on PR 8"
-                              },
-                              {
-                                  "t":  "2026-12-17T15:31:07+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T12"
-                              },
-                              {
-                                  "t":  "2026-12-17T14:16:17+01:00",
-                                  "who":  "PR #37",
-                                  "text":  "T67: Clock and day survive a restart (story save)"
-                              },
-                              {
-                                  "t":  "2026-12-17T14:16:17+01:00",
-                                  "who":  "PR #36",
-                                  "text":  "T71: M04 arena stands count as protected"
-                              },
-                              {
-                                  "t":  "2026-12-17T14:16:17+01:00",
-                                  "who":  "PR #35",
-                                  "text":  "T70: M01 counts damage during its ending lines"
-                              },
-                              {
-                                  "t":  "2026-12-17T13:06:53+01:00",
-                                  "who":  "PR #33",
-                                  "text":  "T65: Apply the seven proofread suggestions"
-                              },
-                              {
-                                  "t":  "2026-12-17T12:59:31+01:00",
-                                  "who":  "PR #34",
-                                  "text":  "T05: Name check, first screening"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:35:17+01:00",
-                                  "who":  "PR #32",
-                                  "text":  "T42: Remove the M07 result hook that T13 made redundant"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:35:17+01:00",
-                                  "who":  "PR #31",
-                                  "text":  "T54: Derived punch intent from the mission subsystem"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:22:01+01:00",
-                                  "who":  "PR #30",
-                                  "text":  "T56: Hero past the edge of the map falls for ever"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:21:31+01:00",
-                                  "who":  "PR #29",
-                                  "text":  "T58: Alt-Tab while charging throws the punch"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:15:29+01:00",
-                                  "who":  "PR #28",
-                                  "text":  "T55: punch next to a wall hits the wall, not the enemy"
-                              },
-                              {
-                                  "t":  "2026-12-17T10:03:03+01:00",
-                                  "who":  "PR #27",
-                                  "text":  "T34: Text length check in validate_data"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:20:21+01:00",
-                                  "who":  "PR #21",
-                                  "text":  "T24: save games survive damaged or old files"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:16:43+01:00",
-                                  "who":  "PR #20",
-                                  "text":  "T47: remains no longer take the punch from a live enemy within reach"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:16:43+01:00",
-                                  "who":  "PR #19",
-                                  "text":  "T45: a stagger of 0 no longer locks movement, a weaker hit no longer shortens one"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:16:43+01:00",
-                                  "who":  "PR #18",
-                                  "text":  "T46: a heavy hit cancels trigger and jump charges too"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:16:43+01:00",
-                                  "who":  "PR #17",
-                                  "text":  "T43: punch held at the power cap carries on from the cap"
-                              },
-                              {
-                                  "t":  "2026-12-17T06:16:43+01:00",
-                                  "who":  "PR #16",
-                                  "text":  "T37: Result panel text matches the result, end card is clean"
-                              },
-                              {
-                                  "t":  "2026-12-17T05:54:25+01:00",
-                                  "who":  "PR #25",
-                                  "text":  "T10: Report of hard-coded player text"
-                              },
-                              {
-                                  "t":  "2026-12-17T05:54:25+01:00",
-                                  "who":  "PR #24",
-                                  "text":  "T14: Player guide"
-                              },
-                              {
-                                  "t":  "2026-12-17T05:54:25+01:00",
-                                  "who":  "PR #23",
-                                  "text":  "T31: Pull request and issue templates"
-                              },
-                              {
-                                  "t":  "2026-12-17T05:53:32+01:00",
-                                  "who":  "PR #22",
-                                  "text":  "T15: Repository README"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:54:51+01:00",
-                                  "who":  "PR #15",
-                                  "text":  "T20: Console command reference generator"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:54:51+01:00",
-                                  "who":  "PR #14",
-                                  "text":  "T44: Hints not counted while hidden"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:54:51+01:00",
-                                  "who":  "PR #13",
-                                  "text":  "T36: Subtitle centring and the detent tip"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:54:51+01:00",
-                                  "who":  "PR #12",
-                                  "text":  "T41: M01 waits for late damage before it decides"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:40:22+01:00",
-                                  "who":  "PR #11",
-                                  "text":  "T35: looping threat lines stop repeating after two rounds"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:03:30+01:00",
-                                  "who":  "PR #10",
-                                  "text":  "T21: code review of the player code"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:00:32+01:00",
-                                  "who":  "PR #9",
-                                  "text":  "T08: Data validator that runs without the engine"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:00:32+01:00",
-                                  "who":  "PR #7",
-                                  "text":  "T12: abort world events when a mission starts"
-                              },
-                              {
-                                  "t":  "2026-12-16T19:00:32+01:00",
-                                  "who":  "PR #6",
-                                  "text":  "T13: scripted missions wait for the damage before they decide"
-                              },
-                              {
-                                  "t":  "2026-12-16T18:55:46+01:00",
-                                  "who":  "PR #8",
-                                  "text":  "T11: M06 bag spawn no longer clears the area"
-                              },
-                              {
-                                  "t":  "2026-12-16T18:17:39+01:00",
-                                  "who":  "PR #5",
-                                  "text":  "T06: proofread game text and docs"
-                              },
-                              {
-                                  "t":  "2026-12-16T17:09:10+01:00",
-                                  "who":  "PR #3",
-                                  "text":  "T01: M06 carrier bag sits in the hero\u0027s hand"
-                              },
-                              {
-                                  "t":  "2026-12-16T17:08:30+01:00",
-                                  "who":  "PR #2",
-                                  "text":  "T02: M07 Town result panel shows the full collateral"
-                              },
-                              {
-                                  "t":  "2026-12-16T17:08:30+01:00",
-                                  "who":  "PR #1",
-                                  "text":  "T03: context hint counts persist between sessions"
-                              },
-                              {
-                                  "t":  "2026-12-16T16:50:29+01:00",
-                                  "who":  "PR #4",
-                                  "text":  "T07: read-only review of the mission and story code"
-                              }
-                          ],
                  "hq":  [
                             {
                                 "t":  "2026-12-17T20:13:33+01:00",
@@ -1910,7 +1558,364 @@
                                 "who":  "Mission agent",
                                 "text":  "Phase 2: vertical slice"
                             }
-                        ]
+                        ],
+                 "jens":  [
+                              {
+                                  "t":  "2026-12-17T20:19:34+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T73"
+                              },
+                              {
+                                  "t":  "2026-12-17T19:34:43+01:00",
+                                  "who":  "PR #48",
+                                  "text":  "T72: Licence texts re-read; two gaps before release"
+                              },
+                              {
+                                  "t":  "2026-12-17T19:11:33+01:00",
+                                  "who":  "PR #49",
+                                  "text":  "T73: News and the Late result use the moved deadline"
+                              },
+                              {
+                                  "t":  "2026-12-17T19:11:33+01:00",
+                                  "who":  "PR #50",
+                                  "text":  "T39: World event grading tolerance and the resolved objective"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:28:28+01:00",
+                                  "who":  "PR #47",
+                                  "text":  "T05: Name check, part two (Home by Six clashes)"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:27:04+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T05"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:25:40+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 46"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:24:19+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T51"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:21:36+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T51"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:17:48+01:00",
+                                  "who":  "PR #41",
+                                  "text":  "T68: Deadline lines name the real time"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:17:48+01:00",
+                                  "who":  "PR #42",
+                                  "text":  "T40: M06 starts with the milk in hand"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:17:14+01:00",
+                                  "who":  "PR #45",
+                                  "text":  "T69: Main menu, pause menu and settings: design and wireframes"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:13:26+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T69"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:08:56+01:00",
+                                  "who":  "PR #44",
+                                  "text":  "T66 step 1: three silhouettes for Ulmgrath, please pick one"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:06:32+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 41, 42"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:05:48+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T66"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:05:48+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Felix"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:03:29+01:00",
+                                  "who":  "PR #43",
+                                  "text":  "T63: Spelling and wording rule for the data validator"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:00:19+01:00",
+                                  "who":  "PR #38",
+                                  "text":  "T53: Tip at the shockwave line: cue at the line, sentence after release, retire on behaviour"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:00:30+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T63"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:59:08+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T68"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:56:26+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T40"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:55:44+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T68"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:53:08+01:00",
+                                  "who":  "PR #39",
+                                  "text":  "T62: Script that checks the test map names real scenarios"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:53:08+01:00",
+                                  "who":  "PR #40",
+                                  "text":  "T61: Script that checks the queue against the task files"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:51:27+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Perry"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:50:44+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 38"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:49:59+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T62"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:49:59+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Danny"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:48:39+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T61"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:47:57+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T53"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:46:39+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T53"
+                              },
+                              {
+                                  "t":  "2026-12-17T17:42:13+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T53 (not in sprint; asked to do T68 first)"
+                              },
+                              {
+                                  "t":  "2026-12-17T15:31:07+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter on PR 8"
+                              },
+                              {
+                                  "t":  "2026-12-17T15:31:07+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T12"
+                              },
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #37",
+                                  "text":  "T67: Clock and day survive a restart (story save)"
+                              },
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #36",
+                                  "text":  "T71: M04 arena stands count as protected"
+                              },
+                              {
+                                  "t":  "2026-12-17T14:16:17+01:00",
+                                  "who":  "PR #35",
+                                  "text":  "T70: M01 counts damage during its ending lines"
+                              },
+                              {
+                                  "t":  "2026-12-17T13:06:53+01:00",
+                                  "who":  "PR #33",
+                                  "text":  "T65: Apply the seven proofread suggestions"
+                              },
+                              {
+                                  "t":  "2026-12-17T12:59:31+01:00",
+                                  "who":  "PR #34",
+                                  "text":  "T05: Name check, first screening"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:35:17+01:00",
+                                  "who":  "PR #32",
+                                  "text":  "T42: Remove the M07 result hook that T13 made redundant"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:35:17+01:00",
+                                  "who":  "PR #31",
+                                  "text":  "T54: Derived punch intent from the mission subsystem"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:22:01+01:00",
+                                  "who":  "PR #30",
+                                  "text":  "T56: Hero past the edge of the map falls for ever"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:21:31+01:00",
+                                  "who":  "PR #29",
+                                  "text":  "T58: Alt-Tab while charging throws the punch"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:15:29+01:00",
+                                  "who":  "PR #28",
+                                  "text":  "T55: punch next to a wall hits the wall, not the enemy"
+                              },
+                              {
+                                  "t":  "2026-12-17T10:03:03+01:00",
+                                  "who":  "PR #27",
+                                  "text":  "T34: Text length check in validate_data"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:20:21+01:00",
+                                  "who":  "PR #21",
+                                  "text":  "T24: save games survive damaged or old files"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #20",
+                                  "text":  "T47: remains no longer take the punch from a live enemy within reach"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #19",
+                                  "text":  "T45: a stagger of 0 no longer locks movement, a weaker hit no longer shortens one"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #18",
+                                  "text":  "T46: a heavy hit cancels trigger and jump charges too"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #17",
+                                  "text":  "T43: punch held at the power cap carries on from the cap"
+                              },
+                              {
+                                  "t":  "2026-12-17T06:16:43+01:00",
+                                  "who":  "PR #16",
+                                  "text":  "T37: Result panel text matches the result, end card is clean"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #25",
+                                  "text":  "T10: Report of hard-coded player text"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #24",
+                                  "text":  "T14: Player guide"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:54:25+01:00",
+                                  "who":  "PR #23",
+                                  "text":  "T31: Pull request and issue templates"
+                              },
+                              {
+                                  "t":  "2026-12-17T05:53:32+01:00",
+                                  "who":  "PR #22",
+                                  "text":  "T15: Repository README"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #15",
+                                  "text":  "T20: Console command reference generator"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #14",
+                                  "text":  "T44: Hints not counted while hidden"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #13",
+                                  "text":  "T36: Subtitle centring and the detent tip"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:54:51+01:00",
+                                  "who":  "PR #12",
+                                  "text":  "T41: M01 waits for late damage before it decides"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:40:22+01:00",
+                                  "who":  "PR #11",
+                                  "text":  "T35: looping threat lines stop repeating after two rounds"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:03:30+01:00",
+                                  "who":  "PR #10",
+                                  "text":  "T21: code review of the player code"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #9",
+                                  "text":  "T08: Data validator that runs without the engine"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #7",
+                                  "text":  "T12: abort world events when a mission starts"
+                              },
+                              {
+                                  "t":  "2026-12-16T19:00:32+01:00",
+                                  "who":  "PR #6",
+                                  "text":  "T13: scripted missions wait for the damage before they decide"
+                              },
+                              {
+                                  "t":  "2026-12-16T18:55:46+01:00",
+                                  "who":  "PR #8",
+                                  "text":  "T11: M06 bag spawn no longer clears the area"
+                              },
+                              {
+                                  "t":  "2026-12-16T18:17:39+01:00",
+                                  "who":  "PR #5",
+                                  "text":  "T06: proofread game text and docs"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:09:10+01:00",
+                                  "who":  "PR #3",
+                                  "text":  "T01: M06 carrier bag sits in the hero\u0027s hand"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:08:30+01:00",
+                                  "who":  "PR #2",
+                                  "text":  "T02: M07 Town result panel shows the full collateral"
+                              },
+                              {
+                                  "t":  "2026-12-16T17:08:30+01:00",
+                                  "who":  "PR #1",
+                                  "text":  "T03: context hint counts persist between sessions"
+                              },
+                              {
+                                  "t":  "2026-12-16T16:50:29+01:00",
+                                  "who":  "PR #4",
+                                  "text":  "T07: read-only review of the mission and story code"
+                              }
+                          ]
              },
     "api":  {
                 "keyPresent":  true,
