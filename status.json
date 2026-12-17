@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:11:42+01:00",
+    "updated":  "2026-12-17T16:12:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:11:42+01:00"
+                             "updated":  "2026-12-17T16:12:35+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:07:20Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 4 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -115,7 +115,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T16:11:20+01:00"
+                        "since":  "2026-12-17T16:12:40+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -903,6 +903,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T16:12:40+01:00",
+                                "who":  "Smith",
+                                "text":  "Smith: API loop cheaper and cleaner (E7.S1.T18 follow-up) (API)"
+                            },
+                            {
                                 "t":  "2026-12-17T16:07:10+01:00",
                                 "who":  "Smith",
                                 "text":  "Smith: one price table and the failure path of the API loop (API)"
@@ -1361,35 +1366,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:08:14+01:00",
-                "callsToday":  34,
-                "tokensToday":  434580,
-                "costToday":  1.3626,
+                "lastCall":  "2026-12-17T16:12:35+01:00",
+                "callsToday":  40,
+                "tokensToday":  565469,
+                "costToday":  1.6132,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T16:08:14+01:00",
+                                   "t":  "2026-12-17T16:12:35+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Smith: done column devlog"
+                                   "label":  "agent Smith-5 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:08:10+01:00",
+                                   "t":  "2026-12-17T16:12:33+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-4 (loop)"
+                                   "label":  "agent Smith-5 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:08:05+01:00",
+                                   "t":  "2026-12-17T16:12:31+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-4 (loop)"
+                                   "label":  "agent Smith-5 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:08:03+01:00",
+                                   "t":  "2026-12-17T16:12:30+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-4 (loop)"
+                                   "label":  "agent Smith-5 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:08:00+01:00",
+                                   "t":  "2026-12-17T16:12:27+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-4 (loop)"
+                                   "label":  "agent Smith-5 (loop)"
                                }
                            ],
                 "agents":  [
