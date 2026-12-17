@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:06:37+01:00",
+    "updated":  "2026-12-17T12:07:53+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:06:37+01:00"
+                             "updated":  "2026-12-17T12:07:53+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T10:56:39Z"
+                               "updated":  "2026-12-17T11:06:44Z"
                            }
               },
     "members":  [
@@ -32,9 +32,9 @@
                         "name":  "Porter",
                         "role":  "Test en merget",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:58:43+01:00"
+                        "state":  "working",
+                        "task":  "office test",
+                        "since":  "2026-12-17T12:07:39+01:00"
                     },
                     {
                         "id":  "Naceur",
