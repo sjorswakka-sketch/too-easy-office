@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:23:32+01:00",
+    "updated":  "2026-12-17T18:24:14+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:23:32+01:00"
+                             "updated":  "2026-12-17T18:24:14+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:21:23Z"
+                               "updated":  "2026-12-17T17:24:08Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:23:09+01:00"
+                        "since":  "2026-12-17T18:23:48+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -123,7 +123,7 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T51",
+                        "task":  "",
                         "since":  "2026-12-17T17:17:42Z"
                     },
                     {
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T17:21:07Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 46",
+                        "since":  "2026-12-17T17:23:52Z"
                     },
                     {
                         "id":  "Jens",
@@ -1391,6 +1391,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T18:24:19+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T51"
+                              },
                               {
                                   "t":  "2026-12-17T18:21:36+01:00",
                                   "who":  "Felix",
