@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:56:26+01:00",
+    "updated":  "2026-12-17T18:57:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:56:26+01:00"
+                             "updated":  "2026-12-17T18:57:06+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:44:21+01:00"
+                        "since":  "2026-12-17T18:56:43+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -33,8 +33,8 @@
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "PRs 49 and 50 (T73, T39)",
-                        "since":  "2026-12-17T18:35:51+01:00"
+                        "task":  "combined check after T73/T39",
+                        "since":  "2026-12-17T18:57:06+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -1201,6 +1201,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T18:56:44+01:00",
+                                "who":  "Porter 1",
+                                "text":  "PRs 49 and 50 (T73, T39)"
+                            },
                             {
                                 "t":  "2026-12-17T18:44:20+01:00",
                                 "who":  "Smith",
