@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:06:27+01:00",
+    "updated":  "2026-12-17T18:07:11+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:06:27+01:00"
+                             "updated":  "2026-12-17T18:07:11+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:06:08Z"
+                               "updated":  "2026-12-17T17:06:54Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:03:44+01:00"
+                        "since":  "2026-12-17T18:06:59+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T17:05:57Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T17:06:20Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T66",
-                        "since":  "2026-12-17T17:05:51Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 41, 42, 44",
+                        "since":  "2026-12-17T17:06:20Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  44,
+                             "title":  "T66 step 1: three silhouettes for Ulmgrath, please pick one",
+                             "state":  "open"
+                         },
                          {
                              "number":  42,
                              "title":  "T40: M06 starts with the milk in hand",
