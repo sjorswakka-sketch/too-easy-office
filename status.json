@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T11:28:40+01:00",
+    "updated":  "2026-12-17T11:30:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:28:40+01:00"
+                             "updated":  "2026-12-17T11:30:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T10:26:25Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T11:28:31+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:29:35+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -86,18 +86,18 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:22:37+01:00"
+                        "state":  "working",
+                        "task":  "Mac readiness audit",
+                        "since":  "2026-12-17T11:30:36+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:15:00+01:00"
+                        "state":  "working",
+                        "task":  "playtest builds from GitHub",
+                        "since":  "2026-12-17T11:30:13+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -252,6 +252,24 @@
                                      "owner":  "Scout",
                                      "status":  "done",
                                      "note":  "2026-12-17: `check.ps1 -Packaged` PASS (M01 Clean A"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S2",
+                                     "task":  "E6.S2.T4",
+                                     "what":  "Testers can get the game from GitHub: playtest build as a GitHub pre-release, `TESTING.md`, README section, feedback issue template",
+                                     "owner":  "Smith",
+                                     "status":  "in progress",
+                                     "note":  "owner\u0027s request 2026-12-17"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S2",
+                                     "task":  "E6.S2.T5",
+                                     "what":  "Publish the first playtest build after today\u0027s combined round",
+                                     "owner":  "Foreman",
+                                     "status":  "todo",
+                                     "note":  "after the round build"
                                  },
                                  {
                                      "section":  "Head office (crew)",
