@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T17:47:54+01:00",
+    "updated":  "2026-12-17T17:48:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:47:54+01:00"
+                             "updated":  "2026-12-17T17:48:35+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T16:47:43Z"
+                               "updated":  "2026-12-17T16:48:30Z"
                            }
               },
     "members":  [
@@ -41,9 +41,9 @@
                         "name":  "Porter 2",
                         "role":  "Controle en PR\u0027s · Felix en Perry",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:35:34+01:00"
+                        "state":  "working",
+                        "task":  "PR 38 (T53 tip, Felix)",
+                        "since":  "2026-12-17T17:48:01+01:00"
                     },
                     {
                         "id":  "Porter3",
@@ -124,7 +124,7 @@
                         "group":  "branch",
                         "state":  "waiting",
                         "task":  "Danny",
-                        "since":  "2026-12-17T16:47:33Z"
+                        "since":  "2026-12-17T16:48:30Z"
                     },
                     {
                         "id":  "Danny",
@@ -132,17 +132,17 @@
                         "role":  "Backend",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T61",
-                        "since":  "2026-12-17T16:47:33Z"
+                        "task":  "T62",
+                        "since":  "2026-12-17T16:48:30Z"
                     },
                     {
                         "id":  "Perry",
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T16:47:21Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 38",
+                        "since":  "2026-12-17T16:48:02Z"
                     },
                     {
                         "id":  "Jens",
@@ -1310,6 +1310,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T17:48:39+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T61"
+                              },
                               {
                                   "t":  "2026-12-17T17:47:57+01:00",
                                   "who":  "Perry",
