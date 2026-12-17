@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:09:51+01:00",
+    "updated":  "2026-12-17T17:10:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:09:51+01:00"
+                             "updated":  "2026-12-17T17:10:35+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:07:54Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -106,7 +106,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T16:05:09+01:00"
+                        "since":  "2026-12-17T17:10:39+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -912,6 +912,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T17:10:39+01:00",
+                                "who":  "Scout",
+                                "text":  "Scout: FD-20, hidden runs must not depend on leftover saves (API)"
+                            },
+                            {
                                 "t":  "2026-12-17T17:09:22+01:00",
                                 "who":  "Tailor",
                                 "text":  "short beard and green eyes"
@@ -1420,35 +1425,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T17:08:48+01:00",
-                "callsToday":  58,
-                "tokensToday":  872062,
-                "costToday":  2.329,
+                "lastCall":  "2026-12-17T17:10:32+01:00",
+                "callsToday":  63,
+                "tokensToday":  934509,
+                "costToday":  2.3964,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T17:08:48+01:00",
+                                   "t":  "2026-12-17T17:10:32+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Tailor: beard and eye colour docs"
+                                   "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:58:31+01:00",
+                                   "t":  "2026-12-17T17:10:29+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Mason: DEVLOG and role notes (night, damage marks)"
+                                   "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:53:15+01:00",
+                                   "t":  "2026-12-17T17:10:27+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Tailor: DEVLOG E2.S2 follow-up"
+                                   "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:41:08+01:00",
+                                   "t":  "2026-12-17T17:10:24+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Tailor: DEVLOG E2.S2"
+                                   "label":  "agent Scout-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T16:24:59+01:00",
+                                   "t":  "2026-12-17T17:10:21+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Mason: DEVLOG E5.S3"
+                                   "label":  "agent Scout-2 (loop)"
                                }
                            ],
                 "agents":  [
