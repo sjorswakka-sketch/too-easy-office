@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T14:36:18+01:00",
+    "updated":  "2026-12-17T14:36:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:36:18+01:00"
+                             "updated":  "2026-12-17T14:36:59+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T13:26:28Z"
+                               "updated":  "2026-12-17T13:36:33Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 3 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
