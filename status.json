@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T11:44:41+01:00",
+    "updated":  "2026-12-17T11:49:11+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T11:44:41+01:00"
+                             "updated":  "2026-12-17T11:49:11+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T10:36:30Z"
+                               "updated":  "2026-12-17T10:46:35Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "5 crew member(s) to finish",
-                        "since":  "2026-12-17T11:33:28+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T11:48:41+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -77,27 +77,27 @@
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "TEAudio layer",
-                        "since":  "2026-12-17T11:23:05+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:49:15+01:00"
                     },
                     {
                         "id":  "Scout",
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Mac readiness audit",
-                        "since":  "2026-12-17T11:30:36+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:49:15+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "playtest builds from GitHub",
-                        "since":  "2026-12-17T11:30:13+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T11:49:15+01:00"
                     },
                     {
                         "id":  "Tinus",
