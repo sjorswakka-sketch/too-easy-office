@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:46:32+01:00",
+    "updated":  "2026-12-17T20:47:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:46:32+01:00"
+                             "updated":  "2026-12-17T20:47:21+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T19:45:51Z"
@@ -1933,11 +1933,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T20:34:28+01:00",
-                "callsToday":  151,
-                "tokensToday":  3260545,
-                "costToday":  3.9414,
+                "lastCall":  "2026-12-17T20:46:53+01:00",
+                "callsToday":  152,
+                "tokensToday":  3269649,
+                "costToday":  4.0077,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T20:46:53+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Mason 2: people-and-cars references"
+                               },
                                {
                                    "t":  "2026-12-17T20:34:28+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1957,11 +1962,6 @@
                                    "t":  "2026-12-17T18:59:43+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Scribe: E05 end lines"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:56:27+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Porter 1: PR 50 report"
                                }
                            ],
                 "agents":  [
