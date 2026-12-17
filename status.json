@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:18:04+01:00",
+    "updated":  "2026-12-17T21:18:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:18:04+01:00"
+                             "updated":  "2026-12-17T21:18:44+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T20:17:27Z"
+                               "updated":  "2026-12-17T20:18:23Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:17:55+01:00"
+                        "since":  "2026-12-17T21:18:13+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Felix",
-                        "since":  "2026-12-17T20:17:12Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T20:18:23Z"
                     },
                     {
                         "id":  "Danny",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T51",
-                        "since":  "2026-12-17T19:25:29Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T20:18:23Z"
                     }
                 ],
     "pullRequests":  [
