@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:19:22+01:00",
+    "updated":  "2026-12-17T16:20:00+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:19:22+01:00"
+                             "updated":  "2026-12-17T16:20:00+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:17:22Z"
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "save and continue E3.S3",
-                        "since":  "2026-12-17T15:56:36+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:19:50+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -903,6 +903,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T16:19:50+01:00",
+                                "who":  "Scribe",
+                                "text":  "save and continue E3.S3"
+                            },
+                            {
                                 "t":  "2026-12-17T16:19:06+01:00",
                                 "who":  "Smith",
                                 "text":  "finish API loop caching fix"
@@ -1376,11 +1381,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T16:18:32+01:00",
-                "callsToday":  52,
-                "tokensToday":  840461,
-                "costToday":  2.1255,
+                "lastCall":  "2026-12-17T16:19:22+01:00",
+                "callsToday":  53,
+                "tokensToday":  842682,
+                "costToday":  2.1397,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T16:19:22+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Scribe: DEVLOG E3.S3"
+                               },
                                {
                                    "t":  "2026-12-17T16:18:32+01:00",
                                    "model":  "claude-haiku-5-5",
@@ -1398,11 +1408,6 @@
                                },
                                {
                                    "t":  "2026-12-17T16:18:27+01:00",
-                                   "model":  "claude-haiku-5-5",
-                                   "label":  "agent Smith-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T16:18:25+01:00",
                                    "model":  "claude-haiku-5-5",
                                    "label":  "agent Smith-6 (loop)"
                                }
