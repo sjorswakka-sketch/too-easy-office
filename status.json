@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:25:52+01:00",
+    "updated":  "2026-12-17T15:26:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:25:52+01:00"
+                             "updated":  "2026-12-17T15:26:31+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:16:55Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-17T15:24:44+01:00"
                     },
                     {
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "API tools for the project",
+                        "task":  "2 taken: API tools for the project; API hologram in the office",
                         "since":  "2026-12-17T15:25:16+01:00"
                     },
                     {
