@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:21:22+01:00",
+    "updated":  "2026-12-17T15:22:00+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:21:22+01:00"
+                             "updated":  "2026-12-17T15:22:00+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:16:55Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T15:06:44+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T15:22:00+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -79,7 +79,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T15:21:22+01:00"
+                        "since":  "2026-12-17T15:21:59+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -421,8 +421,8 @@
                                      "task":  "E1.S2.T10",
                                      "what":  "FD-16: a heavy hit fells a punched building whole; break only the pieces near the contact (bug, pulled forward from sprint 2)",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: heavy hit breaks the piece at the contact (0.4 %), punches unchanged (a9accd2"
                                  },
                                  {
                                      "section":  "Head office (crew)",
