@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:56:47+01:00",
+    "updated":  "2026-12-17T12:58:09+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:56:47+01:00"
+                             "updated":  "2026-12-17T12:58:09+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:56:43Z"
+                               "updated":  "2026-12-17T11:58:01Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T12:56:47+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T12:58:02+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -96,7 +96,7 @@
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2x: office detects resumed agents; isometric pixel-art office",
+                        "task":  "office detects resumed agents",
                         "since":  "2026-12-17T12:50:33+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-17T11:56:27Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T11:58:01Z"
                     },
                     {
                         "id":  "Danny",
@@ -122,9 +122,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T05",
-                        "since":  "2026-12-17T11:56:15Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 33, 34",
+                        "since":  "2026-12-17T11:58:01Z"
                     },
                     {
                         "id":  "Jens",
@@ -146,6 +146,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  34,
+                             "title":  "T05: Name check, first screening",
+                             "state":  "open"
+                         },
                          {
                              "number":  33,
                              "title":  "T65: Apply the seven proofread suggestions",
