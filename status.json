@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:29:10+01:00",
+    "updated":  "2026-12-17T17:29:47+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:29:10+01:00"
+                             "updated":  "2026-12-17T17:29:47+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:28:01Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T17:26:55+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T17:29:17+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -528,9 +528,9 @@
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T1",
                                      "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
-                                     "owner":  "Sjors (Founder)",
+                                     "owner":  "Playtesters (Test en QA): Naceur (N04), Chiel and new testers; Jens\u0027 side if anyone has a Windows PC (owner 2026-12-17: playtests go to other people)",
                                      "status":  "todo",
-                                     "note":  "this weekend"
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -670,11 +670,11 @@
                                  {
                                      "section":  "Others",
                                      "story":  "E8.S1",
-                                     "task":  "N01 to N03",
-                                     "what":  "Hello and setup, player guide notes, wish list",
+                                     "task":  "N01 to N04",
+                                     "what":  "Hello and setup, player guide notes, wish list, 30-minute playtest",
                                      "owner":  "Naceur (Test en QA)",
                                      "status":  "todo",
-                                     "note":  ""
+                                     "note":  "invitation not yet accepted"
                                  },
                                  {
                                      "section":  "Others",
