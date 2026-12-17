@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:05:07+01:00",
+    "updated":  "2026-12-17T18:05:45+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:05:07+01:00"
+                             "updated":  "2026-12-17T18:05:45+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:03:45Z"
+                               "updated":  "2026-12-17T17:05:44Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Felix",
-                        "since":  "2026-12-17T17:01:08Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-17T17:05:44Z"
                     },
                     {
                         "id":  "Danny",
@@ -158,9 +158,9 @@
                         "name":  "Felix",
                         "role":  "Frontend en visuals",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T66",
-                        "since":  "2026-12-17T17:01:08Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T17:05:44Z"
                     }
                 ],
     "pullRequests":  [
@@ -1339,6 +1339,16 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T18:05:48+01:00",
+                                  "who":  "Felix",
+                                  "text":  "T66"
+                              },
+                              {
+                                  "t":  "2026-12-17T18:05:48+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Felix"
+                              },
                               {
                                   "t":  "2026-12-17T18:03:29+01:00",
                                   "who":  "PR #43",
