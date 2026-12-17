@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:02:22+01:00",
+    "updated":  "2026-12-17T16:03:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:02:22+01:00"
+                             "updated":  "2026-12-17T16:03:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 4 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -114,7 +114,7 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "done column beside studios",
+                        "task":  "2 taken: done column beside studios; own API agent loop",
                         "since":  "2026-12-17T16:01:05+01:00"
                     },
                     {
@@ -498,6 +498,15 @@
                                  },
                                  {
                                      "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T18",
+                                     "what":  "Own API agent loop `Tools/AI/api_agent.py` (Messages API with tool use, worktree, budget cap, office desk, usage log) so tooling, docs and text-only tasks run on the API key instead of the plan (owner 2026-12-17: \"maximaliseer wel je gebruik van de api\")",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T1",
                                      "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
@@ -702,16 +711,6 @@
                                  ],
                  "jens":  [
                               {
-                                  "t":  "2026-12-17T15:48:32+01:00",
-                                  "who":  "Perry",
-                                  "text":  "Porter on PR 8"
-                              },
-                              {
-                                  "t":  "2026-12-17T15:48:32+01:00",
-                                  "who":  "Danny",
-                                  "text":  "T12"
-                              },
-                              {
                                   "t":  "2026-12-17T15:31:07+01:00",
                                   "who":  "Perry",
                                   "text":  "Porter on PR 8"
@@ -914,34 +913,14 @@
                                 "text":  "done column beside studios"
                             },
                             {
-                                "t":  "2026-12-17T15:58:10+01:00",
-                                "who":  "Smith",
-                                "text":  "Reply OK (API)"
-                            },
-                            {
                                 "t":  "2026-12-17T15:58:05+01:00",
                                 "who":  "Smith",
                                 "text":  "repo size check and FD-19"
                             },
                             {
-                                "t":  "2026-12-17T15:57:03+01:00",
-                                "who":  "Smith",
-                                "text":  "Smith: repository size check (E5.S3.T7) (API)"
-                            },
-                            {
-                                "t":  "2026-12-17T15:51:52+01:00",
-                                "who":  "Scout",
-                                "text":  "hook test, idle wait"
-                            },
-                            {
                                 "t":  "2026-12-17T15:50:08+01:00",
                                 "who":  "Smith",
                                 "text":  "FD-17 and FD-18 office fixes"
-                            },
-                            {
-                                "t":  "2026-12-17T15:47:55+01:00",
-                                "who":  "Scout",
-                                "text":  "fake test"
                             },
                             {
                                 "t":  "2026-12-17T15:47:31+01:00",
