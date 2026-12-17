@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:24:57+01:00",
+    "updated":  "2026-12-17T18:25:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:24:57+01:00"
+                             "updated":  "2026-12-17T18:25:36+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:24:08Z"
+                               "updated":  "2026-12-17T17:25:24Z"
                            }
               },
     "members":  [
@@ -123,7 +123,7 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "",
+                        "task":  "T05",
                         "since":  "2026-12-17T17:17:42Z"
                     },
                     {
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 46",
-                        "since":  "2026-12-17T17:23:52Z"
+                        "state":  "working",
+                        "task":  "T05",
+                        "since":  "2026-12-17T17:25:24Z"
                     },
                     {
                         "id":  "Jens",
@@ -1392,6 +1392,11 @@
                         ],
                  "jens":  [
                               {
+                                  "t":  "2026-12-17T18:25:40+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 46"
+                              },
+                              {
                                   "t":  "2026-12-17T18:24:19+01:00",
                                   "who":  "Tinus",
                                   "text":  "T51"
@@ -1715,11 +1720,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T18:24:37+01:00",
-                "callsToday":  122,
-                "tokensToday":  2838430,
-                "costToday":  3.3719,
+                "lastCall":  "2026-12-17T18:25:17+01:00",
+                "callsToday":  123,
+                "tokensToday":  2856205,
+                "costToday":  3.4393,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T18:25:17+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 46 review (retry)"
+                               },
                                {
                                    "t":  "2026-12-17T18:24:37+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1737,11 +1747,6 @@
                                },
                                {
                                    "t":  "2026-12-17T18:22:34+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:22:29+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-1 (loop)"
                                }
