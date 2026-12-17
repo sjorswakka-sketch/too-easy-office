@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:41:57+01:00",
+    "updated":  "2026-12-17T15:42:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:41:57+01:00"
+                             "updated":  "2026-12-17T15:42:36+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:37:07Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:24:44+01:00"
                     },
                     {
@@ -97,7 +97,7 @@
                         "group":  "workshop",
                         "state":  "working",
                         "task":  "objective marker sprite in the HUD",
-                        "since":  "2026-12-17T15:31:40+01:00"
+                        "since":  "2026-12-17T15:42:30+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -857,6 +857,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T15:42:23+01:00",
+                                "who":  "Tuner",
+                                "text":  "objective marker sprite in the HUD"
+                            },
                             {
                                 "t":  "2026-12-17T15:34:49+01:00",
                                 "who":  "Porter 3",
