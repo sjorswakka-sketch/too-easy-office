@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:28:10+01:00",
+    "updated":  "2026-12-17T16:28:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:28:10+01:00"
+                             "updated":  "2026-12-17T16:28:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:27:25Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -475,8 +475,8 @@
                                      "task":  "E5.S3.T5, T4 (first slice)",
                                      "what":  "Night crowd at 02:00 logged; destruction damage states, first slice (pulled in 2026-12-17, owner; no new district before the size check)",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 02:00 keeps 10 of 80 pedestrians; damage states with marks (9bfdbf4); follow-up in progress: night too bright (sky exposure) and soot too faint"
                                  },
                                  {
                                      "section":  "Head office (crew)",
