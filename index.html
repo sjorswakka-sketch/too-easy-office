@@ -239,7 +239,7 @@ header .grow{flex:1}
 (function(){
   var LABEL={working:["⌨","AAN HET WERK"],waiting:["⏳","WACHT"],idle:["○","NIET AAN HET WERK"],away:["⇥","AFWEZIG"]};
   /* freshness of a side, from its own `updated`: fresh up to UNSURE_MIN (heartbeat 10 min + slack), unsure up to DARK_MIN, then dark */
-  var UNSURE_MIN=12, DARK_MIN=30, STALE_MIN=DARK_MIN, failed=false, example=false, ONLINE=!!window.__online, firstTube=true, caps={};
+  var UNSURE_MIN=12, DARK_MIN=30, STALE_MIN=DARK_MIN, ONLINE_STALE_MIN=3, failed=false, example=false, ONLINE=!!window.__online, firstTube=true, caps={};
   var FLOORS=[
     {cls:"f-hq",title:"Hoofdkantoor",rooms:[["founder"],["hq"]]},
     {cls:"f-shop",title:"Werkplaats",rooms:[["workshop"]]},
@@ -423,8 +423,10 @@ header .grow{flex:1}
     if(isNaN(age)){u.textContent="Statustijd onleesbaar";s.className="on";s.textContent="Status is verouderd";return;}
     var ago=age<1?"zojuist":age<60?Math.floor(age)+" min geleden":Math.floor(age/60)+" u "+Math.floor(age%60)+" min geleden";
     u.textContent="Bijgewerkt "+pad(t.getHours())+":"+pad(t.getMinutes())+":"+pad(t.getSeconds())+" ("+ago+")";
-    s.className=(age>STALE_MIN||failed)?"on":"";
-    s.textContent=failed?"Statusbestand onleesbaar":"Status is verouderd (meer dan "+STALE_MIN+" min)";
+    /* Online the data is rewritten about once a minute: older than ONLINE_STALE_MIN means something is wrong, say so plainly. */
+    var lim=ONLINE?ONLINE_STALE_MIN:STALE_MIN;
+    s.className=(age>lim||failed)?"on":"";
+    s.textContent=failed?"Statusbestand onleesbaar":"Let op: deze gegevens zijn "+Math.floor(age)+" min oud (meer dan "+lim+" min), het kan nu anders zijn";
   }
 
   function buildDesk(m){
@@ -556,22 +558,33 @@ header .grow{flex:1}
   function swapIn(s,old,isExample){
     if(old&&old.parentNode)old.parentNode.removeChild(old); s.id="statusScript"; failed=false; example=isExample; render();
   }
-  var DATA_URL="https://raw.githubusercontent.com/sjorswakka-sketch/too-easy-office/data/status.json";
-  /* raw.githubusercontent caches 5 min and ignores the query string; the contents API caches 60 s and
-     answers a conditional request (ETag, sent by cache:"no-cache") with a free 304. Raw stays the fallback
-     (for example when the API's 60 requests per hour for one address run out). */
+  /* Online data, newest first: status.json on this Pages site, deployed by an Actions workflow on every write to
+     branch data (about once a minute). A query string makes the Pages CDN fetch it fresh, there is no request limit
+     and no token. Fallbacks when that copy is missing or older than ONLINE_STALE_MIN: the contents API (60 requests
+     per hour per address, so at most once per 5 min) and raw.githubusercontent (cached up to 5 min). The newest
+     `updated` wins; the header always shows how old the data is. */
+  var PAGES_URL="status.json";
   var API_URL="https://api.github.com/repos/sjorswakka-sketch/too-easy-office/contents/status.json?ref=data";
+  var DATA_URL="https://raw.githubusercontent.com/sjorswakka-sketch/too-easy-office/data/status.json";
+  var lastApi=0;
+  function getJson(url,opt){return fetch(url,opt).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){if(!d||!d.members)throw 0;return d;});}
+  function ageMin(d){var t=d&&new Date(d.updated).getTime();return t?(Date.now()-t)/60000:1e9;}
   function useData(d){
-    if(!d||!d.members)throw 0;
+    var cur=window.OFFICE_STATUS;
+    if(cur&&cur.members&&!example&&ageMin(cur)<ageMin(d))return;   /* never step back to an older copy */
     window.OFFICE_STATUS=d; failed=false; example=false; render();
   }
+  function fallback(){
+    var tries=[];
+    if(Date.now()-lastApi>5*60000){lastApi=Date.now();tries.push(getJson(API_URL,{cache:"no-cache",headers:{"Accept":"application/vnd.github.raw+json"}}).then(useData));}
+    tries.push(getJson(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(useData));
+    return Promise.all(tries.map(function(p){return p.then(function(){return 1;},function(){return 0;});}))
+      .then(function(ok){if(ok.indexOf(1)<0&&!(window.OFFICE_STATUS&&window.OFFICE_STATUS.members))failed=true;renderUpdated();});
+  }
   function reloadOnline(){
-    fetch(API_URL,{cache:"no-cache",headers:{"Accept":"application/vnd.github.raw+json"}})
-      .then(function(r){if(!r.ok)throw 0;return r.json();}).then(useData)
-      .catch(function(){
-        fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(useData)
-          .catch(function(){failed=true;renderUpdated();});
-      });
+    getJson(PAGES_URL+"?t="+Date.now(),{cache:"no-store"})
+      .then(function(d){useData(d);if(ageMin(d)>ONLINE_STALE_MIN)return fallback();})
+      .catch(fallback);
   }
   function reload(){
     if(ONLINE){reloadOnline();return;}
@@ -581,10 +594,10 @@ header .grow{flex:1}
     });
   }
   var first=document.querySelector('script[src^="status.js"]'); if(first)first.id="statusScript";
-  if(ONLINE){document.getElementById("note").textContent="online, ververst elke minuut";reload();}
+  if(ONLINE){document.getElementById("note").textContent="online, ververst elke 30 s";reload();}
   else if(window.__noStatus||!window.OFFICE_STATUS){reload();} else {render();}
   window.addEventListener('resize',function(){if(window.OFFICE_STATUS&&window.OFFICE_STATUS.members)render();});
-  tick(); setInterval(tick,1000); setInterval(reload,ONLINE?60000:5000);
+  tick(); setInterval(tick,1000); setInterval(reload,ONLINE?30000:5000);
 })();
 </script>
 </body>
