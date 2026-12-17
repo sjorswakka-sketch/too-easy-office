@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:53:05+01:00",
+    "updated":  "2026-12-17T14:53:50+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:53:05+01:00"
+                             "updated":  "2026-12-17T14:53:50+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:46:39Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T14:33:37+01:00"
                     },
                     {
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:52:43+01:00"
+                        "state":  "working",
+                        "task":  "Unreal Engine credit line",
+                        "since":  "2026-12-17T14:53:34+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -376,8 +376,8 @@
                                      "task":  "E3.S1.T3",
                                      "what":  "Punch, impact, collapse and debris cues, with simple generated placeholder sounds so the game is no longer silent (pulled in 2026-12-17)",
                                      "owner":  "Tuner",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 12 cues with generated sounds, 0.13 ms worst frame; not yet heard on a device"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -394,8 +394,8 @@
                                      "task":  "E6.S1.T6",
                                      "what":  "Unreal Engine credit line in the game and the release notes (Sjors\u0027 go 2026-12-17)",
                                      "owner":  "Tuner",
-                                     "status":  "todo",
-                                     "note":  "after E3.S1.T3"
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
