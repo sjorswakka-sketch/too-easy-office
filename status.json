@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:57:40+01:00",
+    "updated":  "2026-12-17T15:58:24+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:57:40+01:00"
+                             "updated":  "2026-12-17T15:58:24+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:57:15Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -114,8 +114,8 @@
                         "role":  "Tools en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "repo size check and FD-19",
-                        "since":  "2026-12-17T15:57:16+01:00"
+                        "task":  "Reply OK (API)",
+                        "since":  "2026-12-17T15:58:22+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -895,6 +895,16 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-17T15:58:10+01:00",
+                                "who":  "Smith",
+                                "text":  "Reply OK (API)"
+                            },
+                            {
+                                "t":  "2026-12-17T15:58:05+01:00",
+                                "who":  "Smith",
+                                "text":  "repo size check and FD-19"
+                            },
+                            {
                                 "t":  "2026-12-17T15:57:03+01:00",
                                 "who":  "Smith",
                                 "text":  "Smith: repository size check (E5.S3.T7) (API)"
@@ -1348,11 +1358,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T15:57:39+01:00",
-                "callsToday":  12,
+                "lastCall":  "2026-12-17T15:58:10+01:00",
+                "callsToday":  13,
                 "tokensToday":  36448,
                 "costToday":  0.5191,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T15:58:10+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-2"
+                               },
                                {
                                    "t":  "2026-12-17T15:57:39+01:00",
                                    "model":  "claude-haiku-5-5",
@@ -1372,11 +1387,6 @@
                                    "t":  "2026-12-17T15:34:09+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "sprite: money"
-                               },
-                               {
-                                   "t":  "2026-12-17T15:33:33+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "sprite: agenda"
                                }
                            ],
                 "agents":  [
