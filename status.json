@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:40:07+01:00",
+    "updated":  "2026-12-17T17:40:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:40:07+01:00"
+                             "updated":  "2026-12-17T17:40:52+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:39:48Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T17:39:59+01:00"
+                        "since":  "2026-12-17T17:40:52+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -666,6 +666,33 @@
                                      "owner":  "Tinus (Teamleider)",
                                      "status":  "todo",
                                      "note":  "part one done 2026-12-17 (pull request #34, 0 errors); part two in progress: first the new title \"Home by Six\", then registers, Hollow Fleet, unsearched names"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S1",
+                                     "task":  "T48",
+                                     "what":  "Reference board for the chosen look (more realistic): buildings, streets, light, colour (research)",
+                                     "owner":  "Felix (Visuals)",
+                                     "status":  "todo",
+                                     "note":  "after T66 step 1"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S1",
+                                     "task":  "T49",
+                                     "what":  "Reference sheets: city, buildings and street furniture, realistic (research)",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E3.S1",
+                                     "task":  "T52",
+                                     "what":  "Reference list: sound and interface, from the sound design and the chosen music (research)",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  "after T49"
                                  },
                                  {
                                      "section":  "Others",
