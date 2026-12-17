@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:46:31+01:00",
+    "updated":  "2026-12-17T15:47:08+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:46:31+01:00"
+                             "updated":  "2026-12-17T15:47:08+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:37:07Z"
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T15:34:33+01:00"
+                        "state":  "working",
+                        "task":  "FD-17 and FD-18 office fixes",
+                        "since":  "2026-12-17T15:46:59+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -441,6 +441,15 @@
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "done",
                                      "note":  "2026-12-17: sprite system, marker 2x with edge pointing, five icons; kept for now (owner"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T16",
+                                     "what":  "FD-18: office sprint board shows the current sprint only (not the prepared sprint 2 section), statuses right; FD-17: a desk stays working after TaskStop (both pulled into sprint 1, same files)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
