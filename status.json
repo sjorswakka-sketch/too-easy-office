@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:16:12+01:00",
+    "updated":  "2026-12-17T18:16:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:16:12+01:00"
+                             "updated":  "2026-12-17T18:16:52+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:15:45Z"
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "combined check after Danny merge",
-                        "since":  "2026-12-17T18:10:09+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T18:16:41+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -678,8 +678,8 @@
                                      "task":  "T69",
                                      "what":  "Menus, settings and accessibility: design and wireframes",
                                      "owner":  "Felix (Frontend en visuals)",
-                                     "status":  "todo",
-                                     "note":  "in review: pull request #45 (Porter 2)"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: #45 merged, 0 errors"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -750,8 +750,8 @@
                                      "task":  "E3.S2.T1",
                                      "what":  "Pick the accessibility items from T69",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "blocked",
-                                     "note":  "on T69"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: all as Felix recommends; seen tips stay seen"
                                  },
                                  {
                                      "section":  "Others",
@@ -1084,6 +1084,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T18:16:41+01:00",
+                                "who":  "Porter 1",
+                                "text":  "combined check after Danny merge"
+                            },
                             {
                                 "t":  "2026-12-17T18:15:45+01:00",
                                 "who":  "Porter 2",
