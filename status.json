@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T15:55:09+01:00",
+    "updated":  "2026-12-17T15:55:45+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T15:55:09+01:00"
+                             "updated":  "2026-12-17T15:55:45+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T14:47:10Z"
@@ -453,12 +453,48 @@
                                  },
                                  {
                                      "section":  "Head office (crew)",
+                                     "story":  "E2.S2",
+                                     "task":  "E2.S2.T4, T1, T3",
+                                     "what":  "Hero without stand-ins: buzz cut shows hair, eye colour changes the eyes, beards work or leave the creator (pulled in 2026-12-17, owner)",
+                                     "owner":  "Tailor (Visuals)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S3",
+                                     "task":  "E3.S3.T1, T2",
+                                     "what":  "Save and continue: new game resets the story and keeps settings, continue restores state (by console command until the menu of E3.S2.T2 exists); a restart in the epilogue stays there (pulled in 2026-12-17, owner)",
+                                     "owner":  "Scribe (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S3",
+                                     "task":  "E5.S3.T5, T4 (first slice)",
+                                     "what":  "Night crowd at 02:00 logged; destruction damage states, first slice (pulled in 2026-12-17, owner; no new district before the size check)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S3",
+                                     "task":  "E5.S3.T7",
+                                     "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS)",
+                                     "owner":  "Smith (Tools en build)",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T1",
                                      "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
                                      "owner":  "Sjors (Founder)",
                                      "status":  "todo",
-                                     "note":  "when he has time"
+                                     "note":  "this weekend"
                                  },
                                  {
                                      "section":  "Head office (crew)",
