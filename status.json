@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T21:02:26+01:00",
+    "updated":  "2026-12-17T21:03:01+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:02:26+01:00"
+                             "updated":  "2026-12-17T21:03:01+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T19:52:47Z"
+                               "updated":  "2026-12-17T20:02:52Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T21:01:58+01:00"
+                        "since":  "2026-12-17T21:02:31+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -1933,11 +1933,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T20:46:53+01:00",
-                "callsToday":  152,
-                "tokensToday":  3269649,
-                "costToday":  4.0077,
+                "lastCall":  "2026-12-17T21:02:30+01:00",
+                "callsToday":  153,
+                "tokensToday":  3276069,
+                "costToday":  4.053,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T21:02:30+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Mason: realistic pass devlog and role notes"
+                               },
                                {
                                    "t":  "2026-12-17T20:46:53+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1957,11 +1962,6 @@
                                    "t":  "2026-12-17T19:34:22+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Porter 3: PR 46 re-review"
-                               },
-                               {
-                                   "t":  "2026-12-17T18:59:43+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Scribe: E05 end lines"
                                }
                            ],
                 "agents":  [
