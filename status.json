@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:17:04+01:00",
+    "updated":  "2026-12-17T14:18:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:17:04+01:00"
+                             "updated":  "2026-12-17T14:18:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:16:25Z"
@@ -24,7 +24,7 @@
                         "role":  "Coördinator",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-17T13:50:30+01:00"
                     },
                     {
@@ -104,18 +104,18 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:16:45+01:00"
+                        "state":  "working",
+                        "task":  "fix M04Stands timing",
+                        "since":  "2026-12-17T14:17:36+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:10:37+01:00"
+                        "state":  "working",
+                        "task":  "2 taken: fresh package for playtest; fix the office QA bugs",
+                        "since":  "2026-12-17T14:17:36+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -187,8 +187,8 @@
                                      "task":  "E1.S2.T1",
                                      "what":  "Rebuttal and Vorrak no longer walk through facades",
                                      "owner":  "Scribe",
-                                     "status":  "todo",
-                                     "note":  "review done, merge in today\u0027s combined round: they slide along facades (`M07Strikes`, `M02Walk`)"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): they slide along facades (`M07Strikes`, `M02Walk`"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -196,8 +196,8 @@
                                      "task":  "E1.S2.T4",
                                      "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
                                      "owner":  "Mason",
-                                     "status":  "todo",
-                                     "note":  "review done, in today\u0027s combined round: cause = Chaos collision damage from heavy threat rubble shoved by traffic; 40 of 40 Roam clean"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): cause = Chaos collision damage from heavy threat rubble shoved by traffic; 40 of 40 Roam clean"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -214,8 +214,8 @@
                                      "task":  "E1.S2.T3",
                                      "what":  "Implement that choice: Rebuttal strikes a standing hero less often (about every 8 s instead of 3 s)",
                                      "owner":  "Scribe",
-                                     "status":  "todo",
-                                     "note":  "review done, merge in today\u0027s combined round: 8 s standing, 3 s fighting"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): 8 s standing, 3 s fighting"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -223,8 +223,8 @@
                                      "task":  "E1.S2.T6",
                                      "what":  "A grown Rebuttal (each absorbed punch makes him bigger) still overlaps facades by up to about 8 m: scale the clearance with his size, or squeeze him",
                                      "owner":  "Scribe",
-                                     "status":  "todo",
-                                     "note":  "review done, merge in today\u0027s combined round: gap 0 cm at every scale up to 1.52 (squeeze to 0.48)"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): gap 0 cm at every scale up to 1.52 (squeeze to 0.48"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -259,8 +259,8 @@
                                      "task":  "E3.S1.T2",
                                      "what":  "`TEAudio` layer with one master volume and placeholder cues",
                                      "owner":  "Tuner",
-                                     "status":  "todo",
-                                     "note":  "review done, merge in today\u0027s combined round: `M01Audio` cue lines, master mute, 0.08 ms for 8 cues"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): `M01Audio` cue lines, master mute, 0.08 ms for 8 cues"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -313,6 +313,33 @@
                                      "task":  "E7.S1.T11",
                                      "what":  "Independent QA pass on the live office after the sweep; bugs back to Smith",
                                      "owner":  "Scout",
+                                     "status":  "done",
+                                     "note":  "2026-12-17: 7 bugs (2 medium, 5 low), data and animation pass; fixes to Smith"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T12",
+                                     "what":  "Fix the 7 bugs from Scout\u0027s office QA (`Docs/PLAYTEST_OFFICE_2026-12-17.md`)",
+                                     "owner":  "Smith",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S4",
+                                     "task":  "E3.S4.T4",
+                                     "what":  "Fresh package from today\u0027s main and the first playtest pre-release on GitHub",
+                                     "owner":  "Smith, Foreman",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T13",
+                                     "what":  "`M04Stands`: move the screenshot after the punch (it eats the 1.2 s hold); note the `M04Arena` walk-in flake (stopped 3666 cm from Brask, radius 3600)",
+                                     "owner":  "Scout",
                                      "status":  "in progress",
                                      "note":  ""
                                  },
@@ -349,8 +376,8 @@
                                      "task":  "T71",
                                      "what":  "M04 arena stands count as protected",
                                      "owner":  "Danny",
-                                     "status":  "todo",
-                                     "note":  "review done (pull request #36, 0 errors), in today\u0027s combined round"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (pull request #36 merged, 0 errors"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -358,8 +385,8 @@
                                      "task":  "T70",
                                      "what":  "M01 counts damage until its result shows",
                                      "owner":  "Danny",
-                                     "status":  "todo",
-                                     "note":  "review done (pull request #35, 0 errors), in today\u0027s combined round"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (pull request #35 merged, 0 errors"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -367,8 +394,8 @@
                                      "task":  "T67",
                                      "what":  "Clock and day survive a restart",
                                      "owner":  "Danny",
-                                     "status":  "todo",
-                                     "note":  "review done (pull request #37, 0 errors), in today\u0027s combined round"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (pull request #37 merged, 0 errors"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -421,8 +448,8 @@
                                      "task":  "E1.S3.T1",
                                      "what":  "Wire the three new line keys from T65 into C++: `S01_END_LATE_HERO_03` (`TESideMission01.cpp`, Late ending), `S02_CONFRONT_SOLDIER_03` and `S02_CONFRONT_MONSTER_04` (`TESideMission02.cpp`)",
                                      "owner":  "Scribe",
-                                     "status":  "todo",
-                                     "note":  "review done, merge in today\u0027s combined round: all three lines logged (`S01Late`, `S02Talk`)"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (merged in the combined round): all three lines logged (`S01Late`, `S02Talk`"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
