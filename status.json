@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:58:09+01:00",
+    "updated":  "2026-12-17T12:59:24+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:58:09+01:00"
+                             "updated":  "2026-12-17T12:59:24+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:58:01Z"
+                               "updated":  "2026-12-17T11:58:24Z"
                            }
               },
     "members":  [
@@ -96,7 +96,7 @@
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "office detects resumed agents",
+                        "task":  "2x: office detects resumed agents; top-down office, richer detail",
                         "since":  "2026-12-17T12:50:33+01:00"
                     },
                     {
@@ -104,18 +104,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T11:58:01Z"
+                        "state":  "waiting",
+                        "task":  "Danny",
+                        "since":  "2026-12-17T11:58:24Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:54:22Z"
+                        "state":  "working",
+                        "task":  "T71",
+                        "since":  "2026-12-17T11:58:24Z"
                     },
                     {
                         "id":  "Perry",
