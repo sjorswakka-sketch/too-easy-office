@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:21:42+01:00",
+    "updated":  "2026-12-17T13:22:57+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:21:42+01:00"
+                             "updated":  "2026-12-17T13:22:57+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:18:16Z"
@@ -23,18 +23,18 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "3 crew member(s) to finish",
-                        "since":  "2026-12-17T13:20:29+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T13:22:49+01:00"
                     },
                     {
                         "id":  "Porter",
                         "name":  "Porter",
                         "role":  "Test en merget",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "PR 35 (T70 M01 damage)",
-                        "since":  "2026-12-17T12:55:45+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:22:57+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -95,9 +95,9 @@
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "top-down office, richer detail",
-                        "since":  "2026-12-17T12:50:33+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T13:21:59+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -291,8 +291,8 @@
                                      "task":  "E7.S1.T9",
                                      "what":  "Office view in an isometric pixel-art style: a station per person, walking and working animations, side panel with tasks, agent details and activity log (owner\u0027s request with a style reference)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  "owner\u0027s request 2026-12-17"
+                                     "status":  "done",
+                                     "note":  "2026-12-17: top-down style with richer detail and activity icons (owner preferred it over isometric"
                                  },
                                  {
                                      "section":  "Head office (crew)",
