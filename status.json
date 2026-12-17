@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T14:34:21+01:00",
+    "updated":  "2026-12-17T14:34:57+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T14:34:21+01:00"
+                             "updated":  "2026-12-17T14:34:57+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T13:26:28Z"
@@ -77,27 +77,27 @@
                         "name":  "Mason",
                         "role":  "Wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:44:15+01:00"
+                        "state":  "working",
+                        "task":  "traffic out of threat rubble",
+                        "since":  "2026-12-17T14:34:32+01:00"
                     },
                     {
                         "id":  "Scribe",
                         "name":  "Scribe",
                         "role":  "Missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T13:20:14+01:00"
+                        "state":  "working",
+                        "task":  "S02 soldier lines cut off",
+                        "since":  "2026-12-17T14:34:32+01:00"
                     },
                     {
                         "id":  "Tuner",
                         "name":  "Tuner",
                         "role":  "Spelgevoel en interface",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:49:15+01:00"
+                        "state":  "working",
+                        "task":  "punch and collapse sound cues",
+                        "since":  "2026-12-17T14:34:33+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T14:31:07+01:00"
+                        "state":  "working",
+                        "task":  "third-party licence list",
+                        "since":  "2026-12-17T14:34:32+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -342,6 +342,51 @@
                                      "owner":  "Scout",
                                      "status":  "done",
                                      "note":  "2026-12-17: M04Stands Clean B with the protected stand damaged; M04Arena 3 of 3"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T7",
+                                     "what":  "S02: Dessik\u0027s confront lines no longer cut off the soldier lines (pulled in 2026-12-17)",
+                                     "owner":  "Scribe",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T8",
+                                     "what":  "Traffic keeps out of a defeated threat\u0027s rubble (pulled in 2026-12-17)",
+                                     "owner":  "Mason",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T9",
+                                     "what":  "Prove collision damage still works on a punched building (pulled in 2026-12-17)",
+                                     "owner":  "Mason",
+                                     "status":  "todo",
+                                     "note":  "after E1.S2.T8, same agent"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E3.S1",
+                                     "task":  "E3.S1.T3",
+                                     "what":  "Punch, impact, collapse and debris cues, with simple generated placeholder sounds so the game is no longer silent (pulled in 2026-12-17)",
+                                     "owner":  "Tuner",
+                                     "status":  "in progress",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T2",
+                                     "what":  "`Docs/THIRD_PARTY.md`: every third-party asset with its licence (pulled in 2026-12-17)",
+                                     "owner":  "Smith",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
