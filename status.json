@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:21:59+01:00",
+    "updated":  "2026-12-17T17:22:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:21:59+01:00"
+                             "updated":  "2026-12-17T17:22:40+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -1449,35 +1449,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T17:13:23+01:00",
-                "callsToday":  75,
-                "tokensToday":  1297278,
-                "costToday":  2.5446,
+                "lastCall":  "2026-12-17T17:22:43+01:00",
+                "callsToday":  82,
+                "tokensToday":  1432356,
+                "costToday":  2.7064,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T17:13:23+01:00",
+                                   "t":  "2026-12-17T17:22:43+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Scout: devlog FD-20 follow-up"
+                                   "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:11:16+01:00",
+                                   "t":  "2026-12-17T17:22:26+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-2 (loop)"
+                                   "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:11:10+01:00",
+                                   "t":  "2026-12-17T17:22:20+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-2 (loop)"
+                                   "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:11:09+01:00",
+                                   "t":  "2026-12-17T17:22:14+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-2 (loop)"
+                                   "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:11:08+01:00",
+                                   "t":  "2026-12-17T17:22:07+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-2 (loop)"
+                                   "label":  "agent Tailor-1 (loop)"
                                }
                            ],
                 "agents":  [
