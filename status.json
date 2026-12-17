@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T20:52:14+01:00",
+    "updated":  "2026-12-17T20:52:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:52:14+01:00"
+                             "updated":  "2026-12-17T20:52:59+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T19:45:51Z"
+                               "updated":  "2026-12-17T19:52:47Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T20:42:27+01:00"
+                        "since":  "2026-12-17T20:52:59+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T20:42:01+01:00"
+                        "state":  "working",
+                        "task":  "live Blender showroom",
+                        "since":  "2026-12-17T20:52:52+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -124,7 +124,7 @@
                         "group":  "branch",
                         "state":  "waiting",
                         "task":  "Felix",
-                        "since":  "2026-12-17T19:25:29Z"
+                        "since":  "2026-12-17T19:52:31Z"
                     },
                     {
                         "id":  "Danny",
