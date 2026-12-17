@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:43:39+01:00",
+    "updated":  "2026-12-17T18:44:21+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:43:39+01:00"
+                             "updated":  "2026-12-17T18:44:21+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:43:38+01:00"
+                        "since":  "2026-12-17T18:44:21+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -115,7 +115,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T18:43:38+01:00"
+                        "since":  "2026-12-17T18:44:20+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -566,8 +566,8 @@
                                      "task":  "E6.S1.T7",
                                      "what":  "Licence text (`LICENCE.txt`) in every playtest build (Sjors\u0027 go after T72)",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (0dd87fa; dry run"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -575,8 +575,8 @@
                                      "task":  "E6.S1.T8",
                                      "what":  "Unreal EULA and font licence copied into `Docs/Licences/`, version checked against the 10 December update (Sjors\u0027 go)",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17 as far as possible: font licence (Roboto, Apache 2.0) in `Docs/Licences/`; the 5.9 install ships no EULA file, so there is nothing to compare; the online EULA (update 23) was read by Tinus in T72 and is linked with date in `Docs/Licences/README.txt` (our fetch got HTTP 403"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -584,8 +584,8 @@
                                      "task":  "E6.S1.T9",
                                      "what":  "Fab rules for collaborators in `TEAM.md` (Sjors\u0027 go)",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (0dd87fa"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -1201,6 +1201,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T18:44:20+01:00",
+                                "who":  "Smith",
+                                "text":  "Fetch Unreal EULA version info"
+                            },
                             {
                                 "t":  "2026-12-17T18:43:38+01:00",
                                 "who":  "Smith",
