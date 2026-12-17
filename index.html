@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Too Easy: het kantoor</title>
+<style>
+:root{
+  --bg:#080b1c; --panel:#121833; --ink:#eef1ff; --muted:#a9b3dd; --line:#33407a;
+  --ok:#6dffb0; --wait:#ffd36b; --off:#9aa3c7; --warn:#c0323f; --glow:#5fe0ff;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.35 system-ui,"Segoe UI",Arial,sans-serif;min-height:100vh;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 100% 330px,#8a6cff 0 60px,#5a46c8 61px 80px,rgba(90,70,200,0) 82px),
+    radial-gradient(1.4px 1.4px at 23px 31px,#fff,transparent),
+    radial-gradient(1px 1px at 71px 97px,#cfe6ff,transparent),
+    radial-gradient(1.6px 1.6px at 133px 52px,#fff,transparent),
+    radial-gradient(1px 1px at 167px 141px,#ffe9c8,transparent),
+    radial-gradient(1.2px 1.2px at 41px 163px,#cfe6ff,transparent),
+    linear-gradient(180deg,#0a0e26,#090b1b 60%,#06081a);
+  background-size:auto,180px 190px,180px 190px,180px 190px,180px 190px,180px 190px,auto}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:10px 20px;background:rgba(18,24,51,.92);border-bottom:1px solid var(--glow)}
+header h1{margin:0;font-size:20px;letter-spacing:.04em}
+header .grow{flex:1}
+.stat{font-weight:600}.stat b{font-size:20px}
+#clock{font-variant-numeric:tabular-nums;font-size:20px;font-weight:600}
+#updated{color:var(--muted)}
+#stale{display:none;background:var(--warn);color:#fff;padding:3px 10px;border-radius:4px;font-weight:700}
+#stale.on{display:inline-block}
+#machine{display:flex;flex-wrap:wrap;gap:8px;max-width:1240px;margin:12px auto 0;padding:0 20px;list-style:none}
+#machine li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px}
+#machine .yes{color:var(--ok);font-weight:700}#machine .no{color:var(--muted)}
+#machine .t{color:var(--muted)}
+#legend{max-width:1240px;margin:8px auto 0;padding:0 20px;color:var(--muted);font-size:12px}
+
+/* Sprintbord: panel right under the top bar */
+#sprint{margin:10px 20px 0;background:rgba(18,24,51,.92);border:1px solid var(--line);border-radius:8px;padding:6px 14px 10px}
+#sprint[hidden]{display:none}
+#sprint summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+#sprint summary::-webkit-details-marker{display:none}
+#sprint summary:before{content:"\25BE ";color:var(--glow)}
+#sprint:not([open]) summary:before{content:"\25B8 "}
+#sprint .sp-meta{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin:6px 0;color:var(--muted)}
+#sprint .sp-goal{color:var(--ink);flex:1 1 420px}
+#sprint .sp-bar{height:12px;border-radius:6px;background:#0b0f2a;border:1px solid var(--line);overflow:hidden;margin:4px 0 8px}
+#sprint .sp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2ec4b6,var(--ok))}
+#sprint .sp-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#sprint .sp-col{background:#0b0f2a;border:1px solid var(--line);border-radius:6px;padding:4px 6px;max-height:210px;overflow:auto}
+#sprint .sp-col h3{margin:2px 0 4px;font-size:13px;letter-spacing:.04em;color:var(--glow)}
+#sprint .sp-col.s-blocked h3{color:#ff8a8a}#sprint .sp-col.s-done h3{color:var(--ok)}#sprint .sp-col.s-prog h3{color:var(--wait)}
+#sprint .sp-card{font-size:12px;line-height:1.25;padding:3px 5px;margin-bottom:3px;border-left:3px solid var(--line);background:#141a3c;border-radius:3px}
+#sprint .sp-card b{color:#fff}#sprint .sp-card em{color:var(--muted);font-style:normal}
+@media (max-width:900px){#sprint .sp-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* the campus: three separate buildings on one night ground (wizard tower, forge hall, branch outpost) */
+:root{--dw:144px}
+.campus{max-width:1260px;margin:22px auto 0;padding:0 10px;display:flex;align-items:flex-end;justify-content:center}
+.ground{max-width:1260px;margin:0 auto 30px;height:18px;background:linear-gradient(180deg,#1b2350,#0c1030);border-top:2px solid #3a4aa0;box-shadow:0 0 18px rgba(95,224,255,.12)}
+.bld{position:relative;flex:none}
+.bld:after{content:"";display:block;height:13px;background:linear-gradient(180deg,#2a3270,#161c44);border-top:3px solid #5a6bb5}
+.b-shop{width:calc(var(--dw)*3 + 16px);margin-right:24px;padding-top:44px}
+.b-hq{width:calc(var(--dw)*2 + 56px)}
+.b-branch{width:calc(var(--dw)*2 + 16px)}
+.bld.dim>*:not(.slot){opacity:.45}
+/* Los: a separate person outside every building (Naceur now, Chiel later), own small hut */
+.solo{max-width:1260px;margin:18px auto 0;padding:0 10px;display:flex;justify-content:center}
+.b-solo{width:calc(var(--dw) + 16px)}
+.f-solo{background:linear-gradient(180deg,#3a3a2a,#2b2b20);border-color:#c9b36a;box-shadow:0 0 14px rgba(201,179,106,.3)}
+/* Hoofdkantoor: tall tower with a lit crown and the sign */
+.orb{width:14px;height:14px;border-radius:50%;margin:0 auto -8px;position:relative;z-index:1;background:radial-gradient(circle,#fff,#5fe0ff 60%);box-shadow:0 0 14px #5fe0ff;animation:holo 5s ease-in-out infinite}
+.spire{width:50px;height:58px;margin:0 auto;background:linear-gradient(180deg,#a592ff,#4a3d9a);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.crown{width:80%;margin:0 auto;background:linear-gradient(180deg,#43357e,#2a2260);border:3px solid #7f6cf0;border-bottom:0;border-radius:16px 16px 0 0;padding:12px 0 10px;box-shadow:0 0 22px rgba(127,108,240,.4)}
+.sign{width:200px;margin:0 auto;text-align:center;background:#1a1450;color:#f2fdff;font-weight:700;font-size:22px;letter-spacing:.08em;padding:8px 0;border-radius:10px;border:2px solid var(--glow);box-shadow:0 0 14px rgba(95,224,255,.55)}
+.ledge{height:16px;background:linear-gradient(180deg,#4a3d9a,#2a2260);border-top:2px solid #7f6cf0}
+/* Werkplaats: low forge hall, sawtooth roof, glowing chimneys */
+.chim{position:absolute;top:0;width:26px;height:60px;background:linear-gradient(90deg,#4a3a40,#2a2026);border:2px solid #8a4a2a}
+.chim:after{content:"";position:absolute;left:-4px;right:-4px;top:-7px;height:8px;background:#ff8a3a;border-radius:3px;box-shadow:0 0 14px #ff8a3a;animation:holo 4s ease-in-out infinite}
+.roof-shop{position:relative;height:34px;background:linear-gradient(180deg,#7a432c,#3b2430);clip-path:polygon(0 100%,0 0,25% 100%,25% 0,50% 100%,50% 0,75% 100%,75% 0,100% 100%)}
+/* Vestiging Jens: small outpost with a dish, own sign */
+.sign.small{width:max-content;margin:0 0 8px 14px;font-size:15px;letter-spacing:.04em;padding:5px 12px;border-radius:6px;background:#0f3038;border-color:#2ec4b6;box-shadow:0 0 12px rgba(46,196,182,.6)}
+.roof-branch{height:16px;position:relative;background:linear-gradient(180deg,#2a7a80,#1a4650);border-top:3px solid #5fe0ff}
+.roof-branch:before{content:"";position:absolute;right:34px;bottom:100%;width:2px;height:26px;background:#9fe8f0}
+.roof-branch:after{content:"";position:absolute;right:27px;bottom:calc(100% + 22px);width:16px;height:16px;border-radius:50%;border:2px solid #5fe0ff;background:rgba(95,224,255,.25);box-shadow:0 0 8px #5fe0ff}
+.floor{position:relative;padding:40px 4px 8px;display:flex;flex-wrap:wrap;align-content:flex-start;color:#eef1ff;border:4px solid transparent;border-top:0}
+.floor h2{position:absolute;left:10px;top:8px;margin:0;font-size:21px;font-weight:700;letter-spacing:.03em;color:#f4efff;z-index:2}
+.f-hq{background:linear-gradient(180deg,#2f2766,#262057);border-color:#7f6cf0;padding-right:44px;box-shadow:0 0 22px rgba(127,108,240,.35)}
+.f-shop{background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 24px),linear-gradient(180deg,#3d2b34,#2b1f2b);border-color:#b5602e;box-shadow:0 0 22px rgba(255,138,58,.25)}
+.f-branch{background:linear-gradient(180deg,#1a4650,#163b45);border-color:#2ec4b6;box-shadow:0 0 18px rgba(46,196,182,.3)}
+.room{display:flex;flex-wrap:wrap;align-items:flex-start;position:relative;flex:0 0 100%}
+.room.founder{justify-content:center;background:linear-gradient(180deg,#43357e,#382c6e);border-bottom:4px solid #d9a82c;margin-bottom:4px}
+.deco{position:absolute;z-index:1}
+.lift{position:absolute;right:4px;top:40px;bottom:8px;width:34px;background:linear-gradient(90deg,#0b1430,rgba(95,224,255,.28) 50%,#0b1430);border-left:3px solid #2e9fcf;border-right:3px solid #2e9fcf;z-index:2}
+.lift .car{position:absolute;left:2px;right:2px;height:56px;border-radius:14px;background:radial-gradient(circle at 50% 50%,#eaffff,#7fe9ff 60%,#2ea8d8);border:2px solid #d6faff;box-shadow:0 0 14px #5fe0ff;transition:top 1.6s ease}
+.lift .car:after{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:2px;background:#1b5d80;transform:translateX(-50%)}
+
+.desk{width:var(--dw);flex:0 0 var(--dw);text-align:center;position:relative}
+.desk svg{display:block;width:100%;height:auto}
+.strip{margin:2px 6px 0;background:#0d1226;border:2px solid transparent;border-radius:8px;padding:3px 6px;min-height:3.1em;font-size:12.5px;color:#eef1ff;overflow-wrap:anywhere}
+.strip b{display:block;font-size:12px;letter-spacing:.04em}
+.working .strip{border-color:#4be08f}.working .strip b{color:#6dffb0}
+.waiting .strip{border-color:#ffc247;border-style:dashed}.waiting .strip b{color:#ffd36b}
+.idle .strip,.away .strip{color:#9aa3c7;background:#151a33}.idle .strip b,.away .strip b{color:#9aa3c7}
+.away .strip{border-style:dotted;border-color:#6a739c}
+
+.floor .nolink{display:none;flex:0 0 100%;margin:0 2px 6px;position:relative;z-index:5;background:#c0323f;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:6px}
+.floor.dim:after{content:"";position:absolute;inset:0;background:rgba(4,6,16,.66);z-index:3;pointer-events:none}
+.floor.dim .nolink,.floor.unsure .nolink{display:block}
+.floor.unsure .nolink{background:#8a5a14;border:1px solid #ffc247}
+.desk.unknown .show-absent{display:block}
+.unknown .sv-plate{fill:#171c36;stroke:#3a4162}.unknown .sv-pn,.unknown .sv-pr{fill:#c4cbea}
+.unknown .sv-scr{fill:#070a14;stroke:#3a4162;stroke-dasharray:4 3}
+.unknown .strip{color:#c4cbea;background:#151a33;border-color:#6a739c;border-style:dotted}.unknown .strip b{color:#ffc247}
+.unknown .sv-lamp{fill:#5a6288}
+.unknown .sv-chair{opacity:.5}
+.floor.dim .show-lit,.floor.dim .show-working .ico{display:none}
+.floor.dim .show-waiting{display:none}
+.floor.dim .sv-scr{fill:#070a14;stroke:#3a4162;stroke-dasharray:4 3}
+.floor.dim .sv-glow,.floor.dim .sv-halo{opacity:0;animation:none}
+.tube{width:120px;height:74px;flex:none;position:relative;margin-bottom:13px}
+.tube .track{position:absolute;left:0;right:0;top:26px;height:28px;border-radius:14px;background:linear-gradient(180deg,#0b1430,#143a5a 50%,#0b1430);border:2px solid #5fe0ff;box-shadow:0 0 12px rgba(95,224,255,.6)}
+.tube .st{position:absolute;top:2px;font-size:11px;font-weight:700;color:#e4eaff}
+.tube .st.a{left:2px}.tube .st.b{right:2px}
+.cap{position:absolute;width:28px;height:28px;border-radius:14px;font-size:10px;font-weight:800;line-height:24px;text-align:center;color:#2b1b00;border:2px solid #fff3c4;background:radial-gradient(circle at 40% 35%,#fff0b0,#ffc247);box-shadow:0 0 10px #ffc247;transition:top 1.8s ease-in-out,left 1.8s ease-in-out;z-index:2}
+.tube.h .cap{top:26px}
+.cap.back{background:radial-gradient(circle at 40% 35%,#ffd0c4,#ff7a68);border-color:#ffe3dc;box-shadow:0 0 10px #ff7a68;color:#3a0c06}
+.cap.back:after{content:"\21BA";position:absolute;right:-3px;top:-8px;font-size:11px;color:#ffb0a4}
+#note{display:none;background:#ffd36b;color:#2b2622;padding:3px 10px;border-radius:4px;font-weight:700}
+#note.on{display:inline-block}
+/* svg parts */
+.show-working,.show-waiting,.show-idle,.show-away,.show-present,.show-absent,.show-lit{display:none}
+.working .show-working,.waiting .show-waiting,.idle .show-idle,.away .show-away,
+.working .show-present,.waiting .show-present,.idle .show-absent,.away .show-absent,
+.working .show-lit,.waiting .show-lit{display:block}
+.sv-wood{fill:#4a5694}.sv-wood2{fill:#39437a}
+.sv-plate{fill:#0d1226;stroke:#6a7cc8;stroke-width:1.5}
+.sv-pn{font:700 23px system-ui,Arial,sans-serif;fill:#f4f6ff;text-anchor:middle}
+.sv-pr{font:500 15px system-ui,Arial,sans-serif;fill:#bfc9f2;text-anchor:middle}
+.idle .sv-plate,.away .sv-plate{fill:#171c36;stroke:#3a4162}
+.idle .sv-pn,.idle .sv-pr,.away .sv-pn,.away .sv-pr{fill:#9aa3c7}
+.sv-mon{fill:#2a3366;stroke:#5fe0ff;stroke-width:1}
+.sv-scr{fill:rgba(70,200,255,.16);stroke:#5fe0ff;stroke-width:1.6}
+.idle .sv-scr,.away .sv-scr{fill:#070a14;stroke:#3a4162;stroke-dasharray:4 3}
+.sv-chair{fill:#5b4396;stroke:#33266b;stroke-width:2}
+.sv-lamp{fill:#5a6288;stroke:#c8d2ff;stroke-width:1.2;stroke-linejoin:round}
+.working .sv-lamp{fill:#4dff9a}.waiting .sv-lamp{fill:#ffc247}
+.sv-glow{opacity:0}.working .sv-glow{opacity:.45;fill:#4dff9a}.waiting .sv-glow{opacity:.45;fill:#ffc247}
+.sv-halo{opacity:0}
+.working .sv-halo{opacity:.3;fill:#5fe0ff;animation:holo 5s ease-in-out infinite}
+.waiting .sv-halo{opacity:.3;fill:#ffc247;animation:holo 5s ease-in-out infinite}
+.sv-sign{fill:#8f2438;stroke:#ffb0bd;stroke-width:1.2}
+.sv-signtxt{font:700 12px system-ui,Arial,sans-serif;fill:#fff;text-anchor:middle}
+.sv-hour{fill:none;stroke:#ffc247;stroke-width:3;stroke-linejoin:round}
+.sv-sand{fill:#ffc247}
+.sv-dim{font:600 13px system-ui,Arial,sans-serif;fill:#9aa3c7;text-anchor:middle}
+/* only light changes: no keyframe moves or scales anything */
+@keyframes holo{50%{opacity:.5}}
+@keyframes sand{50%{opacity:.35}}
+@keyframes dots{0%{opacity:.2}50%{opacity:1}100%{opacity:.2}}
+.working .ico{animation:holo 5s ease-in-out infinite}
+.waiting .sv-sand{animation:sand 4s ease-in-out infinite}
+.waiting .dots circle{animation:dots 1.8s infinite}
+.waiting .dots circle:nth-child(2){animation-delay:.3s}.waiting .dots circle:nth-child(3){animation-delay:.6s}
+/* signs of life: opacity, or a few pixels of one small part (eyes, hand, tool); never the character as a whole. --p is a per-person pace, --o a per-person phase. */
+.k{animation-duration:calc(var(--d,10s)*var(--p,1));animation-delay:var(--o,0s);animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.k-bl,.k-ember,.k-glint,.k-br,.k-ink{opacity:0}
+@keyframes blink{0%,93%,100%{opacity:0}95%,97%{opacity:1}}
+@keyframes glW{0%,26%{transform:translate(0,0)}30%,38%{transform:translate(1.8px,.6px)}42%,52%{transform:translate(.6px,1.8px)}56%,100%{transform:translate(0,0)}}
+@keyframes glH{0%,58%{transform:translate(0,0)}62%,72%{transform:translate(1.8px,-1px)}76%,100%{transform:translate(0,0)}}
+@keyframes brth{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes typeA{0%,3%{transform:translateY(0)}7%{transform:translateY(-2.5px)}11%{transform:translateY(0)}15%{transform:translateY(-1.5px)}19%{transform:translateY(0)}27%{transform:translateY(-2px)}31%,100%{transform:translateY(0)}}
+@keyframes typeB{0%,8%{transform:translateY(0)}12%{transform:translateY(-2px)}16%{transform:translateY(0)}22%{transform:translateY(-2.5px)}26%{transform:translateY(0)}34%{transform:translateY(-1.5px)}38%,100%{transform:translateY(0)}}
+@keyframes drum{0%,70%{transform:translateY(0)}73%{transform:translateY(-2.5px)}76%{transform:translateY(0)}79%{transform:translateY(-2.5px)}82%{transform:translateY(0)}85%{transform:translateY(-2.5px)}88%,100%{transform:translateY(0)}}
+@keyframes inkw{0%,100%{opacity:.15;transform:translateX(0)}30%{opacity:.9;transform:translateX(-2.5px)}60%{opacity:.9;transform:translateX(1.5px)}}
+@keyframes ember{0%,100%{opacity:.05}50%{opacity:.5}}
+@keyframes glint{0%,86%,100%{opacity:0}92%{opacity:.9}}
+@keyframes stitch{0%,12%,100%{transform:translate(0,0)}25%{transform:translate(1.6px,-2.4px)}38%{transform:translate(-.6px,.9px)}50%,62%{transform:translate(0,0)}}
+@keyframes tap{0%,20%,100%{transform:translateY(0)}24%{transform:translateY(2px)}28%{transform:translateY(0)}34%{transform:translateY(2px)}38%{transform:translateY(0)}}
+@keyframes dial{0%,20%{transform:rotate(0)}40%,60%{transform:rotate(55deg)}80%,100%{transform:rotate(0)}}
+.working .k-gz{--d:12s;animation-name:glW}.waiting .k-gz{--d:14s;animation-name:glH}
+.working .k-bl,.waiting .k-bl{--d:13s;animation-name:blink}
+.waiting .k-br{--d:7s;animation-name:brth}
+.working .k-h1{--d:3.2s;animation-name:typeA}.working .k-h2{--d:3.2s;animation-name:typeB}
+.waiting .k-h2{--d:11s;animation-name:drum}
+.working .k-ink{--d:3.4s;animation-name:inkw}
+.working .k-ember{--d:3.7s;animation-name:ember}
+.working .k-glint{--d:8s;animation-name:glint}
+.working .k-nd{--d:3.1s;animation-name:stitch}
+.working .k-ch{--d:3.3s;animation-name:tap}
+.working .k-dial{--d:7s;transform-origin:100px 124px;animation-name:dial}
+.floor.dim .k{animation:none}
+@media (prefers-reduced-motion:reduce){
+  .k{animation:none!important}
+  .cap,.lift .car{transition:none}
+  .working .ico,.working .sv-halo,.waiting .sv-halo,.waiting .sv-sand,.waiting .dots circle{animation:none,.chim:after,.orb{animation:none}}
+}
+/* wide: three buildings side by side (about 1240 px); narrower: stacked, bigger desks */
+@media (max-width:1239px){
+  :root{--dw:168px}
+  .campus{flex-direction:column;align-items:center}
+  .b-hq{order:1}.tube{order:2}.b-branch{order:3}.b-shop{order:4;margin:26px 0 0}
+  .ground{display:none}
+  .tube{width:170px;height:130px;margin-bottom:0}
+  .tube .track{left:71px;right:auto;width:28px;top:0;height:auto;bottom:0;background:linear-gradient(90deg,#0b1430,#143a5a 50%,#0b1430)}
+  .tube .st{top:auto}
+  .tube .st.a{top:2px;left:108px}.tube .st.b{bottom:2px;left:108px;right:auto}
+  .tube .cap{left:71px}
+}
+@media (max-width:560px){
+  :root{--dw:calc((100vw - 56px)/3)}
+  .b-hq,.b-branch{width:calc(var(--dw)*2 + 56px)}
+  .b-branch{width:calc(var(--dw)*2 + 16px)}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Too Easy: het kantoor</h1>
+  <span id="clock" aria-label="Tijd nu">--:--:--</span>
+  <span class="stat" id="count"><b>0</b> van 0 aan het werk</span>
+  <span class="grow"></span>
+  <span id="updated">Status nog niet geladen</span>
+  <span id="note">voorbeeldstatus (status.js ontbreekt)</span>
+  <span id="stale" role="alert">Status is verouderd</span>
+</header>
+<details id="sprint" open hidden><summary id="sp-title">Sprintbord</summary><div id="sp-body"></div></details>
+<ul id="machine" aria-label="Op deze computer"></ul>
+<p id="legend">Aan het werk: figuur zit achter het bureau, hologram met zacht gloeiend icoon, groen kristal. Wacht: zandloper in het hologram, oranje kristal. Niet aan het werk: lege stoel, donker hologram. Afwezig: lege stoel en rood bordje.</p>
+<div class="campus" id="campus">
+  <div class="bld b-shop" data-fi="1"><div class="chim" style="left:12%"></div><div class="chim" style="left:72%"></div><div class="roof-shop"></div><div class="slot"></div></div>
+  <div class="bld b-hq" data-fi="0"><div class="orb"></div><div class="spire"></div><div class="crown"><div class="sign">Too Easy</div></div><div class="ledge"></div><div class="slot"></div></div>
+  <div class="tube" id="tube" aria-label="Buizenpost tussen Perry en Porter"><div class="track"></div><div class="st a">Porter</div><div class="st b">Perry</div></div>
+  <div class="bld b-branch" data-fi="2"><div class="sign small">Vestiging Jens</div><div class="roof-branch"></div><div class="slot"></div></div>
+</div>
+<div class="solo"><div class="bld b-solo"><div class="slot"></div></div></div>
+<div class="ground"></div>
+<script>window.__online=/\.github\.io$/.test(location.hostname)||/[?&]online=1\b/.test(location.search);if(!window.__online)document.write('<script src="status.js" onerror="window.__noStatus=1"><\/script>');</script>
+<script>
+(function(){
+  var LABEL={working:["⌨","AAN HET WERK"],waiting:["⏳","WACHT"],idle:["○","NIET AAN HET WERK"],away:["⇥","AFWEZIG"]};
+  /* freshness of a side, from its own `updated`: fresh up to UNSURE_MIN (heartbeat 10 min + slack), unsure up to DARK_MIN, then dark */
+  var UNSURE_MIN=12, DARK_MIN=30, STALE_MIN=DARK_MIN, failed=false, example=false, ONLINE=!!window.__online, firstTube=true, caps={};
+  var FLOORS=[
+    {cls:"f-hq",title:"Hoofdkantoor",rooms:[["founder"],["hq"]]},
+    {cls:"f-shop",title:"Werkplaats",rooms:[["workshop"]]},
+    {cls:"f-branch",title:"Vestiging Jens",rooms:[["branch"]]}
+  ];
+  /* Los: members with group "solo" sit in their own hut outside the three buildings; freshness follows the head office machine (fi 0) */
+  var SOLO={cls:"f-solo",title:"Los",rooms:[["solo"]]};
+  /* look per person */
+  var LOOK={
+    Sjors:{skin:"#ecc09a",hair:"short:#6b4226",jumper:"#2f3f6b",extra:"tie",chair:1,icon:"chart"},
+    Foreman:{skin:"#efc7a1",hair:"hard:#e8c04a",jumper:"#cc8638",icon:"lines"},
+    Porter:{skin:"#efc7a1",hair:"cap:#3d5a3a",jumper:"#5f7f43",icon:"check"},
+    Tailor:{skin:"#e8b890",hair:"long:#3a2430",jumper:"#d96a8b",icon:"scissors"},
+    Mason:{skin:"#e3b38a",hair:"beanie:#a5432f",jumper:"#7d8791",icon:"bricks"},
+    Scribe:{skin:"#f0c9a6",hair:"beret:#7a2f4a",jumper:"#5b6bb5",icon:"quill"},
+    Tuner:{skin:"#efc7a1",hair:"spiky:#e36bb0",jumper:"#3f9fd1",icon:"sliders"},
+    Scout:{skin:"#e8b890",hair:"bush:#c9a56a",jumper:"#7a8450",icon:"binoc"},
+    Smith:{skin:"#e3b38a",hair:"goggles:#2a2a2a",jumper:"#4d5a66",extra:"beard",icon:"spanner"},
+    Tinus:{skin:"#efc7a1",hair:"headset:#b8b8b8",jumper:"#43808a",icon:"bars"},
+    Danny:{skin:"#efc7a1",hair:"spiky:#b8532f",jumper:"#6f4fa0",icon:"code"},
+    Felix:{skin:"#e3b38a",hair:"long:#2a7f6f",jumper:"#d9a02c",icon:"sliders"},
+    Naceur:{skin:"#d9a679",hair:"short:#2b1d14",jumper:"#3f8f6a",icon:"quill"},
+    Perry:{skin:"#efc7a1",hair:"short:#222222",jumper:"#b8514a",extra:"glasses",icon:"magnifier"},
+    Jens:{skin:"#efc7a1",hair:"short:#1c1c1c",jumper:"#a84a52"}
+  };
+  var DEFAULT={skin:"#efc7a1",hair:"short:#444444",jumper:"#777777",icon:"lines"};
+
+  function hairFront(h,sk){
+    var p=h.split(":"),t=p[0],c=p[1],s="";
+    if(t==="short")s='<path d="M78 68Q78 47 100 47Q122 47 122 68Q112 57 100 57Q88 57 78 68Z" fill="'+c+'"/>';
+    if(t==="spiky")s='<polygon points="76,66 72,44 86,54 92,38 100,52 110,38 114,54 128,44 124,66 112,56 88,56" fill="'+c+'"/>';
+    if(t==="long")s='<path d="M78 68Q78 47 100 47Q122 47 122 68Q112 57 100 57Q88 57 78 68Z" fill="'+c+'"/>';
+    if(t==="hard")s='<path d="M76 62Q76 40 100 40Q124 40 124 62Z" fill="#26346a"/><rect x="69" y="60" width="62" height="6" rx="3" fill="'+c+'"/><polygon points="100,44 102.5,50 108,50 103.5,53.5 105.5,59 100,55.5 94.5,59 96.5,53.5 92,50 97.5,50" fill="'+c+'"/>';
+    if(t==="cap")s='<path d="M78 62Q78 43 100 43Q122 43 122 62Z" fill="'+c+'"/><path d="M116 60L136 65L116 67Z" fill="'+c+'"/><rect x="78" y="58" width="44" height="4" fill="#d9a82c"/>';
+    if(t==="beanie")s='<path d="M77 64Q77 41 100 41Q123 41 123 64Z" fill="'+c+'"/><rect x="76" y="58" width="48" height="7" rx="3" fill="#7e3322"/>';
+    if(t==="beret")s='<path d="M78 66Q78 50 100 50Q122 50 122 66Q112 58 100 58Q88 58 78 66Z" fill="#2b2622"/><polygon points="72,62 128,62 112,56 104,24 92,56" fill="'+c+'"/><rect x="72" y="60" width="56" height="5" rx="2" fill="#d9a82c"/>';
+    if(t==="bush")s='<ellipse cx="100" cy="58" rx="36" ry="6" fill="'+c+'"/><path d="M80 58Q80 39 100 39Q120 39 120 58Z" fill="'+c+'"/><rect x="80" y="53" width="40" height="4" fill="#8a6a35"/>';
+    if(t==="headset")s='<path d="M78 68Q78 47 100 47Q122 47 122 68Q112 57 100 57Q88 57 78 68Z" fill="'+c+'"/><path d="M76 68Q76 40 100 40Q124 40 124 68" fill="none" stroke="#2b2f36" stroke-width="4"/><rect x="70" y="64" width="9" height="16" rx="4" fill="#2b2f36"/><rect x="121" y="64" width="9" height="16" rx="4" fill="#2b2f36"/>';
+    if(t==="goggles")s='<path d="M78 68Q78 47 100 47Q122 47 122 68Q112 57 100 57Q88 57 78 68Z" fill="'+c+'"/><rect x="78" y="52" width="44" height="5" fill="#3a3a3a"/><circle cx="90" cy="54" r="6" fill="#f0c43a" stroke="#3a3a3a" stroke-width="2"/><circle cx="110" cy="54" r="6" fill="#f0c43a" stroke="#3a3a3a" stroke-width="2"/>';
+    return s;
+  }
+  function hairBack(h){
+    var p=h.split(":");
+    return p[0]==="long"?'<path d="M76 70Q76 44 100 44Q124 44 124 70L127 100L73 100Z" fill="'+p[1]+'"/>':"";
+  }
+  /* small role touches (original designs), drawn over the body */
+  var ACC={
+    Sjors:'<path d="M80 52L85 42L93 50L100 39L107 50L115 42L120 52Z" fill="#e6b830" stroke="#8a6a10" stroke-width="1.5"/><circle cx="100" cy="116" r="6" fill="#e6b830" stroke="#8a6a10" stroke-width="1.5"/>',
+    Foreman:'<rect x="62" y="104" width="18" height="6" rx="3" fill="#e8c04a"/><rect x="120" y="104" width="18" height="6" rx="3" fill="#e8c04a"/><rect x="66" y="132" width="68" height="5" fill="#e8c04a"/>',
+    Porter:'<circle cx="100" cy="118" r="5" fill="none" stroke="#e6b830" stroke-width="2.5"/><rect x="98.7" y="123" width="2.6" height="14" fill="#e6b830"/><rect x="101" y="131" width="6" height="2.6" fill="#e6b830"/>',
+    Tailor:'<path d="M76 100Q100 114 124 100L124 108Q100 122 76 108Z" fill="#8f5fd0"/><g class="k k-nd"><line x1="124" y1="130" x2="136" y2="112" stroke="#e8e8f8" stroke-width="2"/><circle cx="135" cy="114" r="2" fill="none" stroke="#e8e8f8"/></g>',
+    Mason:'<path d="M78 106L122 106L128 152L72 152Z" fill="#7a5a3c" opacity=".9"/><g class="k k-ch"><rect x="118" y="116" width="6" height="22" fill="#c8d0da"/><rect x="116" y="112" width="10" height="6" fill="#8a929d"/></g>',
+    Scribe:'<path d="M130 126Q142 100 128 82Q122 106 118 126Z" fill="#9db4ff" stroke="#e8eeff" stroke-width="1"/><line x1="122" y1="128" x2="119" y2="140" stroke="#e8eeff" stroke-width="2"/><circle class="k k-ink" cx="119" cy="141" r="1.8" fill="#9db4ff"/>',
+    Tuner:'<circle cx="109" cy="72" r="9" fill="none" stroke="#e6b830" stroke-width="2.2"/><circle cx="109" cy="72" r="6" fill="#7fe9ff" opacity=".35"/><circle cx="100" cy="124" r="9" fill="#2a3366" stroke="#9fb0ff" stroke-width="2"/><line class="k k-dial" x1="100" y1="124" x2="105" y2="119" stroke="#ffc247" stroke-width="2"/>',
+    Scout:'<path d="M66 108L134 108L128 118L72 118Z" fill="#3f5a36"/><rect x="104" y="124" width="30" height="7" rx="3" fill="#8a6a35" transform="rotate(-24 104 124)"/><circle cx="133" cy="116" r="4.5" fill="#7fe9ff" stroke="#8a6a35" stroke-width="1.5"/><path class="k k-glint" d="M133 110L134.3 114.7L139 116L134.3 117.3L133 122L131.7 117.3L127 116L131.7 114.7Z" fill="#fff"/>',
+    Smith:'<path d="M76 108L124 108L128 152L72 152Z" fill="#2f2a34"/><circle cx="100" cy="132" r="4" fill="#ff8a3a"/><circle class="k k-ember" cx="100" cy="132" r="8" fill="#ff8a3a"/><rect x="123" y="118" width="4" height="22" fill="#8a6a45"/><rect x="118" y="114" width="14" height="8" fill="#9aa3b2"/>',
+    Tinus:'<path d="M78 70Q78 66 100 66Q122 66 122 70L122 76Q100 72 78 76Z" fill="#5fe0ff" opacity=".45"/>',
+    Danny:'<circle cx="100" cy="122" r="7" fill="none" stroke="#6fe0ff" stroke-width="2"/><path d="M96 125L100 117L104 125Z" fill="#6fe0ff"/>',
+    Felix:'<rect x="106" y="112" width="18" height="12" rx="2" fill="#10152b" stroke="#ffd36a" stroke-width="1.5"/><path d="M109 121L114 116L118 119L122 114" fill="none" stroke="#ffd36a" stroke-width="1.2"/>',
+    Naceur:'<rect x="106" y="112" width="16" height="12" rx="2" fill="#f4ecd8" stroke="#8a6a45" stroke-width="1.5"/><path d="M109 117L119 117M109 120L116 120" stroke="#8a6a45" stroke-width="1.2"/>',
+    Perry:'<rect x="108" y="112" width="14" height="10" rx="2" fill="#10152b" stroke="#6fe0ff" stroke-width="1.5"/>'
+  };
+  /* calm signs of life: every person gets their own slow pace (--p) and phase (--o), so the room never moves in step */
+  function pace(id){
+    var h=0,i; for(i=0;i<(id||"").length;i++)h=(h*31+id.charCodeAt(i))%9973;
+    return "--p:"+(0.85+(h%31)/100).toFixed(2)+";--o:-"+((h%113)/10).toFixed(1)+"s";
+  }
+  function person(L){
+    var s='<g style="'+pace(L.id)+'">'+hairBack(L.hair||DEFAULT.hair);
+    s+='<rect x="93" y="88" width="14" height="16" fill="'+L.skin+'"/>';
+    s+='<path d="M64 152L64 120Q64 102 86 100L114 100Q136 102 136 120L136 152Z" fill="'+L.jumper+'"/>';
+    s+='<path class="k k-br" d="M82 122Q100 128 118 122M70 118Q74 108 86 105M130 118Q126 108 114 105" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>';
+    s+='<circle cx="100" cy="72" r="22" fill="'+L.skin+'"/>';
+    s+=hairFront(L.hair,L.skin);
+    s+='<g class="k k-gz"><circle cx="91" cy="72" r="2.8" fill="#2b2622"/><circle cx="109" cy="72" r="2.8" fill="#2b2622"/></g>';
+    s+='<g class="k k-bl"><ellipse cx="91" cy="72" rx="4" ry="3.6" fill="'+L.skin+'"/><ellipse cx="109" cy="72" rx="4" ry="3.6" fill="'+L.skin+'"/><path d="M87.5 72.4Q91 74.4 94.5 72.4M105.5 72.4Q109 74.4 112.5 72.4" fill="none" stroke="#2b2622" stroke-width="1.2" stroke-linecap="round"/></g>';
+    s+='<path d="M91 81Q100 89 109 81" fill="none" stroke="#2b2622" stroke-width="2.4" stroke-linecap="round"/>';
+    if(L.extra==="beard")s+='<path d="M80 78Q100 108 120 78Q100 90 80 78Z" fill="#2a2a2a"/><path d="M91 81Q100 89 109 81" fill="none" stroke="#e3b38a" stroke-width="2" stroke-linecap="round"/>';
+    if(L.extra==="glasses")s+='<circle cx="91" cy="72" r="7.5" fill="none" stroke="#222" stroke-width="2.2"/><circle cx="109" cy="72" r="7.5" fill="none" stroke="#222" stroke-width="2.2"/><line x1="98.5" y1="72" x2="101.5" y2="72" stroke="#222" stroke-width="2"/>';
+    if(L.id&&ACC[L.id])s+=ACC[L.id];
+    return s+'</g>';
+  }
+  /* icons drawn in a 36x36 box, origin at the screen's top left corner */
+  var ICON={
+    chart:'<polyline points="4,28 13,17 20,23 32,8" fill="none" stroke="#6fd98a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>',
+    lines:'<rect x="5" y="7" width="26" height="4" rx="2" fill="#f0c43a"/><rect x="5" y="16" width="18" height="4" rx="2" fill="#f0c43a"/><rect x="5" y="25" width="22" height="4" rx="2" fill="#f0c43a"/>',
+    check:'<polyline points="6,19 15,28 31,8" fill="none" stroke="#6fd98a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    bars:'<rect x="5" y="20" width="7" height="12" fill="#6fd98a"/><rect x="15" y="14" width="7" height="18" fill="#f0c43a"/><rect x="25" y="6" width="7" height="26" fill="#e0705a"/>',
+    code:'<rect x="4" y="6" width="14" height="3.5" rx="1.7" fill="#6fd98a"/><rect x="9" y="14" width="22" height="3.5" rx="1.7" fill="#6fd98a"/><rect x="9" y="22" width="14" height="3.5" rx="1.7" fill="#6fd98a"/><rect x="4" y="30" width="10" height="3.5" rx="1.7" fill="#6fd98a"/>',
+    magnifier:'<circle cx="16" cy="16" r="9" fill="none" stroke="#f0c43a" stroke-width="3.5"/><line x1="23" y1="23" x2="32" y2="32" stroke="#f0c43a" stroke-width="4.5" stroke-linecap="round"/>',
+    scissors:'<circle cx="9" cy="27" r="5" fill="none" stroke="#ff8fb0" stroke-width="3"/><circle cx="27" cy="27" r="5" fill="none" stroke="#ff8fb0" stroke-width="3"/><line x1="12" y1="22" x2="27" y2="5" stroke="#ff8fb0" stroke-width="3.5" stroke-linecap="round"/><line x1="24" y1="22" x2="9" y2="5" stroke="#ff8fb0" stroke-width="3.5" stroke-linecap="round"/>',
+    bricks:'<rect x="3" y="6" width="14" height="8" fill="#e0705a"/><rect x="19" y="6" width="14" height="8" fill="#e0705a"/><rect x="3" y="16" width="8" height="8" fill="#e0705a"/><rect x="13" y="16" width="14" height="8" fill="#e0705a"/><rect x="29" y="16" width="5" height="8" fill="#e0705a"/><rect x="3" y="26" width="14" height="8" fill="#e0705a"/><rect x="19" y="26" width="14" height="8" fill="#e0705a"/>',
+    quill:'<path d="M30 4Q10 8 8 24L8 30L12 26Q26 22 30 4Z" fill="#9db4ff"/><line x1="8" y1="32" x2="22" y2="14" stroke="#3a3f4b" stroke-width="2"/><line x1="12" y1="33" x2="32" y2="33" stroke="#f0c43a" stroke-width="2.5" stroke-linecap="round"/>',
+    sliders:'<line x1="8" y1="5" x2="8" y2="32" stroke="#9aa3b2" stroke-width="3"/><line x1="18" y1="5" x2="18" y2="32" stroke="#9aa3b2" stroke-width="3"/><line x1="28" y1="5" x2="28" y2="32" stroke="#9aa3b2" stroke-width="3"/><rect x="3" y="9" width="10" height="6" rx="2" fill="#6fd98a"/><rect x="13" y="21" width="10" height="6" rx="2" fill="#f0c43a"/><rect x="23" y="12" width="10" height="6" rx="2" fill="#e0705a"/>',
+    binoc:'<circle cx="10" cy="22" r="7" fill="none" stroke="#f0c43a" stroke-width="3.5"/><circle cx="26" cy="22" r="7" fill="none" stroke="#f0c43a" stroke-width="3.5"/><rect x="6" y="6" width="8" height="10" fill="#f0c43a"/><rect x="22" y="6" width="8" height="10" fill="#f0c43a"/><rect x="13" y="12" width="10" height="4" fill="#f0c43a"/>',
+    spanner:'<g transform="rotate(-45 18 18)"><rect x="15" y="12" width="6" height="22" rx="2" fill="#c8d0da"/><path d="M10 2L10 12Q10 15 18 15Q26 15 26 12L26 2L21 2L21 8L15 8L15 2Z" fill="#c8d0da"/></g>'
+  };
+  var HOUR='<polygon class="sv-hour" points="9,5 27,5 18,19"/><polygon class="sv-hour" points="18,19 9,33 27,33"/><polygon class="sv-sand" points="18,31 12,32 24,32"/>';
+
+  function plate(){
+    return '<rect class="sv-wood" x="6" y="148" width="188" height="14" rx="3"/>'+
+      '<rect class="sv-wood2" x="26" y="162" width="148" height="78"/>'+
+      '<rect class="sv-plate" x="34" y="170" width="132" height="60" rx="7"/>'+
+      '<text class="sv-pn" x="100" y="196"></text><text class="sv-pr" x="100" y="217"></text>';
+  }
+  function lamp(x,y){return '<circle class="sv-glow" cx="'+x+'" cy="'+y+'" r="12"/><polygon class="sv-lamp" points="'+x+','+(y-9)+' '+(x+6)+','+y+' '+x+','+(y+9)+' '+(x-6)+','+y+'"/>';}
+
+  function deskSvg(m){
+    var L=LOOK[m.id]||DEFAULT; L.id=m.id; var  svg='<svg viewBox="0 0 200 240" role="img" aria-hidden="true">';
+    if(m.id==="Jens"){
+      var lit=person(L).replace('<path d="M64 152L64 120Q64 102 86 100L114 100Q136 102 136 120L136 152Z"','<path d="M64 152L64 120Q64 102 86 100L114 100Q136 102 136 120L136 152Z"');
+      svg+='<rect x="50" y="4" width="100" height="152" rx="16" fill="#1c2147" stroke="#5fe0ff" stroke-width="2"/>'+
+        '<clipPath id="jc"><rect x="58" y="12" width="84" height="136" rx="9"/></clipPath>'+
+        '<rect x="58" y="12" width="84" height="136" rx="9" fill="#070a14" class="tab-off"/>'+
+        '<g class="show-present" clip-path="url(#jc)"><rect x="58" y="12" width="84" height="136" fill="#5a4aa0"/><g class="char" transform="translate(0,-4)">'+lit+'</g>'+
+        '<rect x="58" y="128" width="84" height="22" fill="#2a2260"/><text class="sv-pn" x="100" y="146" style="font-size:18px">Jens</text></g>'+
+        '<g class="show-waiting"><g transform="translate(82,30) scale(1.2)">'+HOUR+'</g></g>'+
+        '<g class="show-absent"><text class="sv-dim" x="100" y="74"></text><text class="sv-dim" x="100" y="94"></text></g>'+
+        lamp(168,22)+
+        '<rect class="sv-wood" x="6" y="164" width="188" height="8" rx="3" style="display:none"/>';
+      svg+='<rect class="sv-plate" x="34" y="164" width="132" height="62" rx="7"/><text class="sv-pn" x="100" y="190"></text><text class="sv-pr" x="100" y="212"></text>';
+      return svg+'</svg>';
+    }
+    if(L.chair)svg+='<rect class="sv-chair" x="62" y="44" width="76" height="108" rx="16"/>';
+    else svg+='<rect class="sv-chair" x="70" y="104" width="60" height="48" rx="12"/>';
+    svg+='<g class="show-present"><g class="char">'+person(L)+'</g>';
+    if(m.id!=="Sjors")svg+='<g style="'+pace(m.id)+'"><circle class="k k-h1" cx="87" cy="143" r="5.5" fill="'+L.skin+'"/><circle class="k k-h2" cx="110" cy="143" r="5.5" fill="'+L.skin+'"/></g>';
+    svg+='</g>';
+    svg+='<g class="show-waiting dots"><circle cx="84" cy="30" r="3" fill="#7b746b"/><circle cx="100" cy="30" r="3" fill="#7b746b"/><circle cx="116" cy="30" r="3" fill="#7b746b"/></g>';
+    svg+='<rect class="sv-halo" x="123" y="93" width="60" height="52" rx="8"/><rect class="sv-scr" x="129" y="99" width="48" height="40" rx="3"/>'+
+      '<ellipse class="sv-mon" cx="153" cy="147" rx="15" ry="3.5"/>'+
+      '<g class="show-working"><g class="ico" transform="translate(135,101)">'+(ICON[L.icon]||ICON.lines)+'</g></g>'+
+      '<g class="show-waiting"><g transform="translate(135,101)">'+HOUR+'</g></g>'+
+      '<g class="show-idle show-away"><circle cx="171" cy="134" r="2" fill="#8a929d"/></g>';
+    svg+=plate()+lamp(24,140);
+    svg+='<g class="show-away"><rect x="14" y="108" width="52" height="22" rx="4" class="sv-sign"/><line x1="40" y1="130" x2="40" y2="141" stroke="#5d5a68" stroke-width="3"/><text class="sv-signtxt" x="40" y="124">afwezig</text></g>';
+    return svg+'</svg>';
+  }
+
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  function pad(n){return (n<10?"0":"")+n;}
+  /* Sprintbord from status.js `sprint` (made by Sync-OfficeStatus.ps1 from SPRINT.md) */
+  var SPCOLS=[["todo","Te doen",""],["in progress","Bezig","s-prog"],["blocked","Geblokkeerd","s-blocked"],["done","Klaar","s-done"]];
+  function sprintLeft(sp){
+    var e=sp&&sp.end?new Date(sp.end):null; if(!e||isNaN(e))return "";
+    var ms=e-Date.now(); if(ms<=0)return "sprint voorbij";
+    var h=Math.floor(ms/36e5); return Math.floor(h/24)+" d "+(h%24)+" u over";
+  }
+  function renderSprint(){
+    var box=document.getElementById("sprint"), st=window.OFFICE_STATUS, sp=st&&st.sprint;
+    if(!sp||!sp.tasks||!sp.tasks.length){box.hidden=true;return;}
+    box.hidden=false;
+    var tasks=sp.tasks, done=tasks.filter(function(t){return t.status==="done";}).length, pct=Math.round(100*done/tasks.length);
+    document.getElementById("sp-title").textContent="Sprintbord: "+sp.name+"  ("+done+" van "+tasks.length+" klaar, "+sprintLeft(sp)+")";
+    var sig=JSON.stringify(sp), body=document.getElementById("sp-body"); if(body.dataset.sig===sig)return; body.dataset.sig=sig; body.textContent="";
+    var meta=el("div","sp-meta"); meta.appendChild(el("span","sp-goal","Doel: "+(sp.goal||""))); meta.appendChild(el("span",null,sp.dates||"")); body.appendChild(meta);
+    var bar=el("div","sp-bar"); var fill=document.createElement("i"); fill.style.width=pct+"%"; bar.appendChild(fill); bar.title=pct+"% klaar"; body.appendChild(bar);
+    var cols=el("div","sp-cols");
+    SPCOLS.forEach(function(c){
+      var list=tasks.filter(function(t){return t.status===c[0];}), col=el("div","sp-col "+c[2]); col.appendChild(el("h3",null,c[1]+" ("+list.length+")"));
+      list.forEach(function(t){
+        var card=el("div","sp-card"); card.appendChild(el("b",null,t.task)); card.appendChild(document.createTextNode(" "+t.what+" "));
+        card.appendChild(el("em",null,"· "+t.owner+(t.note?" · "+t.note:""))); col.appendChild(card);
+      });
+      cols.appendChild(col);
+    });
+    body.appendChild(cols);
+  }
+  function tick(){
+    if(window.OFFICE_STATUS)renderSprint();
+    var d=new Date();
+    document.getElementById("clock").textContent=pad(d.getHours())+":"+pad(d.getMinutes())+":"+pad(d.getSeconds());
+    renderUpdated();
+  }
+  function renderUpdated(){
+    var u=document.getElementById("updated"), s=document.getElementById("stale"), st=window.OFFICE_STATUS;
+    document.getElementById("note").className=(example||ONLINE)?"on":"";
+    if(example){u.textContent="";s.className="";return;}
+    if(!st||!st.updated){u.textContent="Status niet geladen";s.className="on";s.textContent="Status is verouderd";return;}
+    var t=new Date(st.updated), age=(Date.now()-t.getTime())/60000;
+    if(isNaN(age)){u.textContent="Statustijd onleesbaar";s.className="on";s.textContent="Status is verouderd";return;}
+    var ago=age<1?"zojuist":age<60?Math.floor(age)+" min geleden":Math.floor(age/60)+" u "+Math.floor(age%60)+" min geleden";
+    u.textContent="Bijgewerkt "+pad(t.getHours())+":"+pad(t.getMinutes())+":"+pad(t.getSeconds())+" ("+ago+")";
+    s.className=(age>STALE_MIN||failed)?"on":"";
+    s.textContent=failed?"Statusbestand onleesbaar":"Status is verouderd (meer dan "+STALE_MIN+" min)";
+  }
+
+  function buildDesk(m){
+    var state=LABEL[m.state]?m.state:"idle", L=LABEL[state];
+    var d=el("div","desk "+state); d.dataset.state=state; d.insertAdjacentHTML("beforeend",deskSvg(m));
+    var pn=d.querySelector(".sv-pn:not([style])")||d.querySelector(".sv-pn");
+    var pns=d.querySelectorAll("text.sv-pn"), prs=d.querySelectorAll("text.sv-pr");
+    pns.forEach(function(t){if(!t.textContent)t.textContent=m.name;});
+    prs.forEach(function(t){t.textContent=m.role;if(m.role.length>17){t.setAttribute("textLength","116");t.setAttribute("lengthAdjust","spacingAndGlyphs");}});
+    var dims=d.querySelectorAll("text.sv-dim");
+    if(dims.length){dims[0].textContent=state==="away"?"afwezig":"niet aan";dims[1].textContent=state==="away"?"":"het werk";}
+    var strip=el("div","strip"); strip.appendChild(el("b",null,L[0]+" "+L[1]));
+    strip.appendChild(el("span",null,state==="working"?(m.task||"bezig"):state==="waiting"?("wacht op: "+(m.task||"iets")):state==="away"?"niet aanwezig":"niet aan het werk"));
+    d.appendChild(strip);
+    return d;
+  }
+
+  function hhmm(t){return pad(t.getHours())+":"+pad(t.getMinutes());}
+  function floorLevels(st){
+    var sides=st.sides||{};
+    return FLOORS.map(function(f,fi){
+      var iso=fi===2?(sides.jens&&sides.jens.updated):st.updated, r={level:"fresh",since:""};
+      if(example)return r;
+      var t=iso?new Date(iso):null;
+      if(!t||isNaN(t)){r.level="unsure";r.since=null;return r;}
+      var age=(Date.now()-t.getTime())/60000;
+      if(age>DARK_MIN)r.level="dark"; else if(age>UNSURE_MIN)r.level="unsure";
+      r.since=hhmm(t);
+      return r;
+    });
+  }
+  function applyDim(st,lv){
+    [].forEach.call(document.querySelectorAll(".floor"),function(f){
+      var fi=+f.dataset.fi, L=lv[fi], unsure=L.level==="unsure";
+      f.classList.toggle("dim",L.level==="dark"); f.parentNode.parentNode.classList.toggle("dim",L.level==="dark");
+      f.classList.toggle("unsure",unsure);
+      f.querySelector(".nolink").textContent=L.since===null?"nog geen melding":(unsure?"geen levensteken sinds ":"geen verbinding sinds ")+L.since;
+      [].forEach.call(f.querySelectorAll(".desk"),function(d){
+        var real=d.dataset.state, strip=d.querySelector(".strip");
+        d.className="desk "+(unsure?"unknown":real);
+        if(!d._strip)d._strip=strip.innerHTML;
+        if(unsure){strip.innerHTML="<b>? ONBEKEND</b><span>laatste stand niet bevestigd</span>";}
+        else strip.innerHTML=d._strip;
+        var dims=d.querySelectorAll("text.sv-dim");
+        if(dims.length){dims[0].textContent=unsure?"onbekend":real==="away"?"afwezig":"niet aan";dims[1].textContent=unsure||real==="away"?"":"het werk";}
+      });
+    });
+  }
+  /* pneumatic tube: one capsule per open pull request */
+  function layoutTube(st){
+    var tube=document.getElementById("tube"), horiz=window.matchMedia("(min-width:1240px)").matches, H=horiz?tube.clientWidth:tube.clientHeight, prs=st.pullRequests||[], seen={}, nOpen=0, nBack=0, ax=horiz?"left":"top", ox=horiz?"top":"left";
+    tube.classList.toggle("h",horiz);
+    prs.forEach(function(p){
+      var key=String(p.number), back=p.state==="changes_requested", c=caps[key];
+      var idx=back?nBack++:nOpen++;
+      var pos=Math.max(2,back?(H-34-idx*32):(8+idx*32));   /* start of the line is Porter, end is Perry */
+      seen[key]=1;
+      if(!c){
+        c=caps[key]={el:el("div","cap","#"+p.number),state:null};
+        c.el.style.transition="none"; c.el.style[ax]=(firstTube?pos:(H-34))+"px";   /* new capsules start at Perry */
+        tube.appendChild(c.el); void c.el.offsetWidth; c.el.style.transition="";
+      }
+      c.state=p.state; c.el.className="cap"+(back?" back":""); c.el.textContent="#"+p.number;
+      c.el.title="#"+p.number+" "+(p.title||"")+(back?" (wijzigingen gevraagd, terug bij Perry)":" (onderweg naar of bij Porter)");
+      c.el.style[ox]=""; c.el.style[ax]=pos+"px";
+    });
+    Object.keys(caps).forEach(function(k){if(!seen[k]){if(caps[k].el.parentNode)caps[k].el.parentNode.removeChild(caps[k].el);delete caps[k];}});
+    firstTube=false;
+  }
+  function render(){
+    var st=window.OFFICE_STATUS; if(!st||!st.members)return;
+    renderSprint();
+    var host=document.getElementById("campus"), sig=JSON.stringify(st.members);
+    var lv=floorLevels(st);
+    if(host.dataset.sig!==sig){
+      host.dataset.sig=sig;
+      FLOORS.forEach(function(f,fi){
+        var slot=host.querySelector('.bld[data-fi="'+fi+'"] .slot'); slot.textContent="";
+        var floor=el("div","floor "+f.cls); floor.dataset.side=(fi===2?"jens":"hq"); floor.dataset.fi=fi; floor.appendChild(el("h2",null,f.title)); floor.appendChild(el("div","nolink"));
+        f.rooms.forEach(function(r){
+          var ms=st.members.filter(function(m){return m.group===r[0];});
+          var room=el("div","room "+(r[0]==="founder"?"founder":r[0]==="hq"?"rest":r[0]));
+          if(r[0]==="founder"){
+            room.insertAdjacentHTML("beforeend",
+              '<svg class="deco" style="left:6px;top:12px" width="52" height="48" viewBox="0 0 66 60" aria-hidden="true"><rect width="66" height="60" rx="30" ry="30" fill="#0b0f2a" stroke="#d9a82c" stroke-width="3"/><circle cx="42" cy="24" r="11" fill="#8a6cff"/><circle cx="20" cy="40" r="1.8" fill="#fff"/><circle cx="30" cy="14" r="1.4" fill="#fff"/><circle cx="14" cy="22" r="1.2" fill="#cfe6ff"/><circle cx="50" cy="46" r="1.6" fill="#fff"/><path d="M0 50Q33 42 66 52L66 60L0 60Z" fill="#1f2a5a"/></svg>'+
+              '<svg class="deco" style="right:8px;top:20px" width="40" height="28" viewBox="0 0 50 34" aria-hidden="true"><polygon points="25,1 35,12 25,24 15,12" fill="#7fe9ff" stroke="#e8fbff" stroke-width="1.5"/><polygon points="25,1 25,24 15,12" fill="#bff6ff" opacity=".6"/><rect x="14" y="26" width="22" height="3" fill="#d9a82c"/><rect x="8" y="29" width="34" height="4" fill="#5a6bb5"/></svg>');
+          }
+          ms.forEach(function(m){ room.appendChild(buildDesk(m)); });
+          floor.appendChild(room);
+        });
+        if(fi===0){var lift=el("div","lift"); lift.setAttribute("aria-hidden","true"); var car=el("div","car"); car.id="car"; lift.appendChild(car); floor.appendChild(lift);}
+        slot.appendChild(floor);
+      });
+      var sslot=document.querySelector(".b-solo .slot"), sms=st.members.filter(function(m){return m.group==="solo";});
+      sslot.textContent=""; sslot.parentNode.style.display=sms.length?"":"none";
+      if(sms.length){
+        var sf=el("div","floor "+SOLO.cls); sf.dataset.side="hq"; sf.dataset.fi=0; sf.appendChild(el("h2",null,SOLO.title)); sf.appendChild(el("div","nolink"));
+        var sr=el("div","room solo"); sms.forEach(function(m){ sr.appendChild(buildDesk(m)); }); sf.appendChild(sr); sslot.appendChild(sf);
+      }
+    }
+    applyDim(st,lv); layoutTube(st);
+    var wf=0, wr=0;
+    if(lv[0].level==="fresh")st.members.forEach(function(m){if(m.state==="working"){if(m.group==="founder")wf++;else if(m.group==="hq")wr++;}});
+    var car=document.getElementById("car"), rm=car&&car.parentNode.parentNode.querySelector(wf>wr?".room.founder":".room.rest");
+    if(rm)car.style.top=(rm.offsetTop+rm.offsetHeight/2-28)+"px";
+    var n=0, total=0, out=[];
+    FLOORS.forEach(function(f,fi){
+      var ms=st.members.filter(function(m){return f.rooms.some(function(r){return r[0]===m.group;});});
+      if(lv[fi].level==="fresh"){total+=ms.length;n+=ms.filter(function(m){return m.state==="working";}).length;}
+      else out.push(fi===2?"vestiging Jens":f.title.toLowerCase());
+    });
+    document.getElementById("count").innerHTML="<b>"+n+"</b> van "+total+" aan het werk"+(out.length?", "+out.join(" en ")+" onbekend":"");
+    var mc=st.machine||{}, ul=document.getElementById("machine"); ul.textContent="";
+    if(!st.machine){ul.style.display="none";} else {ul.style.display="";
+    [["Build draait",!!mc.build],["Testrun bezig",!!mc.testRun],["Editor van Sjors open",!!mc.editorOpen]].forEach(function(r){
+      var li=el("li"); li.appendChild(el("span","t",r[0]+": ")); li.appendChild(el("span",r[1]?"yes":"no",r[1]?"● ja":"○ nee")); ul.appendChild(li);
+    });
+    var au=mc.agentUnreal|0, lia=el("li"); lia.appendChild(el("span","t","Unreal van agents: ")); lia.appendChild(el("span",au>0?"yes":"no",String(au))); ul.appendChild(lia);
+    var li=el("li"); li.appendChild(el("span","t","Open pull requests: ")); li.appendChild(el("span",mc.openPullRequests>0?"yes":"no",String(mc.openPullRequests==null?"?":mc.openPullRequests))); ul.appendChild(li);
+    }
+    renderUpdated();
+  }
+
+  function loadScript(src,ok,bad){
+    var s=document.createElement("script"); s.src=src+"?t="+Date.now();
+    s.onload=function(){ok(s);}; s.onerror=function(){if(s.parentNode)s.parentNode.removeChild(s);bad();};
+    document.head.appendChild(s);
+  }
+  function swapIn(s,old,isExample){
+    if(old&&old.parentNode)old.parentNode.removeChild(old); s.id="statusScript"; failed=false; example=isExample; render();
+  }
+  var DATA_URL="https://raw.githubusercontent.com/sjorswakka-sketch/too-easy-office/data/status.json";
+  function reloadOnline(){
+    fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+      if(!d||!d.members)throw 0;
+      window.OFFICE_STATUS=d; failed=false; example=false; render();
+    }).catch(function(){failed=true;renderUpdated();});
+  }
+  function reload(){
+    if(ONLINE){reloadOnline();return;}
+    var old=document.getElementById("statusScript");
+    loadScript("status.js",function(s){swapIn(s,old,false);},function(){
+      loadScript("status.example.js",function(s){swapIn(s,old,true);},function(){failed=true;renderUpdated();});
+    });
+  }
+  var first=document.querySelector('script[src^="status.js"]'); if(first)first.id="statusScript";
+  if(ONLINE){document.getElementById("note").textContent="online, ververst elke minuut";reload();}
+  else if(window.__noStatus||!window.OFFICE_STATUS){reload();} else {render();}
+  window.addEventListener('resize',function(){if(window.OFFICE_STATUS&&window.OFFICE_STATUS.members)render();});
+  tick(); setInterval(tick,1000); setInterval(reload,ONLINE?60000:5000);
+})();
+</script>
+</body>
+</html>
