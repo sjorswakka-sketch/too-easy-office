@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:09:09+01:00",
+    "updated":  "2026-12-17T17:09:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:09:09+01:00"
+                             "updated":  "2026-12-17T17:09:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:07:54Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "short beard and green eyes",
-                        "since":  "2026-12-17T16:54:18+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T17:09:22+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -507,6 +507,15 @@
                                  },
                                  {
                                      "section":  "Head office (crew)",
+                                     "story":  "E7.S1",
+                                     "task":  "E7.S1.T19",
+                                     "what":  "FD-20: hidden runs start from a clean appearance save (or set the body explicitly), and the save backup is cleared every run",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
                                      "story":  "E2.S1",
                                      "task":  "E2.S1.T1",
                                      "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
@@ -902,6 +911,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T17:09:22+01:00",
+                                "who":  "Tailor",
+                                "text":  "short beard and green eyes"
+                            },
                             {
                                 "t":  "2026-12-17T17:03:33+01:00",
                                 "who":  "Porter 1",
