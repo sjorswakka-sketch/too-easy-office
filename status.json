@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:37:51+01:00",
+    "updated":  "2026-12-17T18:38:32+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:37:51+01:00"
+                             "updated":  "2026-12-17T18:38:32+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:29:28Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:37:38+01:00"
+                        "since":  "2026-12-17T18:38:25+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "PR 48 (T72 licences)",
-                        "since":  "2026-12-17T18:37:29+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T18:38:24+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -1156,6 +1156,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T18:38:24+01:00",
+                                "who":  "Porter 3",
+                                "text":  "PR 48 (T72 licences)"
+                            },
                             {
                                 "t":  "2026-12-17T18:35:29+01:00",
                                 "who":  "Scribe",
