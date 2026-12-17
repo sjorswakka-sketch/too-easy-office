@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T20:57:18+01:00",
+    "updated":  "2026-12-17T20:57:58+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T20:57:18+01:00"
+                             "updated":  "2026-12-17T20:57:58+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T19:52:47Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
+                        "state":  "working",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T20:55:49+01:00"
+                        "since":  "2026-12-17T20:57:58+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "live Blender showroom",
-                        "since":  "2026-12-17T20:52:52+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T20:57:57+01:00"
                     },
                     {
                         "id":  "Tinus",
