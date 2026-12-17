@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T12:59:24+01:00",
+    "updated":  "2026-12-17T13:00:58+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:59:24+01:00"
+                             "updated":  "2026-12-17T13:00:58+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T11:58:24Z"
+                               "updated":  "2026-12-17T12:00:10Z"
                            }
               },
     "members":  [
@@ -96,7 +96,7 @@
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "2x: office detects resumed agents; top-down office, richer detail",
+                        "task":  "top-down office, richer detail",
                         "since":  "2026-12-17T12:50:33+01:00"
                     },
                     {
@@ -123,7 +123,7 @@
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Porter: PR 33, 34",
+                        "task":  "Porter: PR 33",
                         "since":  "2026-12-17T11:58:01Z"
                     },
                     {
@@ -146,11 +146,6 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  34,
-                             "title":  "T05: Name check, first screening",
-                             "state":  "open"
-                         },
                          {
                              "number":  33,
                              "title":  "T65: Apply the seven proofread suggestions",
@@ -322,7 +317,7 @@
                                      "task":  "T71",
                                      "what":  "M04 arena stands count as protected",
                                      "owner":  "Danny",
-                                     "status":  "todo",
+                                     "status":  "in progress",
                                      "note":  ""
                                  },
                                  {
@@ -421,8 +416,8 @@
                                      "task":  "T05",
                                      "what":  "Name check against games, films and brands",
                                      "owner":  "Tinus",
-                                     "status":  "in progress",
-                                     "note":  "branch pushed 2026-12-17"
+                                     "status":  "done",
+                                     "note":  "2026-12-17 (first screening, pull request #34, 0 errors); part two: trademark registers, Hollow Fleet, unsearched story names"
                                  },
                                  {
                                      "section":  "Others",
@@ -450,6 +445,15 @@
                                      "owner":  "Sjors",
                                      "status":  "blocked",
                                      "note":  "on T69"
+                                 },
+                                 {
+                                     "section":  "Others",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T1",
+                                     "what":  "Decide the title \"Too Easy\" and \"Parcel Point\" (both clash in the name check)",
+                                     "owner":  "Sjors",
+                                     "status":  "todo",
+                                     "note":  ""
                                  }
                              ]
                }
