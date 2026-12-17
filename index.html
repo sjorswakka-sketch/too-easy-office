@@ -828,9 +828,9 @@ function drawView(s2,w,wy0,wy1,view,night,r){
 /* one signature piece per studio, on the back wall */
 function signature(g,kind,x,w,night,o){
   var y=5,i;
-  if(kind==="trophy"){/* big "Too Easy" sign and a trophy cabinet */
+  if(kind==="trophy"){/* big "JPO" (Just Popping Out) sign and a trophy cabinet */
     var sw=Math.min(w,84);R(g,OUT,x,y,sw,13);R(g,"#1f2433",x+1,y+1,sw-2,11);[["#c0453a",0],["#f2c230",1],["#3f6aa8",2],["#2f9e57",3]].forEach(function(c){R(g,c[0],x+3+c[1]*4,y+3,3,7);});
-    g.font="900 9px "+FONT;g.textBaseline="alphabetic";g.fillStyle="#f2c230";g.fillText("TOO EASY",x+21,y+10.5);if(night){g.globalAlpha=.25;R(g,"#f2c230",x-2,y+13,sw+4,3);g.globalAlpha=1;}
+    g.font="900 9px "+FONT;g.textBaseline="alphabetic";g.fillStyle="#f2c230";g.fillText("JPO",x+27,y+10.5);if(night){g.globalAlpha=.25;R(g,"#f2c230",x-2,y+13,sw+4,3);g.globalAlpha=1;}
     var cx=x+((sw-40)>>1),cy=y+16;R(g,OUT,cx,cy,40,25);R(g,"#7a5236",cx+1,cy+1,38,23);R(g,"#cfe6ff",cx+3,cy+3,34,19);R(g,"#a9c7e0",cx+3,cy+12,34,1);R(g,"#7a5236",cx+3,cy+12,34,1);
     for(i=0;i<4;i++){var tx=cx+5+i*8,gold=i===1?"#d9d9e0":i===3?"#c8793c":"#f2c230";R(g,gold,tx,cy+4,5,4);R(g,gold,tx+2,cy+8,1,2);R(g,gold,tx+1,cy+10,3,1);R(g,shade(gold,.4),tx,cy+4,1,2);}
     R(g,"#c0453a",cx+6,cy+14,6,7);R(g,"#3f6aa8",cx+16,cy+15,10,6);R(g,"#f2c230",cx+18,cy+16,6,4);R(g,"#2f9e57",cx+29,cy+14,5,7);return;}
