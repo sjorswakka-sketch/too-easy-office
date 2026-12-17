@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T18:05:45+01:00",
+    "updated":  "2026-12-17T18:06:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:05:45+01:00"
+                             "updated":  "2026-12-17T18:06:27+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T17:05:44Z"
+                               "updated":  "2026-12-17T17:06:08Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-17T17:05:44Z"
+                        "state":  "waiting",
+                        "task":  "Perry",
+                        "since":  "2026-12-17T17:05:57Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 41, 42",
-                        "since":  "2026-12-17T17:00:56Z"
+                        "state":  "working",
+                        "task":  "T66",
+                        "since":  "2026-12-17T17:05:51Z"
                     },
                     {
                         "id":  "Jens",
@@ -1339,6 +1339,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T18:06:32+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 41, 42"
+                              },
                               {
                                   "t":  "2026-12-17T18:05:48+01:00",
                                   "who":  "Felix",
