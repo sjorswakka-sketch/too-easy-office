@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T18:20:12+01:00",
+    "updated":  "2026-12-17T18:20:53+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T18:20:12+01:00"
+                             "updated":  "2026-12-17T18:20:53+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T17:18:32Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T18:20:10+01:00"
+                        "since":  "2026-12-17T18:20:53+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -88,16 +88,16 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T18:20:13+01:00"
+                        "since":  "2026-12-17T18:20:54+01:00"
                     },
                     {
                         "id":  "Tuner",
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:20:12+01:00"
+                        "state":  "working",
+                        "task":  "hint queue after the T53 tip",
+                        "since":  "2026-12-17T18:20:45+01:00"
                     },
                     {
                         "id":  "Scout",
