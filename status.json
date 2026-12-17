@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T16:25:27+01:00",
+    "updated":  "2026-12-17T16:26:10+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T16:25:27+01:00"
+                             "updated":  "2026-12-17T16:26:10+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T15:17:22Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "night crowd and damage states",
-                        "since":  "2026-12-17T15:56:44+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T16:26:10+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -902,6 +902,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-17T16:26:10+01:00",
+                                "who":  "Mason",
+                                "text":  "night crowd and damage states"
+                            },
                             {
                                 "t":  "2026-12-17T16:19:50+01:00",
                                 "who":  "Scribe",
