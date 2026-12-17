@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T17:22:40+01:00",
+    "updated":  "2026-12-17T17:23:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T17:22:40+01:00"
+                             "updated":  "2026-12-17T17:23:18+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T16:17:59Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-17T15:53:30+01:00"
                     },
                     {
@@ -1449,33 +1449,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T17:22:43+01:00",
-                "callsToday":  82,
-                "tokensToday":  1432356,
-                "costToday":  2.7064,
+                "lastCall":  "2026-12-17T17:23:03+01:00",
+                "callsToday":  89,
+                "tokensToday":  1729127,
+                "costToday":  2.7978,
                 "recent":  [
                                {
-                                   "t":  "2026-12-17T17:22:43+01:00",
+                                   "t":  "2026-12-17T17:23:03+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:22:26+01:00",
+                                   "t":  "2026-12-17T17:22:59+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:22:20+01:00",
+                                   "t":  "2026-12-17T17:22:58+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:22:14+01:00",
+                                   "t":  "2026-12-17T17:22:53+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-17T17:22:07+01:00",
+                                   "t":  "2026-12-17T17:22:50+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-1 (loop)"
                                }
@@ -1504,6 +1504,11 @@
                                {
                                    "role":  "Smith",
                                    "task":  "Smith: API loop cost test 2",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Tailor",
+                                   "task":  "Tailor: FD-21, shot scripts must not lose or overwrite saves",
                                    "since":  null
                                }
                            ]
