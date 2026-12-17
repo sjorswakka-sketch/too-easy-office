@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T12:17:07+01:00",
+    "updated":  "2026-12-17T12:18:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:17:07+01:00"
+                             "updated":  "2026-12-17T12:18:27+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T11:16:48Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-17T12:14:22+01:00"
+                        "state":  "waiting",
+                        "task":  "1 crew member(s) to finish",
+                        "since":  "2026-12-17T12:18:27+01:00"
                     },
                     {
                         "id":  "Porter",
@@ -205,8 +205,8 @@
                                      "task":  "E1.S2.T6",
                                      "what":  "A grown Rebuttal (each absorbed punch makes him bigger) still overlaps facades by up to about 8 m: scale the clearance with his size, or squeeze him",
                                      "owner":  "Scribe",
-                                     "status":  "in progress",
-                                     "note":  "found 2026-12-17"
+                                     "status":  "todo",
+                                     "note":  "review done, merge in today\u0027s combined round: gap 0 cm at every scale up to 1.52 (squeeze to 0.48)"
                                  },
                                  {
                                      "section":  "Head office (crew)",
