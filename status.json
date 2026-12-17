@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T12:49:14+01:00",
+    "updated":  "2026-12-17T12:50:25+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T12:49:14+01:00"
+                             "updated":  "2026-12-17T12:50:25+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T11:47:04Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Coördinator",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "2 crew member(s) to finish",
-                        "since":  "2026-12-17T12:44:40+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-17T12:50:19+01:00"
                     },
                     {
                         "id":  "Porter",
