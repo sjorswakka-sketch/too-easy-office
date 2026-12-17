@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T22:04:19+01:00",
+    "updated":  "2026-12-17T22:05:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T22:04:19+01:00"
+                             "updated":  "2026-12-17T22:05:05+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T21:01:20Z"
+                               "updated":  "2026-12-17T21:04:44Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
+                        "state":  "waiting",
                         "task":  "Wacht op Jens\u0027 kant, Naceur en playtesters; stuurt daarna iedereen weer aan",
-                        "since":  "2026-12-17T22:03:43+01:00"
+                        "since":  "2026-12-17T22:05:05+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T21:11:06+01:00"
+                        "state":  "working",
+                        "task":  "playtest release 3",
+                        "since":  "2026-12-17T22:04:26+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 46, 51",
-                        "since":  "2026-12-17T20:49:03Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T21:04:44Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,11 +164,7 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  46,
-                             "title":  "T51: Car reference sheets (part one)",
-                             "state":  "open"
-                         }
+
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
@@ -1604,6 +1600,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-17T22:04:38+01:00",
+                                  "who":  "PR #46",
+                                  "text":  "T51: Car reference sheets (part one)"
+                              },
                               {
                                   "t":  "2026-12-17T22:04:18+01:00",
                                   "who":  "PR #51",
