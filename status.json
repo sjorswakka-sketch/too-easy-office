@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T13:59:38+01:00",
+    "updated":  "2026-12-17T14:01:01+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T13:59:38+01:00"
+                             "updated":  "2026-12-17T14:01:01+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T12:58:35Z"
@@ -86,18 +86,18 @@
                         "name":  "Scout",
                         "role":  "Speltest en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T11:49:15+01:00"
+                        "state":  "working",
+                        "task":  "QA pass on the live office",
+                        "since":  "2026-12-17T14:00:51+01:00"
                     },
                     {
                         "id":  "Smith",
                         "name":  "Smith",
                         "role":  "Gereedschap en build",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "animation stops after a click",
-                        "since":  "2026-12-17T13:23:04+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-17T14:00:19+01:00"
                     },
                     {
                         "id":  "Tinus",
@@ -300,8 +300,8 @@
                                      "task":  "E7.S1.T10",
                                      "what":  "Live office bug sweep: animation after clicks, several tasks per crew member, coordinator state, consistent counts, stale task texts, phone view, every control, and variation between the studios (owner\u0027s request)",
                                      "owner":  "Smith",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-17: seven fixes, each measured (f64f7a1"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -309,8 +309,8 @@
                                      "task":  "E7.S1.T11",
                                      "what":  "Independent QA pass on the live office after the sweep; bugs back to Smith",
                                      "owner":  "Scout",
-                                     "status":  "todo",
-                                     "note":  "after E7.S1.T10"
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
