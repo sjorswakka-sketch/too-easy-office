@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-17T21:12:15+01:00",
+    "updated":  "2026-12-17T21:12:50+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T21:12:15+01:00"
+                             "updated":  "2026-12-17T21:12:50+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-17T20:06:50Z"
@@ -1948,11 +1948,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T21:08:00+01:00",
-                "callsToday":  154,
-                "tokensToday":  3281925,
-                "costToday":  4.0939,
+                "lastCall":  "2026-12-17T21:12:51+01:00",
+                "callsToday":  155,
+                "tokensToday":  3288769,
+                "costToday":  4.1393,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-17T21:12:51+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Tailor: DEVLOG and role notes (monsters)"
+                               },
                                {
                                    "t":  "2026-12-17T21:08:00+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1972,11 +1977,6 @@
                                    "t":  "2026-12-17T20:34:28+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Mason: city street references"
-                               },
-                               {
-                                   "t":  "2026-12-17T20:16:26+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Tailor: monster references"
                                }
                            ],
                 "agents":  [
