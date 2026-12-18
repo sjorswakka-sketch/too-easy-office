@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T07:52:03+01:00",
+    "updated":  "2026-12-18T07:52:55+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T07:52:03+01:00"
+                             "updated":  "2026-12-18T07:52:55+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T06:49:23Z"
+                               "updated":  "2026-12-18T06:52:32Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Alleen pull requests (owner, 18-12)",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
@@ -124,7 +124,7 @@
                         "group":  "branch",
                         "state":  "waiting",
                         "task":  "Danny",
-                        "since":  "2026-12-18T06:49:07Z"
+                        "since":  "2026-12-18T06:52:32Z"
                     },
                     {
                         "id":  "Danny",
@@ -1329,6 +1329,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-18T07:52:48+01:00",
+                                "who":  "Foreman",
+                                "text":  "Alleen pull requests (owner, 18-12)"
+                            },
                             {
                                 "t":  "2026-12-18T07:51:58+01:00",
                                 "who":  "Porter 3",
