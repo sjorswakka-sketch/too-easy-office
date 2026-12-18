@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:37:45+01:00",
+    "updated":  "2026-12-18T15:38:22+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:37:45+01:00"
+                             "updated":  "2026-12-18T15:38:22+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -2110,33 +2110,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:37:44+01:00",
-                "callsToday":  442,
-                "tokensToday":  21856578,
-                "costToday":  16.5802,
+                "lastCall":  "2026-12-18T15:38:24+01:00",
+                "callsToday":  472,
+                "tokensToday":  23283217,
+                "costToday":  17.2521,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T15:37:44+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:37:43+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-4 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:37:42+01:00",
+                                   "t":  "2026-12-18T15:38:24+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Mason-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:37:41+01:00",
+                                   "t":  "2026-12-18T15:38:22+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
+                                   "label":  "agent Mason-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:37:39+01:00",
+                                   "t":  "2026-12-18T15:38:20+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tailor-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:38:20+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Mason-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:38:18+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-3 (loop)"
                                }
