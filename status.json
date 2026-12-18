@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-17T22:19:00+01:00",
+    "updated":  "2026-12-18T07:50:37+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-17T22:19:00+01:00"
+                             "updated":  "2026-12-18T07:50:37+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-17T21:14:56Z"
+                               "updated":  "2026-12-18T06:49:23Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "waiting",
-                        "task":  "Slapen; morgen verder met een nieuwe Foreman",
-                        "since":  "2026-12-17T22:18:51+01:00"
+                        "state":  "working",
+                        "task":  "Alleen pull requests (owner, 18-12)",
+                        "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,27 +122,27 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T20:49:10Z"
+                        "state":  "waiting",
+                        "task":  "Danny",
+                        "since":  "2026-12-18T06:49:07Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T20:19:36Z"
+                        "state":  "working",
+                        "task":  "T27",
+                        "since":  "2026-12-18T06:49:01Z"
                     },
                     {
                         "id":  "Perry",
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T21:04:44Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 52, 53, 54, 55",
+                        "since":  "2026-12-18T04:33:46Z"
                     },
                     {
                         "id":  "Jens",
@@ -160,11 +160,60 @@
                         "group":  "branch",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T20:48:12Z"
+                        "since":  "2026-12-18T04:09:33Z"
                     }
                 ],
     "pullRequests":  [
-
+                         {
+                             "number":  61,
+                             "title":  "T16: one design sheet per mission and world event",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  60,
+                             "title":  "T19: Report of tuning values hard-coded in C++",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  59,
+                             "title":  "T50: Reference sheets for citizens, clothing and villains",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  58,
+                             "title":  "T29: Report of unused code",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  57,
+                             "title":  "T49: City, building and street furniture reference sheets",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  56,
+                             "title":  "T52: Sound and interface references",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  55,
+                             "title":  "T23: Performance review of city, crowd, traffic and destruction",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  54,
+                             "title":  "T32: GitHub checks that need no engine",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  53,
+                             "title":  "T48: art direction references for the realistic look",
+                             "state":  "open"
+                         },
+                         {
+                             "number":  52,
+                             "title":  "T38: News blames the hero only for the hero\u0027s damage",
+                             "state":  "open"
+                         }
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
@@ -1281,6 +1330,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T07:50:36+01:00",
+                                "who":  "Foreman",
+                                "text":  "Slapen; morgen verder met een nieuwe Foreman"
+                            },
+                            {
                                 "t":  "2026-12-17T22:17:22+01:00",
                                 "who":  "Smith",
                                 "text":  "playtest release 3"
@@ -1980,9 +2034,9 @@
     "api":  {
                 "keyPresent":  true,
                 "lastCall":  "2026-12-17T21:44:49+01:00",
-                "callsToday":  157,
-                "tokensToday":  3318355,
-                "costToday":  4.2861,
+                "callsToday":  0,
+                "tokensToday":  0,
+                "costToday":  0,
                 "recent":  [
                                {
                                    "t":  "2026-12-17T21:44:49+01:00",
