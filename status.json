@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T09:58:03+01:00",
+    "updated":  "2026-12-18T09:58:41+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:58:03+01:00"
+                             "updated":  "2026-12-18T09:58:41+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T08:48:12Z"
+                               "updated":  "2026-12-18T08:58:18Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T09:45:42+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T09:58:25+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -668,33 +668,6 @@
                                      "note":  "2026-12-17, then dropped by the owner the same evening (screenshots instead); scripts kept in `Tools/Art/Showroom/`"
                                  },
                                  {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E2.S1",
-                                     "task":  "E2.S1.T1",
-                                     "what":  "Play 30 minutes with keyboard and mouse; feel notes into `BACKLOG.md` part 1",
-                                     "owner":  "Playtesters (Test en QA): Naceur (N04), Chiel and new testers; Jens\u0027 side if anyone has a Windows PC (owner 2026-12-17: playtests go to other people)",
-                                     "status":  "todo",
-                                     "note":  ""
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E2.S1",
-                                     "task":  "E2.S1.T2",
-                                     "what":  "Turn Sjors\u0027 notes into stories",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "blocked",
-                                     "note":  "on E2.S1.T1"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E8.S1",
-                                     "task":  "E8.S1.T1",
-                                     "what":  "Paste Naceur\u0027s answers into part 1 and group them",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "blocked",
-                                     "note":  "on N01 to N03"
-                                 },
-                                 {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E1.S1",
                                      "task":  "T71",
@@ -882,15 +855,6 @@
                                      "owner":  "Felix (Visuals) part 1, Danny (Backend) part 2; Perry checks",
                                      "status":  "todo",
                                      "note":  ""
-                                 },
-                                 {
-                                     "section":  "Others",
-                                     "story":  "E8.S1",
-                                     "task":  "N01 to N04",
-                                     "what":  "Hello and setup, player guide notes, wish list, 30-minute playtest",
-                                     "owner":  "Naceur (Test en QA)",
-                                     "status":  "todo",
-                                     "note":  "invitation not yet accepted"
                                  },
                                  {
                                      "section":  "Others",
