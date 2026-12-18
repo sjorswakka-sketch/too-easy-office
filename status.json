@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:38:59+01:00",
+    "updated":  "2026-12-18T13:39:37+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:38:59+01:00"
+                             "updated":  "2026-12-18T13:39:37+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:37:46Z"
+                               "updated":  "2026-12-18T12:39:33Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-18T12:37:30Z"
+                        "state":  "working",
+                        "task":  "T77",
+                        "since":  "2026-12-18T12:39:33Z"
                     },
                     {
                         "id":  "Danny",
@@ -164,7 +164,11 @@
                     }
                 ],
     "pullRequests":  [
-
+                         {
+                             "number":  65,
+                             "title":  "T77: Log the hero\u0027s run curve from a standing start",
+                             "state":  "open"
+                         }
                      ],
     "sprint":  {
                    "name":  "Sprint 2",
