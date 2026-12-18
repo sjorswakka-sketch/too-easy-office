@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:52:01+01:00",
+    "updated":  "2026-12-18T10:52:39+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:52:01+01:00"
+                             "updated":  "2026-12-18T10:52:39+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:48:39Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T10:50:11+01:00"
                     },
                     {
@@ -2163,33 +2163,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:52:04+01:00",
-                "callsToday":  257,
-                "tokensToday":  10965218,
-                "costToday":  10.2384,
+                "lastCall":  "2026-12-18T10:52:42+01:00",
+                "callsToday":  261,
+                "tokensToday":  11189099,
+                "costToday":  10.3365,
                 "recent":  [
                                {
+                                   "t":  "2026-12-18T10:52:42+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-7 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:52:30+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-7 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:52:24+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-7 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:52:13+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-7 (loop)"
+                               },
+                               {
                                    "t":  "2026-12-18T10:52:04+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:51:58+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:51:31+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:51:26+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:51:22+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                }
