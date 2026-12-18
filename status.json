@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:45:09+01:00",
+    "updated":  "2026-12-18T10:45:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:45:09+01:00"
+                             "updated":  "2026-12-18T10:45:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:38:37Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-18T10:24:14+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:37:16+01:00"
+                        "state":  "working",
+                        "task":  "Sjors\u0027 play notes into findings and stories (API)",
+                        "since":  "2026-12-18T10:45:28+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -2153,35 +2153,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:12:39+01:00",
-                "callsToday":  226,
-                "tokensToday":  9909082,
-                "costToday":  9.5799,
+                "lastCall":  "2026-12-18T10:45:50+01:00",
+                "callsToday":  230,
+                "tokensToday":  9952048,
+                "costToday":  9.6455,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T10:45:50+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-6 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:45:47+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-6 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:45:43+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-6 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:45:41+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-6 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T10:12:39+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:12:32+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:12:30+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:12:29+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:12:28+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Tailor-2 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2239,6 +2239,11 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Sjors\u0027 play notes into findings and stories",
+                                   "since":  "2026-12-18T10:45:28+01:00"
                                }
                            ]
             }
