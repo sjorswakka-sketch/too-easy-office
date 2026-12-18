@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T12:14:49+01:00",
+    "updated":  "2026-12-18T12:15:26+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T12:14:49+01:00"
+                             "updated":  "2026-12-18T12:15:26+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T11:09:13Z"
@@ -2000,11 +2000,6 @@
                                {
                                    "role":  "Porter3",
                                    "task":  "Check Jens\u0027 open task files for vague parts",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Quick wins from the three new reports",
                                    "since":  null
                                },
                                {
