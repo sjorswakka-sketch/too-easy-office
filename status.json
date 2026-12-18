@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:22:24+01:00",
+    "updated":  "2026-12-18T11:23:01+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:22:24+01:00"
+                             "updated":  "2026-12-18T11:23:01+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:18:49Z"
@@ -260,7 +260,7 @@
                                      "what":  "[API] Test panel design note: key, TEST ONLY marking, kept out of release builds, button list with Scout\u0027s additions; Sjors strikes or adds",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "done",
-                                     "note":  "2026-12-18: `Docs/Design/TEST_PANEL.md` (F9, TEST ONLY band, not in Shipping); Sjors\u0027 answers pending"
+                                     "note":  "2026-12-18: `Docs/Design/TEST_PANEL.md` (F9, TEST ONLY band, not in Shipping); Sjors: build as designed (2026-12-18"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -278,7 +278,7 @@
                                      "what":  "[API] Punch note: charge, dosing and hit, current values, options with cost, recommendation (\"realistic, but the force must come across\"; uses Felix\u0027 T82)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "done",
-                                     "note":  "2026-12-18: `Docs/Design/FEEL_PUNCH.md`, option B recommended; Sjors\u0027 pick pending"
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_PUNCH.md`, Sjors picked option B (2026-12-18"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -287,7 +287,7 @@
                                      "what":  "[API] Movement note: running, jumping, air dash, with a build-up curve against \"0 to 100 at once\" (the speed log comes from Danny\u0027s T77 `te.Feel.RunCurve` in the next Unreal run)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "done",
-                                     "note":  "2026-12-18: `Docs/Design/FEEL_MOVEMENT.md`, option B (speed build-up curve); Sjors\u0027 pick pending"
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_MOVEMENT.md`, Sjors picked option B (2026-12-18"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -296,7 +296,7 @@
                                      "what":  "[API] Camera and guidance note: camera lag and framing, and what the player sees at each mission start (marker, hints, T53 tip)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "done",
-                                     "note":  "2026-12-18: `Docs/Design/FEEL_CAMERA_GUIDANCE.md`, option B; Sjors\u0027 pick pending"
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_CAMERA_GUIDANCE.md`, Sjors picked option B (2026-12-18"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -305,7 +305,7 @@
                                      "what":  "[API] Interiors design and cost note: three options with MB, ms and agent days, a recommendation, no code",
                                      "owner":  "Mason (Backend)",
                                      "status":  "done",
-                                     "note":  "2026-12-18: `Docs/Design/INTERIORS.md`, option B (door plus small room level) recommended; Sjors\u0027 pick pending"
+                                     "note":  "2026-12-18: `Docs/Design/INTERIORS.md`, Sjors picked option B, the hero\u0027s flat first (2026-12-18); building it is for a later sprint"
                                  },
                                  {
                                      "section":  "Head office (crew)",
