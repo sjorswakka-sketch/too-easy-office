@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:24:56+01:00",
+    "updated":  "2026-12-18T10:25:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:24:56+01:00"
+                             "updated":  "2026-12-18T10:25:40+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:18:28Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-18T10:24:14+01:00"
                     },
                     {
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:17:03+01:00"
+                        "state":  "working",
+                        "task":  "T75 import clips, fix Slam, prove",
+                        "since":  "2026-12-18T10:25:19+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -844,8 +844,8 @@
                                      "task":  "T74",
                                      "what":  "Cars react more realistically: push by distance, tumbling, broken glass, crash, horn and alarm cues (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
                                      "owner":  "Mason (Backend), code drafted on the API",
-                                     "status":  "in progress",
-                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
+                                     "status":  "done",
+                                     "note":  "2026-12-18: 9/9 checks (RoamPH, Roam, M01Audio A), `CarReact` run: near car wrecked with glass=1, far car tapped with horn"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -854,7 +854,7 @@
                                      "what":  "Ulmgrath Rise and Slam clips (Blender script) and Hollow Trooper motion (C++); head office imports and checks (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
                                      "owner":  "Tailor (Visuals), code and script drafted on the API",
                                      "status":  "in progress",
-                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
+                                     "note":  "code and Blender script done (API); Tailor imports the clips, fixes Slam timing, checks, screenshot"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -862,8 +862,8 @@
                                      "task":  "T09",
                                      "what":  "More news headlines (text-only lines in `TENewsData.cpp`) and 30 ambient lines in `AMBIENT_LINES.md` (unblocked 2026-12-18, option a)",
                                      "owner":  "Scribe (Backend), lines written on the API",
-                                     "status":  "in progress",
-                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
+                                     "status":  "done",
+                                     "note":  "2026-12-18: 40 news rows and 30 ambient lines; build, M01Clean A, M07Sky A"
                                  },
                                  {
                                      "section":  "Others",
