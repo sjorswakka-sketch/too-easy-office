@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:09:09+01:00",
+    "updated":  "2026-12-18T10:09:46+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:09:09+01:00"
+                             "updated":  "2026-12-18T10:09:46+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:08:25Z"
@@ -70,7 +70,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T10:08:32+01:00"
+                        "since":  "2026-12-18T10:09:50+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -79,7 +79,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T10:08:32+01:00"
+                        "since":  "2026-12-18T10:09:50+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -88,7 +88,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T10:08:32+01:00"
+                        "since":  "2026-12-18T10:09:50+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -2143,33 +2143,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:09:10+01:00",
-                "callsToday":  139,
-                "tokensToday":  4819456,
-                "costToday":  6.8399,
+                "lastCall":  "2026-12-18T10:09:48+01:00",
+                "callsToday":  153,
+                "tokensToday":  5498140,
+                "costToday":  7.4033,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T10:09:10+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:09:06+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Tailor-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:09:02+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Tailor-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:08:59+01:00",
+                                   "t":  "2026-12-18T10:09:48+01:00",
                                    "model":  "claude-opus-5-5",
                                    "label":  "agent Mason-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:08:57+01:00",
+                                   "t":  "2026-12-18T10:09:47+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Tailor-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:09:39+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scribe-5 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:09:35+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Mason-1 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:09:34+01:00",
                                    "model":  "claude-opus-5-5",
                                    "label":  "agent Mason-1 (loop)"
                                }
