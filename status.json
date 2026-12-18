@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T17:39:58+01:00",
+    "updated":  "2026-12-18T17:40:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T17:39:58+01:00"
+                             "updated":  "2026-12-18T17:40:44+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T16:01:27Z"
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "working",
                         "task":  "Coordinating",
-                        "since":  "2026-12-18T17:39:55+01:00"
+                        "since":  "2026-12-18T17:40:44+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -2165,11 +2165,6 @@
                                {
                                    "role":  "Mason",
                                    "task":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Darker sides and lore into the backlog",
                                    "since":  null
                                },
                                {
