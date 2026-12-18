@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T16:01:20+01:00",
+    "updated":  "2026-12-18T16:01:57+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T16:01:20+01:00"
+                             "updated":  "2026-12-18T16:01:57+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T15:01:07Z"
@@ -2130,11 +2130,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:41:05+01:00",
-                "callsToday":  498,
-                "tokensToday":  25304603,
-                "costToday":  18.2691,
+                "lastCall":  "2026-12-18T16:01:43+01:00",
+                "callsToday":  499,
+                "tokensToday":  25309849,
+                "costToday":  18.3046,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T16:01:43+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Foreman: note questions summary"
+                               },
                                {
                                    "t":  "2026-12-18T15:41:05+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2152,11 +2157,6 @@
                                },
                                {
                                    "t":  "2026-12-18T15:40:54+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Mason-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:40:51+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Mason-3 (loop)"
                                }
