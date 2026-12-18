@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:48:27+01:00",
+    "updated":  "2026-12-18T13:49:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:48:27+01:00"
+                             "updated":  "2026-12-18T13:49:06+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:48:11Z"
+                               "updated":  "2026-12-18T12:48:34Z"
                            }
               },
     "members":  [
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T78",
-                        "since":  "2026-12-18T12:48:01Z"
+                        "state":  "waiting",
+                        "task":  "Danny en Perry",
+                        "since":  "2026-12-18T12:48:23Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T12:47:44Z"
+                        "state":  "working",
+                        "task":  "T78",
+                        "since":  "2026-12-18T12:48:18Z"
                     },
                     {
                         "id":  "Perry",
