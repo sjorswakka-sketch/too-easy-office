@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T14:50:39+01:00",
+    "updated":  "2026-12-18T14:51:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T14:50:39+01:00"
+                             "updated":  "2026-12-18T14:51:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T13:50:38Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T14:50:27+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T14:51:05+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -52,7 +52,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T14:33:35+01:00"
+                        "since":  "2026-12-18T14:51:05+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -1246,6 +1246,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-18T14:51:05+01:00",
+                                "who":  "Porter 3",
+                                "text":  "Read ponytail.dev install page"
+                            },
                             {
                                 "t":  "2026-12-18T14:40:34+01:00",
                                 "who":  "Scout",
