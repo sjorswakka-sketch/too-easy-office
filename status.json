@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:07:11+01:00",
+    "updated":  "2026-12-18T10:07:51+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:07:11+01:00"
+                             "updated":  "2026-12-18T10:07:51+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:58:18Z"
@@ -843,27 +843,27 @@
                                      "story":  "E5.S3",
                                      "task":  "T74",
                                      "what":  "Cars react more realistically: push by distance, tumbling, broken glass, crash, horn and alarm cues (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
-                                     "owner":  "Danny (Backend; Perry checks)",
-                                     "status":  "todo",
-                                     "note":  "#52 merged 2026-12-18: start now"
+                                     "owner":  "Mason (Backend), code drafted on the API",
+                                     "status":  "in progress",
+                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E5.S2",
                                      "task":  "T75",
                                      "what":  "Ulmgrath Rise and Slam clips (Blender script) and Hollow Trooper motion (C++); head office imports and checks (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
-                                     "owner":  "Felix (Visuals) part 1, Danny (Backend) part 2; Perry checks",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "owner":  "Tailor (Visuals), code and script drafted on the API",
+                                     "status":  "in progress",
+                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E4.S2",
                                      "task":  "T09",
                                      "what":  "More news headlines (text-only lines in `TENewsData.cpp`) and 30 ambient lines in `AMBIENT_LINES.md` (unblocked 2026-12-18, option a)",
-                                     "owner":  "Danny (Backend; Perry checks)",
-                                     "status":  "todo",
-                                     "note":  "after T74 and T75 part 2"
+                                     "owner":  "Scribe (Backend), lines written on the API",
+                                     "status":  "in progress",
+                                     "note":  "taken over from Jens\u0027 side on Sjors\u0027 word 2026-12-18"
                                  },
                                  {
                                      "section":  "Others",
