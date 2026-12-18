@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:59:21+01:00",
+    "updated":  "2026-12-18T09:59:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:59:21+01:00"
+                             "updated":  "2026-12-18T09:59:59+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:58:18Z"
@@ -855,6 +855,15 @@
                                      "owner":  "Felix (Visuals) part 1, Danny (Backend) part 2; Perry checks",
                                      "status":  "todo",
                                      "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E4.S2",
+                                     "task":  "T09",
+                                     "what":  "More news headlines (text-only lines in `TENewsData.cpp`) and 30 ambient lines in `AMBIENT_LINES.md` (unblocked 2026-12-18, option a)",
+                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  "after T74 and T75 part 2"
                                  },
                                  {
                                      "section":  "Others",
