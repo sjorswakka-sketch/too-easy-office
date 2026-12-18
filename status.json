@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T09:27:50+01:00",
+    "updated":  "2026-12-18T09:28:29+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:27:50+01:00"
+                             "updated":  "2026-12-18T09:28:29+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T08:18:01Z"
+                               "updated":  "2026-12-18T08:28:03Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T09:27:50+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T09:28:22+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -844,8 +844,8 @@
                                      "task":  "T51",
                                      "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
                                      "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "todo",
-                                     "note":  "cars part one done 2026-12-17: #46 merged after the third review, 4 errors recorded (placeholder notes, unnamed angles, counts, one expo photo); part two (props, how things break) later"
+                                     "status":  "done",
+                                     "note":  "for sprint 1 2026-12-17 (cars part one, #46); part two (props, how things break) moved to sprint 2"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
