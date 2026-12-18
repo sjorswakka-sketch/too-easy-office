@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T14:40:08+01:00",
+    "updated":  "2026-12-18T14:40:52+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T14:40:08+01:00"
+                             "updated":  "2026-12-18T14:40:52+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T13:30:29Z"
+                               "updated":  "2026-12-18T13:40:35Z"
                            }
               },
     "members":  [
@@ -24,8 +24,8 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
-                        "since":  "2026-12-18T14:39:35+01:00"
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T14:40:52+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Darker sides and lore into the backlog (API)",
-                        "since":  "2026-12-18T14:39:52+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T14:40:34+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1247,6 +1247,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T14:40:34+01:00",
+                                "who":  "Scout",
+                                "text":  "Darker sides and lore into the backlog (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T14:33:35+01:00",
                                 "who":  "Porter 3",
                                 "text":  "Read Unreal Engine Skills plugin setup"
@@ -2095,47 +2100,47 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T14:40:10+01:00",
-                "callsToday":  411,
-                "tokensToday":  21171738,
-                "costToday":  15.923,
+                "lastCall":  "2026-12-18T14:40:34+01:00",
+                "callsToday":  415,
+                "tokensToday":  21275358,
+                "costToday":  15.9996,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T14:40:34+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-8 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T14:40:30+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-8 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T14:40:28+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-8 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T14:40:12+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-8 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T14:40:10+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T14:40:06+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T14:40:04+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-8 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T14:31:54+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T14:31:49+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-3 (loop)"
                                }
                            ],
                 "agents":  [
                                {
-                                   "role":  "Tuner",
-                                   "task":  "T76 feel numbers into hero tuning",
+                                   "role":  "Scout",
+                                   "task":  "Darker sides and lore into the backlog",
                                    "since":  null
                                },
                                {
-                                   "role":  "Scout",
-                                   "task":  "Darker sides and lore into the backlog",
-                                   "since":  "2026-12-18T14:39:52+01:00"
+                                   "role":  "Tuner",
+                                   "task":  "T76 feel numbers into hero tuning",
+                                   "since":  null
                                }
                            ]
             }
