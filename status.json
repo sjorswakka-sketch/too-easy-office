@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:51:36+01:00",
+    "updated":  "2026-12-18T13:52:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:51:36+01:00"
+                             "updated":  "2026-12-18T13:52:15+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:51:18Z"
+                               "updated":  "2026-12-18T12:52:02Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-18T13:51:12+01:00"
                     },
                     {
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T08:13:58+01:00"
+                        "state":  "working",
+                        "task":  "PRs 65-68 (T77, T57+T59, T26, T33)",
+                        "since":  "2026-12-18T13:52:01+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Danny en Perry",
-                        "since":  "2026-12-18T12:51:12Z"
+                        "state":  "working",
+                        "task":  "T78",
+                        "since":  "2026-12-18T12:52:02Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T78",
-                        "since":  "2026-12-18T12:48:18Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T12:52:02Z"
                     },
                     {
                         "id":  "Perry",
@@ -1520,6 +1520,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T13:52:19+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T78"
+                              },
                               {
                                   "t":  "2026-12-18T13:51:39+01:00",
                                   "who":  "Perry",
