@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:17:03+01:00",
+    "updated":  "2026-12-18T11:17:38+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:17:03+01:00"
+                             "updated":  "2026-12-18T11:17:38+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T11:09:23+01:00"
                     },
                     {
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Copyright line in the in-game credits (API)",
-                        "since":  "2026-12-18T11:17:03+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T11:17:37+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -1122,6 +1122,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T11:17:37+01:00",
+                                "who":  "Tuner",
+                                "text":  "Copyright line in the in-game credits (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T11:17:02+01:00",
                                 "who":  "Tuner",
                                 "text":  "Tuner sprint 2 design notes (feel, camera, test panel) (API)"
@@ -1940,35 +1945,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:17:01+01:00",
-                "callsToday":  372,
-                "tokensToday":  20215795,
-                "costToday":  14.4904,
+                "lastCall":  "2026-12-18T11:17:36+01:00",
+                "callsToday":  380,
+                "tokensToday":  20314383,
+                "costToday":  14.5722,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T11:17:01+01:00",
+                                   "t":  "2026-12-18T11:17:36+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
+                                   "label":  "agent Tuner-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:16:54+01:00",
+                                   "t":  "2026-12-18T11:17:32+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
+                                   "label":  "agent Tuner-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:16:51+01:00",
+                                   "t":  "2026-12-18T11:17:30+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
+                                   "label":  "agent Tuner-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:16:48+01:00",
+                                   "t":  "2026-12-18T11:17:26+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
+                                   "label":  "agent Tuner-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:16:35+01:00",
+                                   "t":  "2026-12-18T11:17:24+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
+                                   "label":  "agent Tuner-2 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2045,6 +2050,11 @@
                                {
                                    "role":  "Tuner",
                                    "task":  "Tuner sprint 2 design notes (feel, camera, test panel)",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Tuner",
+                                   "task":  "Copyright line in the in-game credits",
                                    "since":  null
                                }
                            ]
