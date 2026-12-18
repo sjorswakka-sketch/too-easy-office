@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:11:52+01:00",
+    "updated":  "2026-12-18T10:12:32+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:11:52+01:00"
+                             "updated":  "2026-12-18T10:12:32+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:08:25Z"
@@ -24,8 +24,8 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
-                        "since":  "2026-12-18T10:06:40+01:00"
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T10:12:30+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -2148,38 +2148,43 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:11:54+01:00",
-                "callsToday":  206,
-                "tokensToday":  8636980,
-                "costToday":  9.1142,
+                "lastCall":  "2026-12-18T10:12:32+01:00",
+                "callsToday":  225,
+                "tokensToday":  9860279,
+                "costToday":  9.5644,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T10:11:54+01:00",
+                                   "t":  "2026-12-18T10:12:32+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-8 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:11:53+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Tailor-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:11:51+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Mason-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:11:49+01:00",
+                                   "t":  "2026-12-18T10:12:30+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Smith-8 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:11:48+01:00",
+                                   "t":  "2026-12-18T10:12:29+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-8 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:12:28+01:00",
                                    "model":  "claude-opus-5-5",
                                    "label":  "agent Tailor-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:12:26+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-8 (loop)"
                                }
                            ],
                 "agents":  [
+                               {
+                                   "role":  "Mason",
+                                   "task":  "T74 cars react more realistically",
+                                   "since":  null
+                               },
                                {
                                    "role":  "Porter3",
                                    "task":  "Queue lanes, TEAM.md Randy, T09 decision",
@@ -2218,6 +2223,11 @@
                                {
                                    "role":  "Smith",
                                    "task":  "You are Smith (Tools en build) for the game project \"Just Popping Out\" (internal",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Tailor",
+                                   "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
                                }
                            ]
