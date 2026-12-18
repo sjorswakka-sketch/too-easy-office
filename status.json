@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:55:31+01:00",
+    "updated":  "2026-12-18T10:56:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:55:31+01:00"
+                             "updated":  "2026-12-18T10:56:06+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:48:39Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "2 taken: Coordinating; Complete sprint 2 board for both sides (API)",
-                        "since":  "2026-12-18T10:54:55+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T10:55:42+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -1365,6 +1365,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T10:55:42+01:00",
+                                "who":  "Foreman",
+                                "text":  "Complete sprint 2 board for both sides (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T10:53:27+01:00",
                                 "who":  "Scout",
                                 "text":  "Sjors play notes part 2 into findings and stories (API)"
@@ -2168,35 +2173,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:53:25+01:00",
-                "callsToday":  267,
-                "tokensToday":  11567928,
-                "costToday":  10.4513,
+                "lastCall":  "2026-12-18T10:56:09+01:00",
+                "callsToday":  277,
+                "tokensToday":  11825931,
+                "costToday":  10.8071,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T10:53:25+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
+                                   "t":  "2026-12-18T10:56:09+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:53:17+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
+                                   "t":  "2026-12-18T10:56:06+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:53:14+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
+                                   "t":  "2026-12-18T10:56:03+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:53:08+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
+                                   "t":  "2026-12-18T10:56:01+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:53:07+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-7 (loop)"
+                                   "t":  "2026-12-18T10:55:56+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
                                }
                            ],
                 "agents":  [
