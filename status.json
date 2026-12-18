@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:15:35+01:00",
+    "updated":  "2026-12-18T09:16:16+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:15:35+01:00"
+                             "updated":  "2026-12-18T09:16:16+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:07:57Z"
@@ -2155,35 +2155,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:15:39+01:00",
-                "callsToday":  90,
-                "tokensToday":  2746318,
-                "costToday":  4.953,
+                "lastCall":  "2026-12-18T09:16:14+01:00",
+                "callsToday":  105,
+                "tokensToday":  3845781,
+                "costToday":  5.2249,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T09:15:39+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:15:35+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:15:33+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:15:31+01:00",
+                                   "t":  "2026-12-18T09:16:14+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:15:28+01:00",
+                                   "t":  "2026-12-18T09:16:12+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:12+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-5 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:09+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Porter3-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:06+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-5 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2200,6 +2200,11 @@
                                {
                                    "role":  "Scout",
                                    "task":  "Quick wins from the three new reports",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Release notes draft for the next playtest",
                                    "since":  null
                                },
                                {
