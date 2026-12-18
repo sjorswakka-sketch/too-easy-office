@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:13:19+01:00",
+    "updated":  "2026-12-18T13:13:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:13:19+01:00"
+                             "updated":  "2026-12-18T13:13:59+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:13:13Z"
+                               "updated":  "2026-12-18T12:13:58Z"
                            }
               },
     "members":  [
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
+                        "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T12:13:13Z"
+                        "since":  "2026-12-18T12:13:19Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T12:13:13Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 64",
+                        "since":  "2026-12-18T12:13:42Z"
                     },
                     {
                         "id":  "Jens",
@@ -1979,11 +1979,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:17:36+01:00",
-                "callsToday":  380,
-                "tokensToday":  20314383,
-                "costToday":  14.5722,
+                "lastCall":  "2026-12-18T13:13:48+01:00",
+                "callsToday":  381,
+                "tokensToday":  20325041,
+                "costToday":  14.6303,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T13:13:48+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 64 review"
+                               },
                                {
                                    "t":  "2026-12-18T11:17:36+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2001,11 +2006,6 @@
                                },
                                {
                                    "t":  "2026-12-18T11:17:26+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:17:24+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-2 (loop)"
                                }
