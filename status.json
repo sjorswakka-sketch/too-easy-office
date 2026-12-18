@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:54:48+01:00",
+    "updated":  "2026-12-18T10:55:31+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:54:48+01:00"
+                             "updated":  "2026-12-18T10:55:31+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:48:39Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:53:51+01:00"
+                        "state":  "working",
+                        "task":  "2 taken: Coordinating; Complete sprint 2 board for both sides (API)",
+                        "since":  "2026-12-18T10:54:55+01:00"
                     },
                     {
                         "id":  "Porter1",
