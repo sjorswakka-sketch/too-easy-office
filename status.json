@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:06:40+01:00",
+    "updated":  "2026-12-18T08:07:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:06:40+01:00"
+                             "updated":  "2026-12-18T08:07:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:06:23Z"
@@ -758,8 +758,8 @@
                                      "task":  "T38",
                                      "what":  "News blames the hero only for his own damage",
                                      "owner":  "Danny (Backend)",
-                                     "status":  "todo",
-                                     "note":  "if room"
+                                     "status":  "in progress",
+                                     "note":  "#52 delivered 2026-12-18, Porter 1 builds and tests"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -2081,11 +2081,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-17T21:44:49+01:00",
-                "callsToday":  0,
+                "lastCall":  "2026-12-18T08:40:00+01:00",
+                "callsToday":  1,
                 "tokensToday":  0,
-                "costToday":  0,
+                "costToday":  3.1,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T08:40:00+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PRs 53-62 reviews (21 calls, summed; lines lost wi"
+                               },
                                {
                                    "t":  "2026-12-17T21:44:49+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2105,11 +2110,6 @@
                                    "t":  "2026-12-17T21:08:00+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Mason 2: DEVLOG and role notes"
-                               },
-                               {
-                                   "t":  "2026-12-17T21:02:30+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Mason: realistic pass devlog and role notes"
                                }
                            ],
                 "agents":  [
