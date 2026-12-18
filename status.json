@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:02:00+01:00",
+    "updated":  "2026-12-18T11:02:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:02:00+01:00"
+                             "updated":  "2026-12-18T11:02:40+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:58:43Z"
@@ -2173,11 +2173,26 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:01:41+01:00",
-                "callsToday":  298,
-                "tokensToday":  13740475,
-                "costToday":  12.2151,
+                "lastCall":  "2026-12-18T11:02:16+01:00",
+                "callsToday":  301,
+                "tokensToday":  14144059,
+                "costToday":  12.4231,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T11:02:16+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T11:02:12+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T11:02:09+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Foreman-1 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T11:01:41+01:00",
                                    "model":  "claude-opus-5-5",
@@ -2185,21 +2200,6 @@
                                },
                                {
                                    "t":  "2026-12-18T11:01:23+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Foreman-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:00:08+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Foreman-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:58:58+01:00",
-                                   "model":  "claude-opus-5-5",
-                                   "label":  "agent Foreman-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:58:56+01:00",
                                    "model":  "claude-opus-5-5",
                                    "label":  "agent Foreman-1 (loop)"
                                }
