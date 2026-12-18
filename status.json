@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:13:26+01:00",
+    "updated":  "2026-12-18T08:14:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:13:26+01:00"
+                             "updated":  "2026-12-18T08:14:06+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:06:23Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "PR 52 T38 news blame (C++)",
-                        "since":  "2026-12-18T07:51:54+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T08:13:58+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -1367,6 +1367,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-18T08:13:58+01:00",
+                                "who":  "Porter 1",
+                                "text":  "PR 52 T38 news blame (C++)"
+                            },
                             {
                                 "t":  "2026-12-18T08:09:25+01:00",
                                 "who":  "Smith",
