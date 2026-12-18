@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:47:56+01:00",
+    "updated":  "2026-12-18T10:48:44+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:47:56+01:00"
+                             "updated":  "2026-12-18T10:48:44+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:38:37Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T10:24:14+01:00"
                     },
                     {
@@ -68,9 +68,9 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "T75 import clips, fix Slam, prove",
-                        "since":  "2026-12-18T10:25:19+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T10:48:38+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Sjors\u0027 play notes into findings and stories (API)",
-                        "since":  "2026-12-18T10:45:28+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T10:48:27+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1365,6 +1365,16 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T10:48:38+01:00",
+                                "who":  "Tailor",
+                                "text":  "T75 import clips, fix Slam, prove"
+                            },
+                            {
+                                "t":  "2026-12-18T10:48:27+01:00",
+                                "who":  "Scout",
+                                "text":  "Sjors\u0027 play notes into findings and stories (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T10:37:17+01:00",
                                 "who":  "Scout",
                                 "text":  "FD-24 creator magenta tint cause"
@@ -2153,33 +2163,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:47:42+01:00",
-                "callsToday":  240,
-                "tokensToday":  10308345,
-                "costToday":  9.8755,
+                "lastCall":  "2026-12-18T10:48:26+01:00",
+                "callsToday":  245,
+                "tokensToday":  10572091,
+                "costToday":  9.9819,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T10:47:42+01:00",
+                                   "t":  "2026-12-18T10:48:26+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:47:26+01:00",
+                                   "t":  "2026-12-18T10:48:19+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:47:07+01:00",
+                                   "t":  "2026-12-18T10:48:17+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:46:24+01:00",
+                                   "t":  "2026-12-18T10:48:15+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:46:21+01:00",
+                                   "t":  "2026-12-18T10:48:08+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-6 (loop)"
                                }
@@ -2216,6 +2226,11 @@
                                    "since":  null
                                },
                                {
+                                   "role":  "Scout",
+                                   "task":  "Sjors\u0027 play notes into findings and stories",
+                                   "since":  null
+                               },
+                               {
                                    "role":  "Scribe",
                                    "task":  "Refresh PROJECT_STATE.md",
                                    "since":  null
@@ -2239,11 +2254,6 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Sjors\u0027 play notes into findings and stories",
-                                   "since":  "2026-12-18T10:45:28+01:00"
                                }
                            ]
             }
