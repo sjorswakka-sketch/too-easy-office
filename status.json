@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:36:27+01:00",
+    "updated":  "2026-12-18T13:37:07+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:36:27+01:00"
+                             "updated":  "2026-12-18T13:37:07+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:34:51Z"
+                               "updated":  "2026-12-18T12:36:50Z"
                            }
               },
     "members":  [
@@ -123,8 +123,8 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-18T12:34:34Z"
+                        "task":  "Danny en Perry",
+                        "since":  "2026-12-18T12:36:34Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T12:14:43Z"
+                        "state":  "working",
+                        "task":  "T77",
+                        "since":  "2026-12-18T12:36:34Z"
                     },
                     {
                         "id":  "Jens",
