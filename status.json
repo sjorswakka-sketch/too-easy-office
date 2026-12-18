@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T07:51:13+01:00",
+    "updated":  "2026-12-18T07:52:03+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T07:51:13+01:00"
+                             "updated":  "2026-12-18T07:52:03+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T06:49:23Z"
@@ -32,9 +32,9 @@
                         "name":  "Porter 1",
                         "role":  "Controle en PR\u0027s · code Danny",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T22:03:43+01:00"
+                        "state":  "working",
+                        "task":  "PR 52 T38 news blame (C++)",
+                        "since":  "2026-12-18T07:51:54+01:00"
                     },
                     {
                         "id":  "Porter2",
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T18:38:24+01:00"
+                        "state":  "working",
+                        "task":  "PRs 53-61 text-only (API reviews)",
+                        "since":  "2026-12-18T07:52:03+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -1329,6 +1329,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-18T07:51:58+01:00",
+                                "who":  "Porter 3",
+                                "text":  "PRs 53-61 text-only (API reviews)"
+                            },
                             {
                                 "t":  "2026-12-18T07:50:36+01:00",
                                 "who":  "Foreman",
