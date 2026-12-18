@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:39:05+01:00",
+    "updated":  "2026-12-18T15:39:41+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:39:05+01:00"
+                             "updated":  "2026-12-18T15:39:41+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -95,9 +95,9 @@
                         "name":  "Tuner",
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Tuner technique note: Niagara effects (API)",
-                        "since":  "2026-12-18T15:37:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T15:39:22+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -1247,6 +1247,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T15:39:22+01:00",
+                                "who":  "Tuner",
+                                "text":  "Tuner technique note: Niagara effects (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T15:36:59+01:00",
                                 "who":  "Scout",
                                 "text":  "Eight Unreal techniques into the backlog (API)"
@@ -2110,33 +2115,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:38:51+01:00",
-                "callsToday":  478,
-                "tokensToday":  23678950,
-                "costToday":  17.4146,
+                "lastCall":  "2026-12-18T15:39:37+01:00",
+                "callsToday":  482,
+                "tokensToday":  23945027,
+                "costToday":  17.6218,
                 "recent":  [
                                {
+                                   "t":  "2026-12-18T15:39:37+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tailor-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:39:21+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:39:16+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:39:15+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-4 (loop)"
+                               },
+                               {
                                    "t":  "2026-12-18T15:38:51+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tailor-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:38:47+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tailor-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:38:41+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:38:38+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:38:36+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-3 (loop)"
                                }
@@ -2158,6 +2163,11 @@
                                    "since":  null
                                },
                                {
+                                   "role":  "Tuner",
+                                   "task":  "Tuner technique note: Niagara effects",
+                                   "since":  null
+                               },
+                               {
                                    "role":  "Tailor",
                                    "task":  "Tailor technique notes: Motion Matching and physical animation",
                                    "since":  "2026-12-18T15:37:19+01:00"
@@ -2171,11 +2181,6 @@
                                    "role":  "Scribe",
                                    "task":  "Scribe tone and lore note",
                                    "since":  "2026-12-18T15:37:26+01:00"
-                               },
-                               {
-                                   "role":  "Tuner",
-                                   "task":  "Tuner technique note: Niagara effects",
-                                   "since":  "2026-12-18T15:37:23+01:00"
                                }
                            ]
             }
