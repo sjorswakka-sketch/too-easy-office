@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:07:20+01:00",
+    "updated":  "2026-12-18T08:08:00+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:07:20+01:00"
+                             "updated":  "2026-12-18T08:08:00+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:06:23Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
