@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:08:00+01:00",
+    "updated":  "2026-12-18T08:08:46+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:08:00+01:00"
+                             "updated":  "2026-12-18T08:08:46+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:06:23Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
@@ -113,9 +113,9 @@
                         "name":  "Smith",
                         "role":  "Tools en build",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T22:17:22+01:00"
+                        "state":  "working",
+                        "task":  "Out (internal (API)",
+                        "since":  "2026-12-18T08:08:46+01:00"
                     },
                     {
                         "id":  "Tinus",
