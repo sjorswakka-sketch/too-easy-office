@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:16:08+01:00",
+    "updated":  "2026-12-18T08:16:46+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:16:08+01:00"
+                             "updated":  "2026-12-18T08:16:46+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:14:54Z"
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-17T19:15:06+01:00"
+                        "state":  "working",
+                        "task":  "grading counts only hero damage",
+                        "since":  "2026-12-18T08:16:34+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -342,6 +342,15 @@
                                      "owner":  "Scout (Test en QA)",
                                      "status":  "done",
                                      "note":  "2026-12-17: M04Stands Clean B with the protected stand damaged; M04Arena 3 of 3"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T11",
+                                     "what":  "Mission grading counts only the hero\u0027s damage (enemy and script damage no longer push a mission to Messy); follow-up of T38, Sjors\u0027 decision 2026-12-18",
+                                     "owner":  "Scribe (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
