@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T07:57:28+01:00",
+    "updated":  "2026-12-18T07:58:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T07:57:28+01:00"
+                             "updated":  "2026-12-18T07:58:06+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T06:56:29Z"
+                               "updated":  "2026-12-18T06:57:34Z"
                            }
               },
     "members":  [
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-18T06:56:29Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T06:57:34Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T27",
-                        "since":  "2026-12-18T06:49:01Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T06:57:34Z"
                     },
                     {
                         "id":  "Perry",
@@ -900,6 +900,24 @@
                                      "owner":  "Felix (Visuals; Perry checks)",
                                      "status":  "todo",
                                      "note":  "after T49"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S3",
+                                     "task":  "T74",
+                                     "what":  "Cars react more realistically: push by distance, tumbling, broken glass, crash, horn and alarm cues (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
+                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  "after #52, T38, is merged"
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S2",
+                                     "task":  "T75",
+                                     "what":  "Ulmgrath Rise and Slam clips (Blender script) and Hollow Trooper motion (C++); head office imports and checks (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
+                                     "owner":  "Felix (Visuals) part 1, Danny (Backend) part 2; Perry checks",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Others",
@@ -1674,6 +1692,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T07:58:10+01:00",
+                                  "who":  "Danny",
+                                  "text":  "T27"
+                              },
                               {
                                   "t":  "2026-12-18T07:56:09+01:00",
                                   "who":  "Tinus",
