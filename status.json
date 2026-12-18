@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:04:34+01:00",
+    "updated":  "2026-12-18T11:05:11+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:04:34+01:00"
+                             "updated":  "2026-12-18T11:05:11+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:58:43Z"
@@ -266,7 +266,7 @@
                                      "section":  "Head office (crew)",
                                      "story":  "E6.S1",
                                      "task":  "E6.S1.T11",
-                                     "what":  "[API] Copyright line for Just Popping Out in the in-game credits, under the Unreal Engine notice in `TEHUDCredits.cpp`, logged as a `[Credits]` line; holder name from Sjors (new task id, to be added to `BACKLOG.md`)",
+                                     "what":  "[API] Copyright line for Just Popping Out in the in-game credits, under the Unreal Engine notice in `TEHUDCredits.cpp`, logged as a `[Credits]` line; holder: Sjors Wakka (decided 2026-12-18)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "todo",
                                      "note":  ""
