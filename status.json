@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:28:05+01:00",
+    "updated":  "2026-12-18T08:28:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:28:05+01:00"
+                             "updated":  "2026-12-18T08:28:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:14:54Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T08:27:43+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T08:28:23+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T08:27:06+01:00"
+                        "state":  "working",
+                        "task":  "protected objects and reputation hero-only",
+                        "since":  "2026-12-18T08:28:46+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -351,6 +351,15 @@
                                      "owner":  "Scribe (Backend)",
                                      "status":  "done",
                                      "note":  "2026-12-18: hidden run QA_T11 (M05): trooper break of the Weather Station logs `cause enemy`, `[Grade] ... counted=0`, mission meter unchanged at EUR 9088343; hero punches `counted=1`"
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T12",
+                                     "what":  "Protected objects broken by an enemy no longer force Messy, and reputation reacts only to the hero\u0027s damage (follow-up of T11, Sjors\u0027 decision 2026-12-18)",
+                                     "owner":  "Scribe (Backend)",
+                                     "status":  "in progress",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
