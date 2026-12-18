@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:12:32+01:00",
+    "updated":  "2026-12-18T10:13:14+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:12:32+01:00"
+                             "updated":  "2026-12-18T10:13:14+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:08:25Z"
@@ -2148,11 +2148,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:12:32+01:00",
-                "callsToday":  225,
-                "tokensToday":  9860279,
-                "costToday":  9.5644,
+                "lastCall":  "2026-12-18T10:12:39+01:00",
+                "callsToday":  226,
+                "tokensToday":  9909082,
+                "costToday":  9.5799,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T10:12:39+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Smith-8 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T10:12:32+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2172,11 +2177,6 @@
                                    "t":  "2026-12-18T10:12:28+01:00",
                                    "model":  "claude-opus-5-5",
                                    "label":  "agent Tailor-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T10:12:26+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Smith-8 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2223,6 +2223,11 @@
                                {
                                    "role":  "Smith",
                                    "task":  "You are Smith (Tools en build) for the game project \"Just Popping Out\" (internal",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Smith",
+                                   "task":  "Office: API-loop desks reset to idle and land on the done board at start",
                                    "since":  null
                                },
                                {
