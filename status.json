@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:40:17+01:00",
+    "updated":  "2026-12-18T13:40:56+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:40:17+01:00"
+                             "updated":  "2026-12-18T13:40:56+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:39:56Z"
+                               "updated":  "2026-12-18T12:40:19Z"
                            }
               },
     "members":  [
@@ -122,27 +122,27 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-18T12:39:56Z"
+                        "state":  "waiting",
+                        "task":  "Danny",
+                        "since":  "2026-12-18T12:40:19Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T12:37:23Z"
+                        "state":  "working",
+                        "task":  "T57",
+                        "since":  "2026-12-18T12:40:19Z"
                     },
                     {
                         "id":  "Perry",
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T12:39:56Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 65, 66",
+                        "since":  "2026-12-18T12:40:03Z"
                     },
                     {
                         "id":  "Jens",
