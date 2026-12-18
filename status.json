@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:36:22+01:00",
+    "updated":  "2026-12-18T15:36:59+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:36:22+01:00"
+                             "updated":  "2026-12-18T15:36:59+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Eight Unreal techniques into the backlog (API)",
-                        "since":  "2026-12-18T15:34:56+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T15:36:59+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1247,6 +1247,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T15:36:59+01:00",
+                                "who":  "Scout",
+                                "text":  "Eight Unreal techniques into the backlog (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T14:51:05+01:00",
                                 "who":  "Porter 3",
                                 "text":  "Read ponytail.dev install page"
@@ -2105,33 +2110,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:35:43+01:00",
-                "callsToday":  425,
-                "tokensToday":  21495045,
-                "costToday":  16.154,
+                "lastCall":  "2026-12-18T15:36:58+01:00",
+                "callsToday":  429,
+                "tokensToday":  21708098,
+                "costToday":  16.3385,
                 "recent":  [
                                {
+                                   "t":  "2026-12-18T15:36:58+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-9 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:36:54+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-9 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:36:53+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-9 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:36:50+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scout-9 (loop)"
+                               },
+                               {
                                    "t":  "2026-12-18T15:35:43+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-9 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:35:22+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-9 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:35:20+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-9 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:35:18+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-9 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:35:18+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-9 (loop)"
                                }
@@ -2143,14 +2148,14 @@
                                    "since":  null
                                },
                                {
-                                   "role":  "Tuner",
-                                   "task":  "T76 feel numbers into hero tuning",
+                                   "role":  "Scout",
+                                   "task":  "Eight Unreal techniques into the backlog",
                                    "since":  null
                                },
                                {
-                                   "role":  "Scout",
-                                   "task":  "Eight Unreal techniques into the backlog",
-                                   "since":  "2026-12-18T15:34:56+01:00"
+                                   "role":  "Tuner",
+                                   "task":  "T76 feel numbers into hero tuning",
+                                   "since":  null
                                }
                            ]
             }
