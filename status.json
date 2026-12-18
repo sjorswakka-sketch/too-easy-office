@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T10:07:51+01:00",
+    "updated":  "2026-12-18T10:08:29+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:07:51+01:00"
+                             "updated":  "2026-12-18T10:08:29+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T08:58:18Z"
+                               "updated":  "2026-12-18T09:08:25Z"
                            }
               },
     "members":  [
@@ -70,7 +70,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T21:23:13+01:00"
+                        "since":  "2026-12-18T10:08:32+01:00"
                     },
                     {
                         "id":  "Mason",
@@ -79,7 +79,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T21:45:28+01:00"
+                        "since":  "2026-12-18T10:08:32+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -88,7 +88,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T09:13:38+01:00"
+                        "since":  "2026-12-18T10:08:32+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -1365,6 +1365,21 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T10:08:32+01:00",
+                                "who":  "Scribe",
+                                "text":  "T09 news headlines and ambient lines (API)"
+                            },
+                            {
+                                "t":  "2026-12-18T10:08:32+01:00",
+                                "who":  "Mason",
+                                "text":  "T74 cars react more realistically (API)"
+                            },
+                            {
+                                "t":  "2026-12-18T10:08:32+01:00",
+                                "who":  "Tailor",
+                                "text":  "T75 Ulmgrath clips and Trooper motion (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T09:15:39+01:00",
                                 "who":  "Scout",
                                 "text":  "Release notes draft for the next playtest (API)"
@@ -2128,11 +2143,26 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:18:23+01:00",
-                "callsToday":  114,
-                "tokensToday":  4275358,
-                "costToday":  6.1313,
+                "lastCall":  "2026-12-18T10:08:31+01:00",
+                "callsToday":  117,
+                "tokensToday":  4287238,
+                "costToday":  6.1895,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T10:08:31+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Tailor-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:08:31+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Scribe-5 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T10:08:30+01:00",
+                                   "model":  "claude-opus-5-5",
+                                   "label":  "agent Mason-1 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T09:18:23+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2142,21 +2172,6 @@
                                    "t":  "2026-12-18T09:18:21+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "sprite: warning"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:18:17+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "sprite: tip"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:18:03+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "sprite: news"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:17:36+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Foreman: sprint 2 proposal draft"
                                }
                            ],
                 "agents":  [
