@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:12:57+01:00",
+    "updated":  "2026-12-18T09:13:35+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:12:57+01:00"
+                             "updated":  "2026-12-18T09:13:35+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:07:57Z"
@@ -52,7 +52,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T09:09:45+01:00"
+                        "since":  "2026-12-18T09:13:38+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -88,7 +88,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T08:59:52+01:00"
+                        "since":  "2026-12-18T09:13:38+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -106,7 +106,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-17T17:35:32+01:00"
+                        "since":  "2026-12-18T09:13:38+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1392,6 +1392,21 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T09:13:38+01:00",
+                                "who":  "Scout",
+                                "text":  "Feel checklist for testers (API)"
+                            },
+                            {
+                                "t":  "2026-12-18T09:13:38+01:00",
+                                "who":  "Scribe",
+                                "text":  "Refresh PROJECT_STATE.md (API)"
+                            },
+                            {
+                                "t":  "2026-12-18T09:13:38+01:00",
+                                "who":  "Porter 3",
+                                "text":  "Check Jens\u0027 open task files for vague parts (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T09:09:45+01:00",
                                 "who":  "Porter 3",
                                 "text":  "Queue lanes, TEAM.md Randy, T09 decision (API)"
@@ -2130,35 +2145,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:10:12+01:00",
-                "callsToday":  24,
-                "tokensToday":  400216,
-                "costToday":  3.8825,
+                "lastCall":  "2026-12-18T09:13:38+01:00",
+                "callsToday":  31,
+                "tokensToday":  439157,
+                "costToday":  3.9565,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T09:10:12+01:00",
+                                   "t":  "2026-12-18T09:13:38+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-1 (loop)"
+                                   "label":  "agent Porter3-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:10:08+01:00",
+                                   "t":  "2026-12-18T09:13:37+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-1 (loop)"
+                                   "label":  "agent Scribe-4 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:10:05+01:00",
+                                   "t":  "2026-12-18T09:13:36+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-1 (loop)"
+                                   "label":  "agent Scout-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:10:04+01:00",
+                                   "t":  "2026-12-18T09:13:35+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-1 (loop)"
+                                   "label":  "agent Porter3-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:10:01+01:00",
+                                   "t":  "2026-12-18T09:13:35+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-1 (loop)"
+                                   "label":  "agent Scribe-4 (loop)"
                                }
                            ],
                 "agents":  [
