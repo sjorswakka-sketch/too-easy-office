@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:51:00+01:00",
+    "updated":  "2026-12-18T13:51:36+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:51:00+01:00"
+                             "updated":  "2026-12-18T13:51:36+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:50:55Z"
+                               "updated":  "2026-12-18T12:51:18Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T13:14:43+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T13:51:12+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -123,8 +123,8 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "waiting",
-                        "task":  "Danny",
-                        "since":  "2026-12-18T12:50:39Z"
+                        "task":  "Danny en Perry",
+                        "since":  "2026-12-18T12:51:12Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 65, 66, 67, 68",
-                        "since":  "2026-12-18T12:50:32Z"
+                        "state":  "working",
+                        "task":  "T78",
+                        "since":  "2026-12-18T12:51:07Z"
                     },
                     {
                         "id":  "Jens",
@@ -1520,6 +1520,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T13:51:39+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 65, 66, 67, 68"
+                              },
                               {
                                   "t":  "2026-12-18T13:48:30+01:00",
                                   "who":  "Perry",
