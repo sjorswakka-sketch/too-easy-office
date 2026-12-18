@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:05:11+01:00",
+    "updated":  "2026-12-18T11:05:48+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:05:11+01:00"
+                             "updated":  "2026-12-18T11:05:48+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:58:43Z"
@@ -168,7 +168,7 @@
                      ],
     "sprint":  {
                    "name":  "Sprint 2",
-                   "dates":  "starts when this board is complete, ends when its work is done",
+                   "dates":  "started Friday 18 December, ends when its work is done",
                    "goal":  "the six open bugs FD-24 to FD-29 fixed and a test panel in every playtest build, with the feel round and the visual-base lift designed, picked by Sjors and their first rounds built, so the next play session is about how the game feels and looks, not about what is broken.",
                    "end":  null,
                    "tasks":  [
