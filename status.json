@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:12:42+01:00",
+    "updated":  "2026-12-18T13:13:19+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:12:42+01:00"
+                             "updated":  "2026-12-18T13:13:19+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:11:23Z"
+                               "updated":  "2026-12-18T12:13:13Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T13:10:09+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T13:12:59+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Perry",
-                        "since":  "2026-12-18T12:11:07Z"
+                        "state":  "working",
+                        "task":  "",
+                        "since":  "2026-12-18T12:13:13Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T84",
-                        "since":  "2026-12-18T12:11:07Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T12:13:13Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,7 +164,11 @@
                     }
                 ],
     "pullRequests":  [
-
+                         {
+                             "number":  64,
+                             "title":  "T84: credits list and copyright wording",
+                             "state":  "open"
+                         }
                      ],
     "sprint":  {
                    "name":  "Sprint 2",
@@ -1501,6 +1505,16 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T13:13:22+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T84"
+                              },
+                              {
+                                  "t":  "2026-12-18T13:13:22+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "Perry"
+                              },
                               {
                                   "t":  "2026-12-18T13:11:31+01:00",
                                   "who":  "Danny",
