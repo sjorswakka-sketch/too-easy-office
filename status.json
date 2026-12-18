@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:23:01+01:00",
+    "updated":  "2026-12-18T11:23:40+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:23:01+01:00"
+                             "updated":  "2026-12-18T11:23:40+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:18:49Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T11:09:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T11:23:40+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -383,7 +383,7 @@
                                      "section":  "Head office (crew)",
                                      "story":  "E2.S3",
                                      "task":  "E2.S3.T1",
-                                     "what":  "[Unreal] Camera no longer pulls in sharply near walls (starts after Danny\u0027s T76 is merged: same file)",
+                                     "what":  "[Unreal] Camera no longer pulls in sharply near walls (starts after T76 is merged: same file)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "todo",
                                      "note":  ""
@@ -392,7 +392,7 @@
                                      "section":  "Head office (crew)",
                                      "story":  "E2.S5",
                                      "task":  "E2.S5.T5",
-                                     "what":  "[Unreal] Punch round: build Sjors\u0027 pick (after E2.S5.T4 and Danny\u0027s T57 + T59 and T76)",
+                                     "what":  "[Unreal] Punch round: build Sjors\u0027 pick (after E2.S5.T4 and Danny\u0027s T57 + T59, then T76)",
                                      "owner":  "Tuner (Frontend)",
                                      "status":  "todo",
                                      "note":  ""
@@ -491,8 +491,8 @@
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E2.S5",
                                      "task":  "T76",
-                                     "what":  "Feel numbers into hero tuning: punch angle and camera-shake literals, behaviour unchanged",
-                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "what":  "[API] Feel numbers into hero tuning: punch angle and camera-shake literals, behaviour unchanged (taken over from Danny on Sjors\u0027 rule, 2026-12-18; starts when Danny\u0027s T57 + T59 are merged, same file)",
+                                     "owner":  "Tuner (Frontend)",
                                      "status":  "todo",
                                      "note":  ""
                                  },
