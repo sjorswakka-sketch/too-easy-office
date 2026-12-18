@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T12:14:11+01:00",
+    "updated":  "2026-12-18T12:14:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T12:14:11+01:00"
+                             "updated":  "2026-12-18T12:14:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T11:09:13Z"
@@ -2020,11 +2020,6 @@
                                {
                                    "role":  "Scout",
                                    "task":  "Sjors play notes part 2 into findings and stories",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Scribe",
-                                   "task":  "Refresh PROJECT_STATE.md",
                                    "since":  null
                                },
                                {
