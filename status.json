@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:39:37+01:00",
+    "updated":  "2026-12-18T13:40:17+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:39:37+01:00"
+                             "updated":  "2026-12-18T13:40:17+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:39:33Z"
+                               "updated":  "2026-12-18T12:39:56Z"
                            }
               },
     "members":  [
@@ -123,8 +123,8 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T77",
-                        "since":  "2026-12-18T12:39:33Z"
+                        "task":  "",
+                        "since":  "2026-12-18T12:39:56Z"
                     },
                     {
                         "id":  "Danny",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "T77",
-                        "since":  "2026-12-18T12:36:34Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T12:39:56Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  66,
+                             "title":  "T26: Reaction lines for the hero\u0027s looks",
+                             "state":  "open"
+                         },
                          {
                              "number":  65,
                              "title":  "T77: Log the hero\u0027s run curve from a standing start",
@@ -1505,6 +1510,16 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T13:40:20+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T77"
+                              },
+                              {
+                                  "t":  "2026-12-18T13:40:20+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T77"
+                              },
                               {
                                   "t":  "2026-12-18T13:37:48+01:00",
                                   "who":  "Danny",
