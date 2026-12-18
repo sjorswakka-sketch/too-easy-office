@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:15:04+01:00",
+    "updated":  "2026-12-18T11:15:43+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:15:04+01:00"
+                             "updated":  "2026-12-18T11:15:43+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -1935,11 +1935,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:14:16+01:00",
-                "callsToday":  364,
-                "tokensToday":  18898654,
-                "costToday":  14.0805,
+                "lastCall":  "2026-12-18T11:15:31+01:00",
+                "callsToday":  365,
+                "tokensToday":  19055107,
+                "costToday":  14.2028,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T11:15:31+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-1 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T11:14:16+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1957,11 +1962,6 @@
                                },
                                {
                                    "t":  "2026-12-18T11:13:41+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:13:39+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                }
