@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:04:39+01:00",
+    "updated":  "2026-12-18T08:05:20+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:04:39+01:00"
+                             "updated":  "2026-12-18T08:05:20+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:03:30Z"
@@ -821,8 +821,8 @@
                                      "task":  "T48",
                                      "what":  "Reference board for the chosen look (more realistic): buildings, streets, light, colour (research)",
                                      "owner":  "Felix (Visuals)",
-                                     "status":  "todo",
-                                     "note":  "after T66 step 1"
+                                     "status":  "done",
+                                     "note":  "2026-12-18"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -839,8 +839,8 @@
                                      "task":  "T49",
                                      "what":  "Reference sheets: city, buildings and street furniture, realistic (research)",
                                      "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "todo",
-                                     "note":  "after T51 cars"
+                                     "status":  "done",
+                                     "note":  "2026-12-18"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
@@ -848,8 +848,8 @@
                                      "task":  "T52",
                                      "what":  "Reference list: sound and interface, from the sound design and the chosen music (research)",
                                      "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "todo",
-                                     "note":  "after T49"
+                                     "status":  "done",
+                                     "note":  "2026-12-18"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
