@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:13:35+01:00",
+    "updated":  "2026-12-18T09:14:17+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:13:35+01:00"
+                             "updated":  "2026-12-18T09:14:17+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:07:57Z"
@@ -106,7 +106,7 @@
                         "group":  "workshop",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T09:13:38+01:00"
+                        "since":  "2026-12-18T09:14:20+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1392,6 +1392,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T09:14:20+01:00",
+                                "who":  "Scout",
+                                "text":  "Quick wins from the three new reports (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T09:13:38+01:00",
                                 "who":  "Scout",
                                 "text":  "Feel checklist for testers (API)"
@@ -2145,41 +2150,51 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:13:38+01:00",
-                "callsToday":  31,
-                "tokensToday":  439157,
-                "costToday":  3.9565,
+                "lastCall":  "2026-12-18T09:14:18+01:00",
+                "callsToday":  62,
+                "tokensToday":  1213030,
+                "costToday":  4.3977,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T09:13:38+01:00",
+                                   "t":  "2026-12-18T09:14:18+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:13:37+01:00",
+                                   "t":  "2026-12-18T09:14:16+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-4 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:13:36+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:13:35+01:00",
+                                   "t":  "2026-12-18T09:14:15+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T09:13:35+01:00",
+                                   "t":  "2026-12-18T09:14:12+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-4 (loop)"
+                                   "label":  "agent Scout-4 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:14:12+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Porter3-2 (loop)"
                                }
                            ],
                 "agents":  [
                                {
                                    "role":  "Porter3",
                                    "task":  "Queue lanes, TEAM.md Randy, T09 decision",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Feel checklist for testers",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scribe",
+                                   "task":  "Refresh PROJECT_STATE.md",
                                    "since":  null
                                },
                                {
