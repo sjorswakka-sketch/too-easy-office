@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:55:01+01:00",
+    "updated":  "2026-12-18T13:55:37+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:55:01+01:00"
+                             "updated":  "2026-12-18T13:55:37+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:54:42Z"
+                               "updated":  "2026-12-18T12:55:04Z"
                            }
               },
     "members":  [
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 2 crew",
                         "since":  "2026-12-18T13:51:12+01:00"
                     },
                     {
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T09:13:38+01:00"
+                        "state":  "working",
+                        "task":  "PRs 70-71 (T17, T18 text)",
+                        "since":  "2026-12-18T13:55:10+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -122,9 +122,9 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
+                        "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T12:54:42Z"
+                        "since":  "2026-12-18T12:54:58Z"
                     },
                     {
                         "id":  "Danny",
