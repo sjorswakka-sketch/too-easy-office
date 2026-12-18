@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T14:17:30+01:00",
+    "updated":  "2026-12-18T14:18:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T14:17:30+01:00"
+                             "updated":  "2026-12-18T14:18:15+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T13:15:08Z"
@@ -2111,11 +2111,7 @@
                                }
                            ],
                 "agents":  [
-                               {
-                                   "role":  "Tuner",
-                                   "task":  "Copyright line in the in-game credits",
-                                   "since":  null
-                               }
+
                            ]
             }
 }
