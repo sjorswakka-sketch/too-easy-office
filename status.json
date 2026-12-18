@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:00:50+01:00",
+    "updated":  "2026-12-18T09:01:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:00:50+01:00"
+                             "updated":  "2026-12-18T09:01:27+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:35:43Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T08:28:23+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T09:01:20+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -358,8 +358,8 @@
                                      "task":  "E1.S2.T12",
                                      "what":  "Protected objects broken by an enemy no longer force Messy, and reputation reacts only to the hero\u0027s damage (follow-up of T11, Sjors\u0027 decision 2026-12-18)",
                                      "owner":  "Scribe (Backend)",
-                                     "status":  "in progress",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: M05 hidden run logged `[Grade] protected Launderette window cause enemy forced=0`, `[Rep] damage 11571 cause enemy counted=0`, hero punches `[Rep] ... cause hero counted=1`; final `protected objects intact`, Messy only from the hero\u0027s EUR 12M"
                                  },
                                  {
                                      "section":  "Head office (crew)",
