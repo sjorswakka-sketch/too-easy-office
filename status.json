@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:21:01+01:00",
+    "updated":  "2026-12-18T11:21:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:21:01+01:00"
+                             "updated":  "2026-12-18T11:21:42+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:18:49Z"
@@ -259,8 +259,8 @@
                                      "task":  "E7.S3.T1",
                                      "what":  "[API] Test panel design note: key, TEST ONLY marking, kept out of release builds, button list with Scout\u0027s additions; Sjors strikes or adds",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: `Docs/Design/TEST_PANEL.md` (F9, TEST ONLY band, not in Shipping); Sjors\u0027 answers pending"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -268,8 +268,8 @@
                                      "task":  "E6.S1.T11",
                                      "what":  "[API] Copyright line for Just Popping Out in the in-game credits, under the Unreal Engine notice in `TEHUDCredits.cpp`, logged as a `[Credits]` line; holder: Sjors Wakka (decided 2026-12-18)",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: line in boot credit and end panel, `[Credits] copyright line shown`; build, Roam, CrowdCharge pass"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -277,8 +277,8 @@
                                      "task":  "E2.S5.T1",
                                      "what":  "[API] Punch note: charge, dosing and hit, current values, options with cost, recommendation (\"realistic, but the force must come across\"; uses Felix\u0027 T82)",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_PUNCH.md`, option B recommended; Sjors\u0027 pick pending"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -286,8 +286,8 @@
                                      "task":  "E2.S5.T2",
                                      "what":  "[API] Movement note: running, jumping, air dash, with a build-up curve against \"0 to 100 at once\" (the speed log comes from Danny\u0027s T77 `te.Feel.RunCurve` in the next Unreal run)",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_MOVEMENT.md`, option B (speed build-up curve); Sjors\u0027 pick pending"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -295,8 +295,8 @@
                                      "task":  "E2.S5.T3",
                                      "what":  "[API] Camera and guidance note: camera lag and framing, and what the player sees at each mission start (marker, hints, T53 tip)",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: `Docs/Design/FEEL_CAMERA_GUIDANCE.md`, option B; Sjors\u0027 pick pending"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -304,8 +304,8 @@
                                      "task":  "E4.S6.T1",
                                      "what":  "[API] Interiors design and cost note: three options with MB, ms and agent days, a recommendation, no code",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: `Docs/Design/INTERIORS.md`, option B (door plus small room level) recommended; Sjors\u0027 pick pending"
                                  },
                                  {
                                      "section":  "Head office (crew)",
