@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:16:16+01:00",
+    "updated":  "2026-12-18T09:16:54+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:16:16+01:00"
+                             "updated":  "2026-12-18T09:16:54+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:07:57Z"
@@ -2155,41 +2155,46 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:16:14+01:00",
-                "callsToday":  105,
-                "tokensToday":  3845781,
-                "costToday":  5.2249,
+                "lastCall":  "2026-12-18T09:16:44+01:00",
+                "callsToday":  109,
+                "tokensToday":  4189647,
+                "costToday":  5.5823,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T09:16:44+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Foreman: retro draft sprint 1"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:30+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Porter3-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:28+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Porter3-2 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:16:22+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Porter3-2 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T09:16:14+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:12+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:12+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-5 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:09+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:06+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scout-5 (loop)"
                                }
                            ],
                 "agents":  [
                                {
                                    "role":  "Porter3",
                                    "task":  "Queue lanes, TEAM.md Randy, T09 decision",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Porter3",
+                                   "task":  "Check Jens\u0027 open task files for vague parts",
                                    "since":  null
                                },
                                {
