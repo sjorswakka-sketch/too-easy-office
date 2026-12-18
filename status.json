@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T12:09:46+01:00",
+    "updated":  "2026-12-18T12:10:24+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T12:09:46+01:00"
+                             "updated":  "2026-12-18T12:10:24+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T11:09:13Z"
@@ -1995,11 +1995,6 @@
                                {
                                    "role":  "Mason",
                                    "task":  "Mason interiors design and cost note",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Porter3",
-                                   "task":  "Queue lanes, TEAM.md Randy, T09 decision",
                                    "since":  null
                                },
                                {
