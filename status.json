@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:52:39+01:00",
+    "updated":  "2026-12-18T10:53:28+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:52:39+01:00"
+                             "updated":  "2026-12-18T10:53:28+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:48:39Z"
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Sjors play notes part 2 into findings and stories (API)",
-                        "since":  "2026-12-18T10:50:40+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T10:53:27+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -1365,6 +1365,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T10:53:27+01:00",
+                                "who":  "Scout",
+                                "text":  "Sjors play notes part 2 into findings and stories (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T10:48:38+01:00",
                                 "who":  "Tailor",
                                 "text":  "T75 import clips, fix Slam, prove"
@@ -2163,33 +2168,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T10:52:42+01:00",
-                "callsToday":  261,
-                "tokensToday":  11189099,
-                "costToday":  10.3365,
+                "lastCall":  "2026-12-18T10:53:25+01:00",
+                "callsToday":  267,
+                "tokensToday":  11567928,
+                "costToday":  10.4513,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T10:52:42+01:00",
+                                   "t":  "2026-12-18T10:53:25+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:52:30+01:00",
+                                   "t":  "2026-12-18T10:53:17+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:52:24+01:00",
+                                   "t":  "2026-12-18T10:53:14+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:52:13+01:00",
+                                   "t":  "2026-12-18T10:53:08+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T10:52:04+01:00",
+                                   "t":  "2026-12-18T10:53:07+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scout-7 (loop)"
                                }
@@ -2231,6 +2236,11 @@
                                    "since":  null
                                },
                                {
+                                   "role":  "Scout",
+                                   "task":  "Sjors play notes part 2 into findings and stories",
+                                   "since":  null
+                               },
+                               {
                                    "role":  "Scribe",
                                    "task":  "Refresh PROJECT_STATE.md",
                                    "since":  null
@@ -2254,11 +2264,6 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Sjors play notes part 2 into findings and stories",
-                                   "since":  "2026-12-18T10:50:40+01:00"
                                }
                            ]
             }
