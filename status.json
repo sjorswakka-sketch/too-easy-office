@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:14:36+01:00",
+    "updated":  "2026-12-18T13:15:16+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:14:36+01:00"
+                             "updated":  "2026-12-18T13:15:16+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:13:58Z"
+                               "updated":  "2026-12-18T12:14:43Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T13:12:59+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T13:14:43+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 64",
-                        "since":  "2026-12-18T12:13:42Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T12:14:43Z"
                     },
                     {
                         "id":  "Jens",
@@ -1501,6 +1501,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T13:15:19+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 64"
+                              },
                               {
                                   "t":  "2026-12-18T13:14:29+01:00",
                                   "who":  "PR #64",
