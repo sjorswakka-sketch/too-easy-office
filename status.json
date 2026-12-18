@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:26:34+01:00",
+    "updated":  "2026-12-18T09:27:12+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:26:34+01:00"
+                             "updated":  "2026-12-18T09:27:12+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:18:01Z"
@@ -168,9 +168,9 @@
                      ],
     "sprint":  {
                    "name":  "Sprint 1",
-                   "dates":  "from Thursday 2026-12-17 until its work is done (owner, 2026-12-18: a sprint ends when every task on both sides is done, except human playtests)",
+                   "dates":  "started Thursday 17 December, ends when its work is done",
                    "goal":  "no known bugs in the missions and the world, and the first steps of the missing basics (a packaged build and the sound plumbing), so that Sjors\u0027 first real play session is about feel, not bugs.",
-                   "end":  "2026-12-18T18:00:00+01:00",
+                   "end":  null,
                    "tasks":  [
                                  {
                                      "section":  "Head office (crew)",
