@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:09:32+01:00",
+    "updated":  "2026-12-18T13:10:10+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:09:32+01:00"
+                             "updated":  "2026-12-18T13:10:10+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:09:20Z"
+                               "updated":  "2026-12-18T12:09:59Z"
                            }
               },
     "members":  [
@@ -25,7 +25,7 @@
                         "group":  "hq",
                         "state":  "idle",
                         "task":  "",
-                        "since":  "2026-12-18T12:59:52+01:00"
+                        "since":  "2026-12-18T13:10:09+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -122,18 +122,18 @@
                         "name":  "Tinus",
                         "role":  "Teamleider",
                         "group":  "branch",
-                        "state":  "working",
-                        "task":  "",
-                        "since":  "2026-12-18T12:09:20Z"
+                        "state":  "waiting",
+                        "task":  "Danny",
+                        "since":  "2026-12-18T12:09:59Z"
                     },
                     {
                         "id":  "Danny",
                         "name":  "Danny",
                         "role":  "Backend",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T06:57:34Z"
+                        "state":  "working",
+                        "task":  "T84",
+                        "since":  "2026-12-18T12:09:59Z"
                     },
                     {
                         "id":  "Perry",
