@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:31:04+01:00",
+    "updated":  "2026-12-18T15:31:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:31:04+01:00"
+                             "updated":  "2026-12-18T15:31:42+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T15:18:50+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T15:31:19+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -178,8 +178,8 @@
                                      "task":  "E1.S2.T15",
                                      "what":  "[Unreal] FD-26: the tree in a building gap; where it comes from read and fix drafted on the API (`TECityBlockBuilder.cpp` street and park trees, `TECityBackdrop.cpp`), then one run with the tree log and a screenshot at the spot",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: street trees only in front of facades (4 trees in gaps, now 0"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -187,8 +187,8 @@
                                      "task":  "E1.S2.T16",
                                      "what":  "[Unreal] FD-29: signs facing the wrong way; rotation of kit signs and sign poles read on the API, then the per-type facing table from one run, cause written on FD-29",
                                      "owner":  "Scout (Test en QA)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18 (Mason with T17): cause on FD-29"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -196,8 +196,8 @@
                                      "task":  "E1.S2.T17",
                                      "what":  "[Unreal] FD-29: every sign faces the street; fix drafted on the API from T16\u0027s cause, before and after street shot",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: 30 sign poles face the traffic"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -205,8 +205,8 @@
                                      "task":  "E1.S2.T13",
                                      "what":  "[Unreal] FD-25: reproduce the wedged, standing monsters hidden; spawn position, gap to the nearest facade and position after 5 s per threat; cause on FD-25",
                                      "owner":  "Scout (Test en QA)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18 (Mason with T14): cause on FD-25"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -214,8 +214,8 @@
                                      "task":  "E1.S2.T14",
                                      "what":  "[Unreal] FD-25: threats rise on open ground and move (gap 0 or more, 300 cm moved in 5 s; `M01Clean` Clean A)",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: threats settle 100 cm off facades, M01 threat paces (M01Clean Clean A, M07Strikes, M02Walk"
                                  },
                                  {
                                      "section":  "Head office (crew)",
@@ -223,8 +223,8 @@
                                      "task":  "E5.S6.T1",
                                      "what":  "[Unreal] FD-27 and FD-28: cause of the smearing and the blur, same spot and pan in PIE, `-game` and the package with A/B settings; table in `Docs/`",
                                      "owner":  "Scout (Test en QA)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "in progress",
+                                     "note":  "causes on FD-27/28 (Mason, PIE A/B); -game and package compare open"
                                  },
                                  {
                                      "section":  "Head office (crew)",
