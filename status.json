@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:50:04+01:00",
+    "updated":  "2026-12-18T10:50:41+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:50:04+01:00"
+                             "updated":  "2026-12-18T10:50:41+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:48:39Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:50:04+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T10:50:11+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:48:27+01:00"
+                        "state":  "working",
+                        "task":  "Sjors play notes part 2 into findings and stories (API)",
+                        "since":  "2026-12-18T10:50:40+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -2254,6 +2254,11 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Sjors play notes part 2 into findings and stories",
+                                   "since":  "2026-12-18T10:50:40+01:00"
                                }
                            ]
             }
