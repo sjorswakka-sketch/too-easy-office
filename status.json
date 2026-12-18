@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:53:34+01:00",
+    "updated":  "2026-12-18T13:54:15+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:53:34+01:00"
+                             "updated":  "2026-12-18T13:54:15+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:52:25Z"
+                               "updated":  "2026-12-18T12:54:08Z"
                            }
               },
     "members":  [
@@ -124,7 +124,7 @@
                         "group":  "branch",
                         "state":  "waiting",
                         "task":  "Perry",
-                        "since":  "2026-12-18T12:52:19Z"
+                        "since":  "2026-12-18T12:53:52Z"
                     },
                     {
                         "id":  "Danny",
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  70,
+                             "title":  "T17: Three new side missions on paper",
+                             "state":  "open"
+                         },
                          {
                              "number":  69,
                              "title":  "T78: Mission numbers into their definitions",
@@ -2064,11 +2069,21 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T13:13:48+01:00",
-                "callsToday":  381,
-                "tokensToday":  20325041,
-                "costToday":  14.6303,
+                "lastCall":  "2026-12-18T13:54:11+01:00",
+                "callsToday":  383,
+                "tokensToday":  20357105,
+                "costToday":  14.8029,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T13:54:11+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 1: PR 67 review"
+                               },
+                               {
+                                   "t":  "2026-12-18T13:54:09+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 1: PR 66 review"
+                               },
                                {
                                    "t":  "2026-12-18T13:13:48+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2081,16 +2096,6 @@
                                },
                                {
                                    "t":  "2026-12-18T11:17:32+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:17:30+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:17:26+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-2 (loop)"
                                }
