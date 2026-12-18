@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:03:57+01:00",
+    "updated":  "2026-12-18T11:04:34+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:03:57+01:00"
+                             "updated":  "2026-12-18T11:04:34+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:58:43Z"
@@ -167,748 +167,505 @@
 
                      ],
     "sprint":  {
-                   "name":  "Sprint 1",
-                   "dates":  "started Thursday 17 December, ends when its work is done",
-                   "goal":  "no known bugs in the missions and the world, and the first steps of the missing basics (a packaged build and the sound plumbing), so that Sjors\u0027 first real play session is about feel, not bugs.",
+                   "name":  "Sprint 2",
+                   "dates":  "starts when this board is complete, ends when its work is done",
+                   "goal":  "the six open bugs FD-24 to FD-29 fixed and a test panel in every playtest build, with the feel round and the visual-base lift designed, picked by Sjors and their first rounds built, so the next play session is about how the game feels and looks, not about what is broken.",
                    "end":  null,
                    "tasks":  [
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E1.S1",
-                                     "task":  "E1.S1.T1",
-                                     "what":  "Merge and test Jens\u0027 pull requests for E1.S1 and E1.S3 as they arrive",
-                                     "owner":  "Porter (Controle en PR\u0027s)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T15",
+                                     "what":  "[Unreal] FD-26: the tree in a building gap; where it comes from read and fix drafted on the API (`TECityBlockBuilder.cpp` street and park trees, `TECityBackdrop.cpp`), then one run with the tree log and a screenshot at the spot",
+                                     "owner":  "Mason (Backend)",
                                      "status":  "todo",
-                                     "note":  "per pull request"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T1",
-                                     "what":  "Rebuttal and Vorrak no longer walk through facades",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): they slide along facades (`M07Strikes`, `M02Walk`"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T4",
-                                     "what":  "Cause of the building that collapses by itself; 40 `Roam` runs clean",
-                                     "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): cause = Chaos collision damage from heavy threat rubble shoved by traffic; 40 of 40 Roam clean"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T2",
-                                     "what":  "Decision: how Rebuttal treats a standing hero",
-                                     "owner":  "Sjors (Founder)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: slower hits"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T3",
-                                     "what":  "Implement that choice: Rebuttal strikes a standing hero less often (about every 8 s instead of 3 s)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): 8 s standing, 3 s fighting"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T6",
-                                     "what":  "A grown Rebuttal (each absorbed punch makes him bigger) still overlaps facades by up to about 8 m: scale the clearance with his size, or squeeze him",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): gap 0 cm at every scale up to 1.52 (squeeze to 0.48"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S4",
-                                     "task":  "E3.S4.T1",
-                                     "what":  "First packaged Windows build (Development)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 1.7 GB, 6 min, starts and quits hidden"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S4",
-                                     "task":  "E3.S4.T2",
-                                     "what":  "Play M01 from the package and quit; size and start time noted",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: M01 Clean A in the package, map in 3 s"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S1",
-                                     "task":  "E3.S1.T1",
-                                     "what":  "Sound design on one page: events, placeholders, audio API",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `Docs/SOUND_DESIGN.md` (MetaSounds, 26 events"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S1",
-                                     "task":  "E3.S1.T2",
-                                     "what":  "`TEAudio` layer with one master volume and placeholder cues",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): `M01Audio` cue lines, master mute, 0.08 ms for 8 cues"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S4",
-                                     "task":  "E3.S4.T3",
-                                     "what":  "Package step in `check.ps1` (`-Packaged`, and part of `-Release`)",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `check.ps1 -Packaged` PASS (M01 Clean A"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S2",
-                                     "task":  "E6.S2.T4",
-                                     "what":  "Testers can get the game from GitHub: playtest build as a GitHub pre-release, `TESTING.md`, README section, feedback issue template",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `TESTING.md`, README section, playtest issue template, `Tools/Build/Publish-Playtest.ps1` (dry run checked"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S2",
-                                     "task":  "E6.S2.T5",
-                                     "what":  "Publish the first playtest build after today\u0027s combined round",
-                                     "owner":  "Foreman (Teamleider)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T9",
-                                     "what":  "Office view in an isometric pixel-art style: a station per person, walking and working animations, side panel with tasks, agent details and activity log (owner\u0027s request with a style reference)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: top-down style with richer detail and activity icons (owner preferred it over isometric"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T10",
-                                     "what":  "Live office bug sweep: animation after clicks, several tasks per crew member, coordinator state, consistent counts, stale task texts, phone view, every control, and variation between the studios (owner\u0027s request)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: seven fixes, each measured (f64f7a1"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T11",
-                                     "what":  "Independent QA pass on the live office after the sweep; bugs back to Smith",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 7 bugs (2 medium, 5 low), data and animation pass; fixes to Smith"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T12",
-                                     "what":  "Fix the 7 bugs from Scout\u0027s office QA (`Docs/PLAYTEST_OFFICE_2026-12-17.md`)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: online data 23 to 63 s old, phone text 10 px or more (8b3c839"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S4",
-                                     "task":  "E3.S4.T4",
-                                     "what":  "Fresh package from today\u0027s main and the first playtest pre-release on GitHub",
-                                     "owner":  "Smith (Tools en build), Foreman (Teamleider)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `playtest-2026-12-17-1` (zip 1.1 GB, upload verified"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T13",
-                                     "what":  "`M04Stands`: move the screenshot after the punch (it eats the 1.2 s hold); note the `M04Arena` walk-in flake (stopped 3666 cm from Brask, radius 3600)",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: M04Stands Clean B with the protected stand damaged; M04Arena 3 of 3"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T11",
-                                     "what":  "Mission grading counts only the hero\u0027s damage (enemy and script damage no longer push a mission to Messy); follow-up of T38, Sjors\u0027 decision 2026-12-18",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18: hidden run QA_T11 (M05): trooper break of the Weather Station logs `cause enemy`, `[Grade] ... counted=0`, mission meter unchanged at EUR 9088343; hero punches `counted=1`"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T12",
-                                     "what":  "Protected objects broken by an enemy no longer force Messy, and reputation reacts only to the hero\u0027s damage (follow-up of T11, Sjors\u0027 decision 2026-12-18)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18: M05 hidden run logged `[Grade] protected Launderette window cause enemy forced=0`, `[Rep] damage 11571 cause enemy counted=0`, hero punches `[Rep] ... cause hero counted=1`; final `protected objects intact`, Messy only from the hero\u0027s EUR 12M"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T7",
-                                     "what":  "S02: Dessik\u0027s confront lines no longer cut off the soldier lines (pulled in 2026-12-17)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `S02Both` plays all soldier lines, then Dessik"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T8",
-                                     "what":  "Traffic keeps out of a defeated threat\u0027s rubble (pulled in 2026-12-17)",
-                                     "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 9 pieces blocked, 0 cars through"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T9",
-                                     "what":  "Prove collision damage still works on a punched building (pulled in 2026-12-17)",
-                                     "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: it works (`SqueezePunched`); finding: a heavy hit fells the whole punched building"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S1",
-                                     "task":  "E3.S1.T3",
-                                     "what":  "Punch, impact, collapse and debris cues, with simple generated placeholder sounds so the game is no longer silent (pulled in 2026-12-17)",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 12 cues with generated sounds, 0.13 ms worst frame; not yet heard on a device"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T2",
-                                     "what":  "`Docs/THIRD_PARTY.md`: every third-party asset with its licence (pulled in 2026-12-17)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 12 items, no blocker for a packaged game; repo must stay private (Fab-derived assets in git"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T6",
-                                     "what":  "Unreal Engine credit line in the game and the release notes (Sjors\u0027 go 2026-12-17)",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 2.5 s at boot, under the end panel, in the notes; wording to be confirmed in T72"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T14",
-                                     "what":  "Office: a compact \"Gedaan\" board per studio in its empty area, persisted per office, filled retroactively with everything done so far (owner\u0027s request)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 71 items Sjors, 36 Jens, 0 Naceur (c98f0fe"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T15",
-                                     "what":  "FD-7: `playtest.ps1 -End` errors when no saves existed at `-Begin` (bug, pulled forward from sprint 2)",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: fixed in ac4cc2b"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S2",
-                                     "task":  "E1.S2.T10",
-                                     "what":  "FD-16: a heavy hit fells a punched building whole; break only the pieces near the contact (bug, pulled forward from sprint 2)",
-                                     "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: heavy hit breaks the piece at the contact (0.4 %), punches unchanged (a9accd2"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S2",
-                                     "task":  "E3.S2.T5",
-                                     "what":  "HUD sprites via the Claude API: objective marker (done), then power meter, reputation, agenda, money, key prompt (owner\u0027s go 2026-12-17)",
-                                     "owner":  "Foreman (API)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: six sprites, ~$0.48 in total"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S2",
-                                     "task":  "E3.S2.T6",
-                                     "what":  "Import the API sprites as textures and draw them in the HUD (objective marker first)",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: sprite system, marker 2x with edge pointing, five icons; kept for now (owner"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T16",
-                                     "what":  "FD-18: office sprint board shows the current sprint only (not the prepared sprint 2 section), statuses right; FD-17: a desk stays working after TaskStop (both pulled into sprint 1, same files)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: board reads only the first sprint section, columns by name; an empty active list idles the desk in one sync pass (db6649e"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E2.S2",
-                                     "task":  "E2.S2.T4, T1, T3",
-                                     "what":  "Hero without stand-ins: buzz cut shows hair, eye colour changes the eyes, beards work or leave the creator (pulled in 2026-12-17, owner)",
-                                     "owner":  "Tailor (Visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: buzz cut, beards (short, full, goatee), eye colours readable on both bases (207e843, 95be92e"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E3.S3",
-                                     "task":  "E3.S3.T1, T2",
-                                     "what":  "Save and continue: new game resets the story and keeps settings, continue restores state (by console command until the menu of E3.S2.T2 exists); a restart in the epilogue stays there (pulled in 2026-12-17, owner)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `te.Save.NewGame`, `te.Save.Continue`, `SaveContinue` and `SaveEpilogue` pass, M01Clean A; a real process restart not yet tried (7ad88ea"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E5.S3",
-                                     "task":  "E5.S3.T5, T4 (first slice)",
-                                     "what":  "Night crowd at 02:00 logged; destruction damage states, first slice (pulled in 2026-12-17, owner; no new district before the size check)",
-                                     "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 02:00 keeps 10 of 80 pedestrians; damage states with marks (9bfdbf4); follow-up done 2026-12-17: deep night EV100 2.0 (road 163 to 49), readable damage marks (c83baf4"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E5.S3",
-                                     "task":  "E5.S3.T7",
-                                     "what":  "Repository size check (owner: \"zuinig bouwen\", no LFS); with FD-19 (API agent launcher: office call and error line)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `Tools/Build/Check-RepoSize.ps1` (REPO SIZE OK: 1.22 GB); FD-19 fixed; the API key refuses Claude Code agents, so API work runs as direct calls (b7659c2"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T17",
-                                     "what":  "Office: the done list as a styled column right of the studios (below on a phone), all items per studio, no test or failed runs counted as done (owner\u0027s request 2026-12-17)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: column right of the studios, below under 1100 px; 91 / 38 / 0 items; test and failed runs filtered (99b3bcf"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T18",
-                                     "what":  "Own API agent loop `Tools/AI/api_agent.py` (Messages API with tool use, worktree, budget cap, office desk, usage log) so tooling, docs and text-only tasks run on the API key instead of the plan (owner 2026-12-17: \"maximaliseer wel je gebruik van de api\")",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: test run on Haiku 4 turns, $0.004 (9016467); follow-up price tables and failure path as the loop\u0027s first real job"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T19",
-                                     "what":  "FD-20: hidden runs start from a clean appearance save (or set the body explicitly), and the save backup is cleared every run",
-                                     "owner":  "Scout (Test en QA)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (ec4a17c, f72a01f; saves identical before and after"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T20",
-                                     "what":  "FD-21: the shot scripts use the same safe save handling as `run_hidden.ps1`",
-                                     "owner":  "Tailor (Visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: shared `QASaves.ps1`, real runs keep saves identical (daaeff1"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S3",
-                                     "task":  "E1.S3.T2",
-                                     "what":  "Loose ends from #38 taken off Jens\u0027 side (owner 2026-12-17): new on-screen lines into `Docs/HARDCODED_TEXT.md`",
-                                     "owner":  "Scribe (Backend, API loop)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (71bedc3, API $0.37"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E2.S3",
-                                     "task":  "E2.S3.T6",
-                                     "what":  "Loose end from #38: hints wait their turn after the shockwave tip instead of being dropped",
-                                     "owner":  "Tuner (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (aafc21d; Collateral shown 3.5 s after the report, behind the tip"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T7",
-                                     "what":  "Licence text (`LICENCE.txt`) in every playtest build (Sjors\u0027 go after T72)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (0dd87fa; dry run"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T8",
-                                     "what":  "Unreal EULA and font licence copied into `Docs/Licences/`, version checked against the 10 December update (Sjors\u0027 go)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 as far as possible: font licence (Roboto, Apache 2.0) in `Docs/Licences/`; the 5.9 install ships no EULA file, so there is nothing to compare; the online EULA (update 23) was read by Tinus in T72 and is linked with date in `Docs/Licences/README.txt` (our fetch got HTTP 403"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T9",
-                                     "what":  "Fab rules for collaborators in `TEAM.md` (Sjors\u0027 go)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (0dd87fa"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T10",
-                                     "what":  "Check which terms were accepted at the MetaHuman cloud login (auto-rig, textures)",
-                                     "owner":  "Sjors (Founder)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18: UE EULA update 23 covers it (UE 5.6+), commercial use allowed; in `Docs/THIRD_PARTY.md` B"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T5",
-                                     "what":  "Rename to Just Popping Out: everything players and testers see (window title, credits, The Parcel Hatch, docs, tools, office, playtest zip with `JustPoppingOut.exe`), GitHub repository `just-popping-out`; internal names stay (owner 2026-12-17)",
-                                     "owner":  "Scribe, Smith, Foreman",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: combined check green (window title, S03 goal \u0027The Parcel Hatch\u0027, M01Clean A"
-                                 },
-                                 {
-                                     "section":  "Head office (crew)",
-                                     "story":  "E1.S1",
-                                     "task":  "E1.S1.T5",
-                                     "what":  "FD-22: M03 Tolls outcome no longer turns the clock back; FD-23: E05 end text follows the outcome (owner\u0027s go 2026-12-17)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
                                      "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E6.S2",
-                                     "task":  "E6.S2.T8",
-                                     "what":  "Second playtest release, as up to date as possible, under the new name (owner 2026-12-17 evening)",
-                                     "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `playtest-2026-12-17-2` (packaged from a clean worktree; M01 Clean A in the package; zip 1.1 GB with JustPoppingOut.exe and LICENCE.txt"
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T16",
+                                     "what":  "[Unreal] FD-29: signs facing the wrong way; rotation of kit signs and sign poles read on the API, then the per-type facing table from one run, cause written on FD-29",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E5.S5",
-                                     "task":  "E5.S5.T1",
-                                     "what":  "Realistic pass v1: buildings and streets (materials, wear, glass, road and pavement)",
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T17",
+                                     "what":  "[Unreal] FD-29: every sign faces the street; fix drafted on the API from T16\u0027s cause, before and after street shot",
                                      "owner":  "Mason (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: own textures, then 14 free Megascans; kerbs and bollards"
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E5.S5",
-                                     "task":  "E5.S5.T2",
-                                     "what":  "Realistic pass v1: pedestrians and cars (better free models or materials, variety; Felix\u0027 car references)",
-                                     "owner":  "Mason 2 (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: 6 car models with turning wheels and lights, 7 pedestrians with GPU walk"
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T13",
+                                     "what":  "[Unreal] FD-25: reproduce the wedged, standing monsters hidden; spawn position, gap to the nearest facade and position after 5 s per threat; cause on FD-25",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E5.S5",
-                                     "task":  "E5.S5.T3",
-                                     "what":  "Realistic pass v1: the monsters, including Ulmgrath built out from Felix\u0027 silhouette A, wider and more colossal (T66 step 2, taken over on the owner\u0027s word)",
-                                     "owner":  "Tailor (Visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: Ulmgrath 43k tris with Idle/Walk/Stagger, Megascans rock; realistic surfaces on the other villains"
+                                     "story":  "E1.S2",
+                                     "task":  "E1.S2.T14",
+                                     "what":  "[Unreal] FD-25: threats rise on open ground and move (gap 0 or more, 300 cm moved in 5 s; `M01Clean` Clean A)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E5.S5",
-                                     "task":  "E5.S5.T4",
-                                     "what":  "Look and frame-time check of the whole pass (60 fps or better), then a playtest release",
-                                     "owner":  "Porter 1, Smith",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: check green (Roam 9.97 ms), released as `playtest-2026-12-17-3` (M01 Clean A in the package"
+                                     "story":  "E5.S6",
+                                     "task":  "E5.S6.T1",
+                                     "what":  "[Unreal] FD-27 and FD-28: cause of the smearing and the blur, same spot and pan in PIE, `-game` and the package with A/B settings; table in `Docs/`",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Head office (crew)",
-                                     "story":  "E7.S1",
-                                     "task":  "E7.S1.T21",
-                                     "what":  "Live Blender showroom: every asset side by side, well spaced, updated automatically while the crew works; Unreal stays the game and the push line (owner 2026-12-17)",
+                                     "story":  "E5.S6",
+                                     "task":  "E5.S6.T4",
+                                     "what":  "[Unreal] FD-24: magenta tint in the creator; in the same capture session check the post-process volumes in `L_TE_TestBlock` and the creator view with the T1 A/B settings, then fix (new task id, to be added to `BACKLOG.md`)",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S6",
+                                     "task":  "E5.S6.T2",
+                                     "what":  "[Unreal] FD-27: fix the smearing (no pattern shift in a two-frame pan)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S6",
+                                     "task":  "E5.S6.T3",
+                                     "what":  "[Unreal] FD-28: fix the blur at the same frame time (1080p crop before and after; Sjors looks)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T1",
+                                     "what":  "[API] Test panel design note: key, TEST ONLY marking, kept out of release builds, button list with Scout\u0027s additions; Sjors strikes or adds",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E6.S1",
+                                     "task":  "E6.S1.T11",
+                                     "what":  "[API] Copyright line for Just Popping Out in the in-game credits, under the Unreal Engine notice in `TEHUDCredits.cpp`, logged as a `[Credits]` line; holder name from Sjors (new task id, to be added to `BACKLOG.md`)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T1",
+                                     "what":  "[API] Punch note: charge, dosing and hit, current values, options with cost, recommendation (\"realistic, but the force must come across\"; uses Felix\u0027 T82)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T2",
+                                     "what":  "[API] Movement note: running, jumping, air dash, with a build-up curve against \"0 to 100 at once\" (the speed log comes from Danny\u0027s T77 `te.Feel.RunCurve` in the next Unreal run)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T3",
+                                     "what":  "[API] Camera and guidance note: camera lag and framing, and what the player sees at each mission start (marker, hints, T53 tip)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E4.S6",
+                                     "task":  "E4.S6.T1",
+                                     "what":  "[API] Interiors design and cost note: three options with MB, ms and agent days, a recommendation, no code",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T2",
+                                     "what":  "[Unreal] Panel shell: key, TEST ONLY banner with build name, buttons call console commands, absent in a release build (code drafted on the API)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T3",
+                                     "what":  "[Unreal] Time of day buttons (day, dusk, night, clock pause and speed)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T4",
+                                     "what":  "[Unreal] Mission buttons: teleport to start or goal, skip, end or spawn the threat",
+                                     "owner":  "Scribe (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T5",
+                                     "what":  "[Unreal] Report helpers: screenshot with build name, copy position and last log lines, frame-time readout",
                                      "owner":  "Smith (Tools en build)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17, then dropped by the owner the same evening (screenshots instead); scripts kept in `Tools/Art/Showroom/`"
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T6",
+                                     "what":  "[Unreal] HUD toggle, save reset with backup, money, reputation, god mode",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E7.S3",
+                                     "task":  "E7.S3.T7",
+                                     "what":  "[Unreal] Panel check in `-game` and the playtest build, absent in release; one scenario presses every button; Sjors tries it",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T10",
+                                     "what":  "[Unreal] Animation audit: every animation the player sees with a capture, ranked, top ten marked",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T1",
+                                     "what":  "[Unreal] Visual base audit: basic textures, flat block houses and what lies beyond the city, counted and ranked",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S3",
+                                     "task":  "E2.S3.T1",
+                                     "what":  "[Unreal] Camera no longer pulls in sharply near walls (starts after Danny\u0027s T76 is merged: same file)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T5",
+                                     "what":  "[Unreal] Punch round: build Sjors\u0027 pick (after E2.S5.T4 and Danny\u0027s T57 + T59 and T76)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T6",
+                                     "what":  "[Unreal] Movement round: build Sjors\u0027 pick (build-up curve, jump, air dash)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T7",
+                                     "what":  "[Unreal] Camera and guidance round: build Sjors\u0027 pick",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T8",
+                                     "what":  "[Unreal] Punch and run animation, first part: the chosen windup and hit, then the run cycle (split per animation)",
+                                     "owner":  "Tailor (Visuals)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T3",
+                                     "what":  "[Unreal] Textures pass: clear the audit\u0027s texture list above Sjors\u0027 bar (after E5.S6.T1 and E5.S7.T2)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T4",
+                                     "what":  "[Unreal] Flat block houses get facade detail, first building type (split per type)",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T6",
+                                     "what":  "[Unreal] Build the surroundings Sjors picks from Felix\u0027 note T81",
+                                     "owner":  "Mason (Backend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S4",
+                                     "task":  "E5.S4.T7",
+                                     "what":  "[Unreal] Replace the pixel-art HUD icons in the way Sjors picks (Felix\u0027 T79) and the style sheet (T80)",
+                                     "owner":  "Tuner (Frontend)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Head office (crew)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T7",
+                                     "what":  "[Unreal] Look and frame-time check of the lift, then a playtest release",
+                                     "owner":  "Scout (Test en QA)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T71",
-                                     "what":  "M04 arena stands count as protected",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (pull request #36 merged, 0 errors"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T70",
-                                     "what":  "M01 counts damage until its result shows",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (pull request #35 merged, 0 errors"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T67",
-                                     "what":  "Clock and day survive a restart",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (pull request #37 merged, 0 errors"
+                                     "story":  "E2.S5",
+                                     "task":  "T77",
+                                     "what":  "Log the hero\u0027s speed from a standing start (`te.Feel.RunCurve`), for the movement note",
+                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E2.S3",
-                                     "task":  "T53",
-                                     "what":  "Tip at the shockwave line (pulled in 2026-12-17: delivered early as pull request #38)",
-                                     "owner":  "Felix (Frontend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #38 merged, 0 errors; TipLearn, TipThree and M01Clean pass"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T68",
-                                     "what":  "Deadline lines name the real time",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #41 merged, 0 errors (objective \"due by 13:40\""
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T40",
-                                     "what":  "M06 starts on its second step",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #42 merged, 0 errors (M06 starts with the milk in hand"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T73",
-                                     "what":  "News and the Late result use the moved deadline (follow-up of T68, found by Danny)",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #49 merged, 0 errors"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T39",
-                                     "what":  "World event grading tolerance and resolved objective",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #50 merged, 0 errors"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S1",
-                                     "task":  "T38",
-                                     "what":  "News blames the hero only for his own damage",
-                                     "owner":  "Danny (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18 (#52"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S3",
-                                     "task":  "T65",
-                                     "what":  "Apply the seven approved proofread suggestions",
+                                     "task":  "T57 + T59",
+                                     "what":  "Gamepad full punch reachable; shockwave stop not eaten by one long frame (one pull request)",
                                      "owner":  "Danny (Backend; Perry checks)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: pull request #33 merged, 0 errors"
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S3",
-                                     "task":  "E1.S3.T1",
-                                     "what":  "Wire the three new line keys from T65 into C++: `S01_END_LATE_HERO_03` (`TESideMission01.cpp`, Late ending), `S02_CONFRONT_SOLDIER_03` and `S02_CONFRONT_MONSTER_04` (`TESideMission02.cpp`)",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17 (merged in the combined round): all three lines logged (`S01Late`, `S02Talk`"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E1.S3",
-                                     "task":  "T63",
-                                     "what":  "Spelling and wording rule for the data validator",
+                                     "story":  "E2.S5",
+                                     "task":  "T76",
+                                     "what":  "Feel numbers into hero tuning: punch angle and camera-shake literals, behaviour unchanged",
                                      "owner":  "Danny (Backend; Perry checks)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #43 merged, 1 error fixed by us (placeholders), 0 new warnings on our data"
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S2",
-                                     "task":  "T66 step 1",
-                                     "what":  "Ulmgrath: three silhouettes for Sjors to pick",
-                                     "owner":  "Felix (Frontend en visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #44 merged (1 cosmetic error: DEVLOG blank line); Sjors picked A"
+                                     "story":  "E7.S2",
+                                     "task":  "T78",
+                                     "what":  "Mission numbers into their definitions: M04 damage cap, M07 home and shell, agenda radii",
+                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E3.S2",
-                                     "task":  "T69",
-                                     "what":  "Menus, settings and accessibility: design and wireframes",
-                                     "owner":  "Felix (Frontend en visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #45 merged, 0 errors"
+                                     "story":  "E7.S1",
+                                     "task":  "T30",
+                                     "what":  "Log hygiene, outside head office\u0027s sprint 2 files",
+                                     "owner":  "Danny (Backend; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E2.S5",
+                                     "task":  "T82",
+                                     "what":  "Reference note: realistic but powerful (sprint, punch, landing numbers into tuning proposals)",
+                                     "owner":  "Felix (Frontend en visuals; Randy researches, Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S4",
+                                     "task":  "T79",
+                                     "what":  "How to build realistic HUD icons: two or three ways, one sample each (E5.S4.T5)",
+                                     "owner":  "Felix (Frontend en visuals; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S7",
+                                     "task":  "T81",
+                                     "what":  "What lies around the city: options, references, cost (E5.S7.T5)",
+                                     "owner":  "Felix (Frontend en visuals; Randy researches, Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S1",
+                                     "task":  "T51",
+                                     "what":  "Reference sheets part two: props, bicycles, how brick, concrete, glass and metal break",
+                                     "owner":  "Felix (Frontend en visuals; Randy researches, Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E5.S4",
+                                     "task":  "T80",
+                                     "what":  "UI style sheet for the realistic look (E5.S4.T1), after Sjors picks the icon way",
+                                     "owner":  "Felix (Frontend en visuals; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E7.S1",
+                                     "task":  "T83",
+                                     "what":  "Queue checker also reads the sprint board (E7.S1.T1)",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E7.S2",
+                                     "task":  "T22",
+                                     "what":  "Code review: reputation, news, collateral, day and agenda",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E7.S3",
+                                     "task":  "T85",
+                                     "what":  "Tester guide for the test panel and the report fields in the issue templates",
+                                     "owner":  "Perry (Controle en PR\u0027s)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "Sprint 1",
+                                     "task":  "`RETRO.md`",
+                                     "what":  "Jens\u0027 branch part of the sprint 1 retrospective",
+                                     "owner":  "Tinus (Teamleider)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E6.S1",
-                                     "task":  "T05",
-                                     "what":  "Name check against games, films and brands",
-                                     "owner":  "Tinus (Teamleider)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: parts one, two and the store check (#34, #47, #51); title clear"
+                                     "task":  "T84",
+                                     "what":  "What the in-game credits must carry, and wordings for our own copyright line",
+                                     "owner":  "Tinus (Teamleider; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S1",
-                                     "task":  "T48",
-                                     "what":  "Reference board for the chosen look (more realistic): buildings, streets, light, colour (research)",
-                                     "owner":  "Felix (Visuals)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S3",
-                                     "task":  "T51",
-                                     "what":  "Reference sheets: cars FIRST (own pull request), then vehicles, props and how things break (research; owner: cars first)",
-                                     "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "done",
-                                     "note":  "for sprint 1 2026-12-17 (cars part one, #46); part two (props, how things break) moved to sprint 2"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S1",
-                                     "task":  "T49",
-                                     "what":  "Reference sheets: city, buildings and street furniture, realistic (research)",
-                                     "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E3.S1",
-                                     "task":  "T52",
-                                     "what":  "Reference list: sound and interface, from the sound design and the chosen music (research)",
-                                     "owner":  "Felix (Visuals; Perry checks)",
-                                     "status":  "done",
-                                     "note":  "2026-12-18"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S3",
-                                     "task":  "T74",
-                                     "what":  "Cars react more realistically: push by distance, tumbling, broken glass, crash, horn and alarm cues (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
-                                     "owner":  "Mason (Backend), code drafted on the API",
-                                     "status":  "done",
-                                     "note":  "2026-12-18: 9/9 checks (RoamPH, Roam, M01Audio A), `CarReact` run: near car wrecked with glass=1, far car tapped with horn"
-                                 },
-                                 {
-                                     "section":  "Jens\u0027 branch (in lane order)",
-                                     "story":  "E5.S2",
-                                     "task":  "T75",
-                                     "what":  "Ulmgrath Rise and Slam clips (Blender script) and Hollow Trooper motion (C++); head office imports and checks (Randy\u0027s proposal; Sjors\u0027 go 2026-12-18)",
-                                     "owner":  "Tailor (Visuals), code and script drafted on the API",
-                                     "status":  "in progress",
-                                     "note":  "code and Blender script done (API); Tailor imports the clips, fixes Slam timing, checks, screenshot"
+                                     "story":  "E4.S4",
+                                     "task":  "T26",
+                                     "what":  "The world reacts to the hero\u0027s looks (news and pedestrian lines)",
+                                     "owner":  "Tinus (Teamleider; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
                                      "story":  "E4.S2",
-                                     "task":  "T09",
-                                     "what":  "More news headlines (text-only lines in `TENewsData.cpp`) and 30 ambient lines in `AMBIENT_LINES.md` (unblocked 2026-12-18, option a)",
-                                     "owner":  "Scribe (Backend), lines written on the API",
-                                     "status":  "done",
-                                     "note":  "2026-12-18: 40 news rows and 30 ambient lines; build, M01Clean A, M07Sky A"
+                                     "task":  "T33",
+                                     "what":  "Fifteen more everyday agenda tasks",
+                                     "owner":  "Tinus (Teamleider; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E4.S2",
+                                     "task":  "T17",
+                                     "what":  "Three new side missions on paper (S04 to S06)",
+                                     "owner":  "Tinus (Teamleider; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
+                                 },
+                                 {
+                                     "section":  "Jens\u0027 branch (in lane order)",
+                                     "story":  "E4.S2",
+                                     "task":  "T18",
+                                     "what":  "Six new world events on paper (E07 to E12)",
+                                     "owner":  "Tinus (Teamleider; Perry checks)",
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Others",
-                                     "story":  "E5.S2",
-                                     "task":  "E5.S2.T1",
-                                     "what":  "Pick one Ulmgrath silhouette",
+                                     "story":  "E2.S5",
+                                     "task":  "E2.S5.T4",
+                                     "what":  "Pick an option on each of the three feel notes (punch, movement, camera and guidance)",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: A, The Landslide, a bit wider and more colossal"
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Others",
-                                     "story":  "E3.S2",
-                                     "task":  "E3.S2.T1",
-                                     "what":  "Pick the accessibility items from T69",
+                                     "story":  "E5.S4",
+                                     "task":  "E5.S4.T6",
+                                     "what":  "Pick the way to build the HUD icons (Felix\u0027 T79)",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: all as Felix recommends; seen tips stay seen"
+                                     "status":  "todo",
+                                     "note":  ""
                                  },
                                  {
                                      "section":  "Others",
-                                     "story":  "E6.S1",
-                                     "task":  "T72",
-                                     "what":  "Re-read the licence texts behind `Docs/THIRD_PARTY.md`; may Fab-derived assets be shared with collaborators in the private repo (Sjors\u0027 go 2026-12-17)",
-                                     "owner":  "Tinus (Teamleider)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: #48 merged; 2 errors, fixed by Tinus"
-                                 },
-                                 {
-                                     "section":  "Others",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T1",
-                                     "what":  "Decide the title and \"Parcel Point\" (both clash in the name check)",
+                                     "story":  "E5.S7",
+                                     "task":  "E5.S7.T2",
+                                     "what":  "Pick the bar for the visual base on Scout\u0027s audit, and the surroundings option on Felix\u0027 T81",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: title \"Just Popping Out\" (Home by Six clashes), Parcel Point becomes \"The Parcel Hatch\""
-                                 },
-                                 {
-                                     "section":  "Others",
-                                     "story":  "E6.S1",
-                                     "task":  "E6.S1.T4",
-                                     "what":  "Title shortlist: 5 candidates, pre-screened",
-                                     "owner":  "Scribe (Backend)",
-                                     "status":  "done",
-                                     "note":  "2026-12-17: `Docs/TITLE_SHORTLIST.md`"
+                                     "status":  "todo",
+                                     "note":  ""
                                  }
                              ]
                },
