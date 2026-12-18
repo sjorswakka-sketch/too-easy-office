@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T10:14:58+01:00",
+    "updated":  "2026-12-18T10:15:47+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:14:58+01:00"
+                             "updated":  "2026-12-18T10:15:47+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T09:08:25Z"
@@ -68,27 +68,27 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:09:50+01:00"
+                        "state":  "working",
+                        "task":  "probe (API)",
+                        "since":  "2026-12-18T10:15:43+01:00"
                     },
                     {
                         "id":  "Mason",
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:09:50+01:00"
+                        "state":  "working",
+                        "task":  "probe (API)",
+                        "since":  "2026-12-18T10:15:44+01:00"
                     },
                     {
                         "id":  "Scribe",
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T10:09:50+01:00"
+                        "state":  "working",
+                        "task":  "probe (API)",
+                        "since":  "2026-12-18T10:15:46+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -2234,6 +2234,21 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
+                               },
+                               {
+                                   "role":  "Tailor",
+                                   "task":  "probe",
+                                   "since":  "2026-12-18T10:15:43+01:00"
+                               },
+                               {
+                                   "role":  "Mason",
+                                   "task":  "probe",
+                                   "since":  "2026-12-18T10:15:44+01:00"
+                               },
+                               {
+                                   "role":  "Scribe",
+                                   "task":  "probe",
+                                   "since":  "2026-12-18T10:15:46+01:00"
                                }
                            ]
             }
