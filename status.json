@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:15:43+01:00",
+    "updated":  "2026-12-18T11:16:22+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:15:43+01:00"
+                             "updated":  "2026-12-18T11:16:22+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -1935,11 +1935,21 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:15:31+01:00",
-                "callsToday":  365,
-                "tokensToday":  19055107,
-                "costToday":  14.2028,
+                "lastCall":  "2026-12-18T11:16:10+01:00",
+                "callsToday":  367,
+                "tokensToday":  19377009,
+                "costToday":  14.3212,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T11:16:10+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-1 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T11:15:54+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-1 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T11:15:31+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1952,16 +1962,6 @@
                                },
                                {
                                    "t":  "2026-12-18T11:13:47+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:13:43+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:13:41+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                }
