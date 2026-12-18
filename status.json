@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:16:22+01:00",
+    "updated":  "2026-12-18T11:17:03+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:16:22+01:00"
+                             "updated":  "2026-12-18T11:17:03+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -96,8 +96,8 @@
                         "role":  "Frontend · spelgevoel, HUD en geluid",
                         "group":  "workshop",
                         "state":  "working",
-                        "task":  "Tuner sprint 2 design notes (feel, camera, test panel) (API)",
-                        "since":  "2026-12-18T11:09:55+01:00"
+                        "task":  "Copyright line in the in-game credits (API)",
+                        "since":  "2026-12-18T11:17:03+01:00"
                     },
                     {
                         "id":  "Scout",
@@ -1122,6 +1122,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T11:17:02+01:00",
+                                "who":  "Tuner",
+                                "text":  "Tuner sprint 2 design notes (feel, camera, test panel) (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T11:12:24+01:00",
                                 "who":  "Mason",
                                 "text":  "Mason interiors design and cost note (API)"
@@ -1935,33 +1940,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:16:10+01:00",
-                "callsToday":  367,
-                "tokensToday":  19377009,
-                "costToday":  14.3212,
+                "lastCall":  "2026-12-18T11:17:01+01:00",
+                "callsToday":  372,
+                "tokensToday":  20215795,
+                "costToday":  14.4904,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T11:16:10+01:00",
+                                   "t":  "2026-12-18T11:17:01+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:15:54+01:00",
+                                   "t":  "2026-12-18T11:16:54+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:15:31+01:00",
+                                   "t":  "2026-12-18T11:16:51+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:14:16+01:00",
+                                   "t":  "2026-12-18T11:16:48+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:13:47+01:00",
+                                   "t":  "2026-12-18T11:16:35+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                }
@@ -2040,7 +2045,7 @@
                                {
                                    "role":  "Tuner",
                                    "task":  "Tuner sprint 2 design notes (feel, camera, test panel)",
-                                   "since":  "2026-12-18T11:09:55+01:00"
+                                   "since":  null
                                }
                            ]
             }
