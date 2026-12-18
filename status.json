@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T13:12:05+01:00",
+    "updated":  "2026-12-18T13:12:42+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:12:05+01:00"
+                             "updated":  "2026-12-18T13:12:42+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T12:11:23Z"
@@ -2015,16 +2015,6 @@
                                {
                                    "role":  "Scout",
                                    "task":  "Sjors play notes part 2 into findings and stories",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Smith",
-                                   "task":  "Office: API-loop desks reset to idle and land on the done board at start",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Tailor",
-                                   "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
                                },
                                {
