@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:04:01+01:00",
+    "updated":  "2026-12-18T08:04:39+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:04:01+01:00"
+                             "updated":  "2026-12-18T08:04:39+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:03:30Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T07:50:36+01:00"
                     },
                     {
@@ -50,9 +50,9 @@
                         "name":  "Porter 3",
                         "role":  "Controle en PR\u0027s · tekst en Tinus, Naceur, Chiel",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "PRs 53-61 text-only (API reviews)",
-                        "since":  "2026-12-18T07:52:03+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T08:04:05+01:00"
                     },
                     {
                         "id":  "Naceur",
@@ -164,56 +164,6 @@
                     }
                 ],
     "pullRequests":  [
-                         {
-                             "number":  62,
-                             "title":  "T27: Story bible (reference)",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  61,
-                             "title":  "T16: one design sheet per mission and world event",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  60,
-                             "title":  "T19: Report of tuning values hard-coded in C++",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  59,
-                             "title":  "T50: Reference sheets for citizens, clothing and villains",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  58,
-                             "title":  "T29: Report of unused code",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  57,
-                             "title":  "T49: City, building and street furniture reference sheets",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  56,
-                             "title":  "T52: Sound and interface references",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  55,
-                             "title":  "T23: Performance review of city, crowd, traffic and destruction",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  54,
-                             "title":  "T32: GitHub checks that need no engine",
-                             "state":  "open"
-                         },
-                         {
-                             "number":  53,
-                             "title":  "T48: art direction references for the realistic look",
-                             "state":  "open"
-                         },
                          {
                              "number":  52,
                              "title":  "T38: News blames the hero only for the hero\u0027s damage",
@@ -1692,6 +1642,56 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #56",
+                                  "text":  "T52: Sound and interface references"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #57",
+                                  "text":  "T49: City, building and street furniture reference sheets"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #55",
+                                  "text":  "T23: Performance review of city, crowd, traffic and destruction"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #53",
+                                  "text":  "T48: art direction references for the realistic look"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #54",
+                                  "text":  "T32: GitHub checks that need no engine"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #61",
+                                  "text":  "T16: one design sheet per mission and world event"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #62",
+                                  "text":  "T27: Story bible (reference)"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #60",
+                                  "text":  "T19: Report of tuning values hard-coded in C++"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #58",
+                                  "text":  "T29: Report of unused code"
+                              },
+                              {
+                                  "t":  "2026-12-18T08:04:35+01:00",
+                                  "who":  "PR #59",
+                                  "text":  "T50: Reference sheets for citizens, clothing and villains"
+                              },
                               {
                                   "t":  "2026-12-18T07:58:10+01:00",
                                   "who":  "Danny",
