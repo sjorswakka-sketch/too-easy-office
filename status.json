@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:12:25+01:00",
+    "updated":  "2026-12-18T11:13:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:12:25+01:00"
+                             "updated":  "2026-12-18T11:13:05+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-18T11:09:23+01:00"
                     },
                     {
@@ -1935,11 +1935,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:12:26+01:00",
-                "callsToday":  357,
-                "tokensToday":  17927739,
-                "costToday":  13.8165,
+                "lastCall":  "2026-12-18T11:12:31+01:00",
+                "callsToday":  358,
+                "tokensToday":  18056011,
+                "costToday":  13.8444,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T11:12:31+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-1 (loop)"
+                               },
                                {
                                    "t":  "2026-12-18T11:12:26+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -1959,11 +1964,6 @@
                                    "t":  "2026-12-18T11:12:20+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:12:18+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Mason-2 (loop)"
                                }
                            ],
                 "agents":  [
