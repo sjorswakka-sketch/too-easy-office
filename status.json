@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:39:41+01:00",
+    "updated":  "2026-12-18T15:40:23+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:39:41+01:00"
+                             "updated":  "2026-12-18T15:40:23+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 4 crew",
+                        "task":  "Coordinating 3 crew",
                         "since":  "2026-12-18T15:33:48+01:00"
                     },
                     {
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Scribe tone and lore note (API)",
-                        "since":  "2026-12-18T15:37:26+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T15:40:22+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -1247,6 +1247,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T15:40:22+01:00",
+                                "who":  "Scribe",
+                                "text":  "Scribe tone and lore note (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T15:39:22+01:00",
                                 "who":  "Tuner",
                                 "text":  "Tuner technique note: Niagara effects (API)"
@@ -2115,35 +2120,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:39:37+01:00",
-                "callsToday":  482,
-                "tokensToday":  23945027,
-                "costToday":  17.6218,
+                "lastCall":  "2026-12-18T15:40:24+01:00",
+                "callsToday":  490,
+                "tokensToday":  24596180,
+                "costToday":  18.0563,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T15:39:37+01:00",
+                                   "t":  "2026-12-18T15:40:24+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tailor-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:39:21+01:00",
+                                   "t":  "2026-12-18T15:40:22+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-4 (loop)"
+                                   "label":  "agent Scribe-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:39:16+01:00",
+                                   "t":  "2026-12-18T15:40:17+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-4 (loop)"
+                                   "label":  "agent Scribe-6 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:39:15+01:00",
+                                   "t":  "2026-12-18T15:40:17+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-4 (loop)"
+                                   "label":  "agent Mason-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:38:51+01:00",
+                                   "t":  "2026-12-18T15:40:14+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tailor-3 (loop)"
+                                   "label":  "agent Scribe-6 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2155,6 +2160,11 @@
                                {
                                    "role":  "Scout",
                                    "task":  "Eight Unreal techniques into the backlog",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Scribe",
+                                   "task":  "Scribe tone and lore note",
                                    "since":  null
                                },
                                {
@@ -2176,11 +2186,6 @@
                                    "role":  "Mason",
                                    "task":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and",
                                    "since":  "2026-12-18T15:37:16+01:00"
-                               },
-                               {
-                                   "role":  "Scribe",
-                                   "task":  "Scribe tone and lore note",
-                                   "since":  "2026-12-18T15:37:26+01:00"
                                }
                            ]
             }
