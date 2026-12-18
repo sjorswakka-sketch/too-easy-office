@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T13:11:28+01:00",
+    "updated":  "2026-12-18T13:12:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:11:28+01:00"
+                             "updated":  "2026-12-18T13:12:05+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T12:11:23Z"
@@ -2000,11 +2000,6 @@
                                {
                                    "role":  "Foreman",
                                    "task":  "Complete sprint 2 board for both sides",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Mason",
-                                   "task":  "T74 cars react more realistically",
                                    "since":  null
                                },
                                {
