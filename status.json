@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T08:59:30+01:00",
+    "updated":  "2026-12-18T09:00:10+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T08:59:30+01:00"
+                             "updated":  "2026-12-18T09:00:10+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T07:35:43Z"
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "protected objects and reputation hero-only",
-                        "since":  "2026-12-18T08:28:46+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T08:59:52+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -1391,6 +1391,11 @@
                               }
                           ],
                  "hq":  [
+                            {
+                                "t":  "2026-12-18T08:59:52+01:00",
+                                "who":  "Scribe",
+                                "text":  "protected objects and reputation hero-only"
+                            },
                             {
                                 "t":  "2026-12-18T08:27:06+01:00",
                                 "who":  "Scribe",
