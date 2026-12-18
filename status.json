@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T09:17:32+01:00",
+    "updated":  "2026-12-18T09:18:10+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:17:32+01:00"
+                             "updated":  "2026-12-18T09:18:10+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T08:07:57Z"
+                               "updated":  "2026-12-18T08:18:01Z"
                            }
               },
     "members":  [
@@ -2155,11 +2155,21 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T09:16:44+01:00",
-                "callsToday":  109,
-                "tokensToday":  4189647,
-                "costToday":  5.5823,
+                "lastCall":  "2026-12-18T09:18:03+01:00",
+                "callsToday":  111,
+                "tokensToday":  4259442,
+                "costToday":  5.979,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T09:18:03+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "sprite: news"
+                               },
+                               {
+                                   "t":  "2026-12-18T09:17:36+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Foreman: sprint 2 proposal draft"
+                               },
                                {
                                    "t":  "2026-12-18T09:16:44+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2172,16 +2182,6 @@
                                },
                                {
                                    "t":  "2026-12-18T09:16:28+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:22+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Porter3-2 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T09:16:14+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Porter3-2 (loop)"
                                }
