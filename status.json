@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T13:57:40+01:00",
+    "updated":  "2026-12-18T13:58:19+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:57:40+01:00"
+                             "updated":  "2026-12-18T13:58:19+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T12:55:04Z"
@@ -2074,11 +2074,16 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T13:57:21+01:00",
-                "callsToday":  387,
-                "tokensToday":  20465955,
-                "costToday":  15.3281,
+                "lastCall":  "2026-12-18T13:57:54+01:00",
+                "callsToday":  388,
+                "tokensToday":  20537133,
+                "costToday":  15.6196,
                 "recent":  [
+                               {
+                                   "t":  "2026-12-18T13:57:54+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "Porter 3: PR 70 review"
+                               },
                                {
                                    "t":  "2026-12-18T13:57:21+01:00",
                                    "model":  "claude-sonnet-5-5",
@@ -2098,11 +2103,6 @@
                                    "t":  "2026-12-18T13:54:30+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "Porter 1: PR 65 review"
-                               },
-                               {
-                                   "t":  "2026-12-18T13:54:11+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "Porter 1: PR 67 review"
                                }
                            ],
                 "agents":  [
