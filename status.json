@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T09:36:47+01:00",
+    "updated":  "2026-12-18T09:37:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T09:36:47+01:00"
+                             "updated":  "2026-12-18T09:37:27+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T08:28:03Z"
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T09:28:52+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T09:37:04+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -592,8 +592,8 @@
                                      "task":  "E6.S1.T10",
                                      "what":  "Check which terms were accepted at the MetaHuman cloud login (auto-rig, textures)",
                                      "owner":  "Sjors (Founder)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: UE EULA update 23 covers it (UE 5.6+), commercial use allowed; in `Docs/THIRD_PARTY.md` B"
                                  },
                                  {
                                      "section":  "Head office (crew)",
