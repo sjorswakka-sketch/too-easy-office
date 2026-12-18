@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T12:57:41+01:00",
+    "updated":  "2026-12-18T12:58:18+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T12:57:41+01:00"
+                             "updated":  "2026-12-18T12:58:18+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T11:55:25Z"
+                               "updated":  "2026-12-18T11:58:01Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T11:56:44+01:00"
+                        "state":  "working",
+                        "task":  "Coordinating",
+                        "since":  "2026-12-18T12:57:49+01:00"
                     },
                     {
                         "id":  "Porter1",
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T07:14:54Z"
+                        "state":  "waiting",
+                        "task":  "Porter: PR 63",
+                        "since":  "2026-12-18T11:58:01Z"
                     },
                     {
                         "id":  "Jens",
@@ -164,7 +164,11 @@
                     }
                 ],
     "pullRequests":  [
-
+                         {
+                             "number":  63,
+                             "title":  "Sprint 1 retrospective: Jens\u0027 branch part",
+                             "state":  "open"
+                         }
                      ],
     "sprint":  {
                    "name":  "Sprint 2",
