@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T13:52:56+01:00",
+    "updated":  "2026-12-18T13:53:34+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:52:56+01:00"
+                             "updated":  "2026-12-18T13:53:34+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T12:52:25Z"
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  69,
+                             "title":  "T78: Mission numbers into their definitions",
+                             "state":  "open"
+                         },
                          {
                              "number":  68,
                              "title":  "T57 + T59: trigger release grace and capped shockwave stop",
@@ -2099,11 +2104,6 @@
                                {
                                    "role":  "Mason",
                                    "task":  "Mason interiors design and cost note",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Sjors play notes part 2 into findings and stories",
                                    "since":  null
                                },
                                {
