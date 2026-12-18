@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T17:47:21+01:00",
+    "updated":  "2026-12-18T17:48:01+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T17:47:21+01:00"
+                             "updated":  "2026-12-18T17:48:01+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T16:01:27Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 1 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T17:45:47+01:00"
                     },
                     {
@@ -86,9 +86,9 @@
                         "name":  "Scribe",
                         "role":  "Backend · missies en verhaal",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Setting made vague in the docs (API)",
-                        "since":  "2026-12-18T17:46:54+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T17:47:56+01:00"
                     },
                     {
                         "id":  "Tuner",
@@ -1247,6 +1247,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T17:47:56+01:00",
+                                "who":  "Scribe",
+                                "text":  "Setting made vague in the docs (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T15:41:06+01:00",
                                 "who":  "Mason",
                                 "text":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and (API)"
@@ -2130,35 +2135,35 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T17:47:15+01:00",
-                "callsToday":  502,
-                "tokensToday":  25330008,
-                "costToday":  18.3468,
+                "lastCall":  "2026-12-18T17:47:55+01:00",
+                "callsToday":  508,
+                "tokensToday":  25467455,
+                "costToday":  18.4582,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T17:47:15+01:00",
+                                   "t":  "2026-12-18T17:47:55+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T17:47:09+01:00",
+                                   "t":  "2026-12-18T17:47:49+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T17:47:05+01:00",
+                                   "t":  "2026-12-18T17:47:47+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Scribe-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T16:01:43+01:00",
+                                   "t":  "2026-12-18T17:47:43+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "Foreman: note questions summary"
+                                   "label":  "agent Scribe-7 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:41:05+01:00",
+                                   "t":  "2026-12-18T17:47:30+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Mason-3 (loop)"
+                                   "label":  "agent Scribe-7 (loop)"
                                }
                            ],
                 "agents":  [
@@ -2178,6 +2183,11 @@
                                    "since":  null
                                },
                                {
+                                   "role":  "Scribe",
+                                   "task":  "Setting made vague in the docs",
+                                   "since":  null
+                               },
+                               {
                                    "role":  "Tailor",
                                    "task":  "Tailor technique notes: Motion Matching and physical animation",
                                    "since":  null
@@ -2186,11 +2196,6 @@
                                    "role":  "Tuner",
                                    "task":  "Tuner technique note: Niagara effects",
                                    "since":  null
-                               },
-                               {
-                                   "role":  "Scribe",
-                                   "task":  "Setting made vague in the docs",
-                                   "since":  "2026-12-18T17:46:54+01:00"
                                }
                            ]
             }
