@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T13:47:50+01:00",
+    "updated":  "2026-12-18T13:48:27+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T13:47:50+01:00"
+                             "updated":  "2026-12-18T13:48:27+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T12:47:44Z"
+                               "updated":  "2026-12-18T12:48:11Z"
                            }
               },
     "members":  [
@@ -123,8 +123,8 @@
                         "role":  "Teamleider",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T57",
-                        "since":  "2026-12-18T12:47:44Z"
+                        "task":  "T78",
+                        "since":  "2026-12-18T12:48:01Z"
                     },
                     {
                         "id":  "Danny",
@@ -141,7 +141,7 @@
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
                         "state":  "working",
-                        "task":  "T57",
+                        "task":  "T78",
                         "since":  "2026-12-18T12:44:43Z"
                     },
                     {
@@ -164,6 +164,11 @@
                     }
                 ],
     "pullRequests":  [
+                         {
+                             "number":  68,
+                             "title":  "T57 + T59: trigger release grace and capped shockwave stop",
+                             "state":  "open"
+                         },
                          {
                              "number":  67,
                              "title":  "T33: More everyday agenda tasks (proposal)",
@@ -1516,6 +1521,16 @@
                         ],
                  "jens":  [
                               {
+                                  "t":  "2026-12-18T13:48:30+01:00",
+                                  "who":  "Perry",
+                                  "text":  "T57"
+                              },
+                              {
+                                  "t":  "2026-12-18T13:48:30+01:00",
+                                  "who":  "Tinus",
+                                  "text":  "T57"
+                              },
+                              {
                                   "t":  "2026-12-18T13:47:53+01:00",
                                   "who":  "Danny",
                                   "text":  "T57"
@@ -2074,11 +2089,6 @@
                                {
                                    "role":  "Mason",
                                    "task":  "Mason interiors design and cost note",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Scout",
-                                   "task":  "Sjors\u0027 play notes into findings and stories",
                                    "since":  null
                                },
                                {
