@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T15:40:23+01:00",
+    "updated":  "2026-12-18T15:41:06+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:40:23+01:00"
+                             "updated":  "2026-12-18T15:41:06+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T14:30:54Z"
+                               "updated":  "2026-12-18T14:40:59Z"
                            }
               },
     "members":  [
@@ -68,18 +68,18 @@
                         "name":  "Tailor",
                         "role":  "Visuals · personage en animatie",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Tailor technique notes: Motion Matching and physical animation (API)",
-                        "since":  "2026-12-18T15:37:19+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T15:40:36+01:00"
                     },
                     {
                         "id":  "Mason",
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and  (API)",
-                        "since":  "2026-12-18T15:37:16+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T15:41:06+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -1247,6 +1247,16 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T15:41:06+01:00",
+                                "who":  "Mason",
+                                "text":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and (API)"
+                            },
+                            {
+                                "t":  "2026-12-18T15:40:36+01:00",
+                                "who":  "Tailor",
+                                "text":  "Tailor technique notes: Motion Matching and physical animation (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T15:40:22+01:00",
                                 "who":  "Scribe",
                                 "text":  "Scribe tone and lore note (API)"
@@ -2120,38 +2130,43 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T15:40:24+01:00",
-                "callsToday":  490,
-                "tokensToday":  24596180,
-                "costToday":  18.0563,
+                "lastCall":  "2026-12-18T15:41:05+01:00",
+                "callsToday":  498,
+                "tokensToday":  25304603,
+                "costToday":  18.2691,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T15:40:24+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tailor-3 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:40:22+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:40:17+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T15:40:17+01:00",
+                                   "t":  "2026-12-18T15:41:05+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Mason-3 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T15:40:14+01:00",
+                                   "t":  "2026-12-18T15:40:59+01:00",
                                    "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Scribe-6 (loop)"
+                                   "label":  "agent Mason-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:40:57+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Mason-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:40:54+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Mason-3 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T15:40:51+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Mason-3 (loop)"
                                }
                            ],
                 "agents":  [
+                               {
+                                   "role":  "Mason",
+                                   "task":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and",
+                                   "since":  null
+                               },
                                {
                                    "role":  "Scout",
                                    "task":  "Darker sides and lore into the backlog",
@@ -2168,6 +2183,11 @@
                                    "since":  null
                                },
                                {
+                                   "role":  "Tailor",
+                                   "task":  "Tailor technique notes: Motion Matching and physical animation",
+                                   "since":  null
+                               },
+                               {
                                    "role":  "Tuner",
                                    "task":  "T76 feel numbers into hero tuning",
                                    "since":  null
@@ -2176,16 +2196,6 @@
                                    "role":  "Tuner",
                                    "task":  "Tuner technique note: Niagara effects",
                                    "since":  null
-                               },
-                               {
-                                   "role":  "Tailor",
-                                   "task":  "Tailor technique notes: Motion Matching and physical animation",
-                                   "since":  "2026-12-18T15:37:19+01:00"
-                               },
-                               {
-                                   "role":  "Mason",
-                                   "task":  "Mason technique notes: destruction, Nanite, decals and PCG, vehicles, water and",
-                                   "since":  "2026-12-18T15:37:16+01:00"
                                }
                            ]
             }
