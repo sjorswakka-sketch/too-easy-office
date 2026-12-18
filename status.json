@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T10:28:25+01:00",
+    "updated":  "2026-12-18T10:29:12+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:28:25+01:00"
+                             "updated":  "2026-12-18T10:29:12+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T09:18:28Z"
+                               "updated":  "2026-12-18T09:28:32Z"
                            }
               },
     "members":  [
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T09:15:39+01:00"
+                        "state":  "working",
+                        "task":  "FD-24 creator magenta tint cause",
+                        "since":  "2026-12-18T10:29:00+01:00"
                     },
                     {
                         "id":  "Smith",
