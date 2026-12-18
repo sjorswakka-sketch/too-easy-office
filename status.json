@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T11:11:44+01:00",
+    "updated":  "2026-12-18T11:12:25+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T11:11:44+01:00"
+                             "updated":  "2026-12-18T11:12:25+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T10:08:45Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating 2 crew",
+                        "task":  "Coordinating",
                         "since":  "2026-12-18T11:09:23+01:00"
                     },
                     {
@@ -77,9 +77,9 @@
                         "name":  "Mason",
                         "role":  "Backend · wereld en sloop",
                         "group":  "workshop",
-                        "state":  "working",
-                        "task":  "Mason interiors design and cost note (API)",
-                        "since":  "2026-12-18T11:10:00+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T11:12:24+01:00"
                     },
                     {
                         "id":  "Scribe",
@@ -1122,6 +1122,11 @@
                           ],
                  "hq":  [
                             {
+                                "t":  "2026-12-18T11:12:24+01:00",
+                                "who":  "Mason",
+                                "text":  "Mason interiors design and cost note (API)"
+                            },
+                            {
                                 "t":  "2026-12-18T10:55:42+01:00",
                                 "who":  "Foreman",
                                 "text":  "Complete sprint 2 board for both sides (API)"
@@ -1930,33 +1935,33 @@
              },
     "api":  {
                 "keyPresent":  true,
-                "lastCall":  "2026-12-18T11:11:44+01:00",
-                "callsToday":  344,
-                "tokensToday":  16638187,
-                "costToday":  13.5051,
+                "lastCall":  "2026-12-18T11:12:26+01:00",
+                "callsToday":  357,
+                "tokensToday":  17927739,
+                "costToday":  13.8165,
                 "recent":  [
                                {
-                                   "t":  "2026-12-18T11:11:44+01:00",
+                                   "t":  "2026-12-18T11:12:26+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:11:35+01:00",
+                                   "t":  "2026-12-18T11:12:23+01:00",
+                                   "model":  "claude-sonnet-5-5",
+                                   "label":  "agent Tuner-1 (loop)"
+                               },
+                               {
+                                   "t":  "2026-12-18T11:12:23+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Mason-2 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:11:29+01:00",
+                                   "t":  "2026-12-18T11:12:20+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Tuner-1 (loop)"
                                },
                                {
-                                   "t":  "2026-12-18T11:11:25+01:00",
-                                   "model":  "claude-sonnet-5-5",
-                                   "label":  "agent Tuner-1 (loop)"
-                               },
-                               {
-                                   "t":  "2026-12-18T11:11:25+01:00",
+                                   "t":  "2026-12-18T11:12:18+01:00",
                                    "model":  "claude-sonnet-5-5",
                                    "label":  "agent Mason-2 (loop)"
                                }
@@ -1970,6 +1975,11 @@
                                {
                                    "role":  "Mason",
                                    "task":  "T74 cars react more realistically",
+                                   "since":  null
+                               },
+                               {
+                                   "role":  "Mason",
+                                   "task":  "Mason interiors design and cost note",
                                    "since":  null
                                },
                                {
@@ -2026,11 +2036,6 @@
                                    "role":  "Tailor",
                                    "task":  "T75 Ulmgrath clips and Trooper motion",
                                    "since":  null
-                               },
-                               {
-                                   "role":  "Mason",
-                                   "task":  "Mason interiors design and cost note",
-                                   "since":  "2026-12-18T11:10:00+01:00"
                                },
                                {
                                    "role":  "Tuner",
