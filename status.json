@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T17:31:20+01:00",
+    "updated":  "2026-12-18T17:31:58+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T17:31:20+01:00"
+                             "updated":  "2026-12-18T17:31:58+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T16:01:27Z"
@@ -2185,11 +2185,6 @@
                                {
                                    "role":  "Tailor",
                                    "task":  "Tailor technique notes: Motion Matching and physical animation",
-                                   "since":  null
-                               },
-                               {
-                                   "role":  "Tuner",
-                                   "task":  "T76 feel numbers into hero tuning",
                                    "since":  null
                                },
                                {
