@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T15:34:18+01:00",
+    "updated":  "2026-12-18T15:35:05+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T15:34:18+01:00"
+                             "updated":  "2026-12-18T15:35:05+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T14:30:54Z"
@@ -24,7 +24,7 @@
                         "role":  "Teamleider",
                         "group":  "hq",
                         "state":  "working",
-                        "task":  "Coordinating",
+                        "task":  "Coordinating 1 crew",
                         "since":  "2026-12-18T15:33:48+01:00"
                     },
                     {
@@ -104,9 +104,9 @@
                         "name":  "Scout",
                         "role":  "Test en QA",
                         "group":  "workshop",
-                        "state":  "idle",
-                        "task":  "",
-                        "since":  "2026-12-18T14:40:34+01:00"
+                        "state":  "working",
+                        "task":  "Eight Unreal techniques into the backlog (API)",
+                        "since":  "2026-12-18T15:34:56+01:00"
                     },
                     {
                         "id":  "Smith",
@@ -2146,6 +2146,11 @@
                                    "role":  "Tuner",
                                    "task":  "T76 feel numbers into hero tuning",
                                    "since":  null
+                               },
+                               {
+                                   "role":  "Scout",
+                                   "task":  "Eight Unreal techniques into the backlog",
+                                   "since":  "2026-12-18T15:34:56+01:00"
                                }
                            ]
             }
