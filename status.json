@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T12:58:59+01:00",
+    "updated":  "2026-12-18T12:59:38+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T12:58:59+01:00"
+                             "updated":  "2026-12-18T12:59:38+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T11:58:22Z"
+                               "updated":  "2026-12-18T11:59:01Z"
                            }
               },
     "members":  [
@@ -140,9 +140,9 @@
                         "name":  "Perry",
                         "role":  "Controle en PR\u0027s",
                         "group":  "branch",
-                        "state":  "waiting",
-                        "task":  "Porter: PR 63",
-                        "since":  "2026-12-18T11:58:01Z"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T11:59:01Z"
                     },
                     {
                         "id":  "Jens",
@@ -1501,6 +1501,11 @@
                             }
                         ],
                  "jens":  [
+                              {
+                                  "t":  "2026-12-18T12:59:41+01:00",
+                                  "who":  "Perry",
+                                  "text":  "Porter: PR 63"
+                              },
                               {
                                   "t":  "2026-12-18T12:58:59+01:00",
                                   "who":  "PR #63",
