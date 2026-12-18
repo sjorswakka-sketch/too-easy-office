@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-18T10:18:14+01:00",
+    "updated":  "2026-12-18T10:18:57+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T10:18:14+01:00"
+                             "updated":  "2026-12-18T10:18:57+01:00"
                          },
                   "jens":  {
-                               "updated":  "2026-12-18T09:08:25Z"
+                               "updated":  "2026-12-18T09:18:28Z"
                            }
               },
     "members":  [
@@ -23,9 +23,9 @@
                         "name":  "Foreman",
                         "role":  "Teamleider",
                         "group":  "hq",
-                        "state":  "working",
-                        "task":  "Coordinating",
-                        "since":  "2026-12-18T10:12:30+01:00"
+                        "state":  "idle",
+                        "task":  "",
+                        "since":  "2026-12-18T10:18:39+01:00"
                     },
                     {
                         "id":  "Porter1",
