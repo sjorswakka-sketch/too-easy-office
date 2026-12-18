@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-18T14:42:09+01:00",
+    "updated":  "2026-12-18T14:42:49+01:00",
     "sides":  {
                   "hq":  {
-                             "updated":  "2026-12-18T14:42:09+01:00"
+                             "updated":  "2026-12-18T14:42:49+01:00"
                          },
                   "jens":  {
                                "updated":  "2026-12-18T13:40:35Z"
@@ -493,8 +493,8 @@
                                      "task":  "T76",
                                      "what":  "[API] Feel numbers into hero tuning: punch angle and camera-shake literals, behaviour unchanged (taken over from Danny on Sjors\u0027 rule, 2026-12-18; starts when Danny\u0027s T57 + T59 are merged, same file)",
                                      "owner":  "Tuner (Frontend)",
-                                     "status":  "todo",
-                                     "note":  ""
+                                     "status":  "done",
+                                     "note":  "2026-12-18: 7/7 checks, `[Feel] tuning` log shows the old values"
                                  },
                                  {
                                      "section":  "Jens\u0027 branch (in lane order)",
